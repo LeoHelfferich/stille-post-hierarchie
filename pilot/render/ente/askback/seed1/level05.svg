@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <!-- Sunset Sky Background -->
+  <rect x="0" y="0" width="640" height="640" fill="#FFD700"/>
+  <rect x="0" y="0" width="640" height="400" fill="#FF8C00"/>
+  <rect x="0" y="0" width="640" height="200" fill="#FF4500"/>
+
+  <!-- Deep Blue Reflective Puddle -->
+  <path d="M0 480 C160 550 480 550 640 480 L640 640 L0 640 Z" fill="#00008B"/>
+
+  <!-- Rubber Duck -->
+  <circle cx="320" cy="300" r="80" fill="#FFD700"/>
+  <path d="M320 220 C360 180 420 180 420 220 C420 260 360 260 320 220 Z" fill="#FFD700"/>
+  <circle cx="380" cy="270" r="15" fill="#000000"/>
+  <path d="M380 320 C390 330 410 330 420 320 L400 340 L380 320 Z" fill="#FFA500"/>
+
+  <!-- Futuristic Jetpack -->
+  <rect x="290" y="340" width="60" height="40" fill="#808080"/>
+  <circle cx="300" cy="390" r="20" fill="#C0C0C0"/>
+  <circle cx="340" cy="390" r="20" fill="#C0C0C0"/>
+  <path d="M290 410 L300 440 L310 410 Z" fill="#FF4500"/>
+  <path d="M330 410 L340 440 L350 410 Z" fill="#FF4500"/>
+</svg>

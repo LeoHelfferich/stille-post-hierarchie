@@ -1,0 +1,15 @@
+{
+  "prior_usd": 4.188614000000001,
+  "session_usd": 0.703628,
+  "total_usd": 4.892242000000001,
+  "session_calls": 165,
+  "session_prompt_tokens": 316690,
+  "session_completion_tokens": 13950,
+  "at": "2026-11-19T12:40:13+01:00",
+  "chain_model": "grok-4.7",
+  "artist_model": "grok-4.7",
+  "judge_model": "grok-4.7",
+  "provider": "xai",
+  "reasoning_effort": "low",
+  "session_reasoning_tokens": 45598
+}

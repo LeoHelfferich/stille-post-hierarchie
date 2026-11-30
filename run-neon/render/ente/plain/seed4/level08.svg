@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <g transform="translate(320, 330) rotate(-12)">
+    <!-- Far Wing -->
+    <path d="M 30,-25 C 15,-95 -20,-155 -70,-170 C -85,-175 -92,-160 -82,-145 C -75,-135 -60,-125 -65,-118 C -75,-115 -88,-122 -85,-108 C -82,-95 -65,-85 -68,-78 C -78,-74 -85,-76 -78,-62 C -65,-42 -25,-20 15,-12 Z" fill="#E6B300" stroke="#C99600" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- Jetpack Exhaust Flames -->
+    <path d="M -112,-76 C -145,-88 -195,-84 -225,-72 C -192,-60 -145,-56 -112,-66 Z" fill="#FF6A00"/>
+    <path d="M -112,-73 C -135,-80 -168,-78 -188,-72 C -166,-65 -135,-63 -112,-69 Z" fill="#FFE033"/>
+    <path d="M -108,-54 C -142,-66 -190,-62 -220,-50 C -188,-38 -140,-34 -108,-44 Z" fill="#FF6A00"/>
+    <path d="M -108,-51 C -132,-58 -164,-56 -184,-50 C -162,-43 -132,-41 -108,-47 Z" fill="#FFE033"/>
+
+    <!-- Jetpack Nozzles -->
+    <polygon points="-98,-82 -116,-86 -116,-60 -98,-64" fill="#5A646E" stroke="#3F474F" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="-94,-60 -112,-64 -112,-38 -94,-42" fill="#68737E" stroke="#3F474F" stroke-width="2.5" stroke-linejoin="round"/>
+
+    <!-- Jetpack Back Cylinder -->
+    <rect x="-100" y="-92" width="112" height="36" rx="18" fill="#A5B0BC" stroke="#5A646E" stroke-width="3"/>
+    <rect x="-86" y="-87" width="84" height="7" rx="3.5" fill="#DCE3EA"/>
+    <rect x="-24" y="-92" width="10" height="36" fill="#7D8894"/>
+
+    <!-- Jetpack Front Cylinder -->
+    <rect x="-94" y="-72" width="116" height="40" rx="20" fill="#C9D3DC" stroke="#5A646E" stroke-width="3"/>
+    <rect x="-80" y="-66" width="86" height="9" rx="4.5" fill="#EEF3F7"/>
+    <rect x="-80" y="-42" width="86" height="6" rx="3" fill="#9AA6B2"/>
+    <rect x="-20" y="-72" width="11" height="40" fill="#7D8894"/>
+    <rect x="-66" y="-72" width="9" height="40" fill="#7D8894"/>
+
+    <!-- Tucked Webbed Feet -->
+    <path d="M -78,42 L -126,56 C -136,52 -140,62 -130,66 C -138,70 -134,80 -124,75 C -126,84 -116,85 -112,74 L -68,54 Z" fill="#E06D10" stroke="#B85305" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M -62,52 L -112,72 C -122,68 -126,78 -116,82 C -124,86 -120,96 -110,91 C -112,100 -102,101 -98,90 L -52,64 Z" fill="#F27A1A" stroke="#B85305" stroke-width="2.5" stroke-linejoin="round"/>
+
+    <!-- Duck Body & Tail -->
+    <path d="M -126,-16 C -112,-34 -76,-36 -38,-36 C 22,-36 74,-34 106,-14 C 122,2 120,38 96,58 C 66,80 -18,80 -64,58 C -94,44 -112,18 -134,8 C -122,4 -118,-2 -132,-8 C -124,-10 -120,-13 -126,-16 Z" fill="#FFD426" stroke="#D9A300" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M -74,48 C -24,74 58,72 90,50 C 56,64 -20,66 -74,48 Z" fill="#F0B800"/>
+
+    <!-- Jetpack Harness Straps -->
+    <path d="M -38,-34 C -28,6 -22,44 -18,70 L -4,71 C -8,44 -14,6 -24,-34 Z" fill="#3E4750"/>
+    <path d="M 10,-34 C 42,-18 76,6 102,38 L 92,48 C 66,18 34,-6 0,-26 Z" fill="#3E4750"/>
+    <rect x="44" y="-8" width="18" height="22" rx="4" transform="rotate(35 53 3)" fill="#D5DEE6" stroke="#4D5761" stroke-width="2.5"/>
+
+    <!-- Duck Head & Tuft -->
+    <path d="M 116,-110 C 122,-126 138,-128 134,-112 C 144,-122 156,-116 144,-102 Z" fill="#FFD426" stroke="#D9A300" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="128" cy="-54" r="56" fill="#FFD426" stroke="#D9A300" stroke-width="3"/>
+    <path d="M 86,-22 C 98,-12 114,-4 128,-2 C 110,16 86,20 74,4 Z" fill="#FFD426"/>
+
+    <!-- Duck Beak -->
+    <path d="M 176,-62 C 204,-64 236,-54 242,-42 C 245,-34 232,-26 208,-26 C 190,-26 178,-30 172,-36 Z" fill="#F27A1A" stroke="#C45908" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M 178,-40 C 198,-36 220,-36 236,-41" fill="none" stroke="#C45908" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Duck Eye -->
+    <circle cx="148" cy="-68" r="10" fill="#1F262D"/>
+    <circle cx="151" cy="-71" r="3.5" fill="#FFFFFF"/>
+
+    <!-- Near Wing -->
+    <path d="M 46,6 C 10,12 -32,48 -68,108 C -76,122 -64,132 -50,124 C -40,118 -30,104 -26,110 C -28,120 -20,126 -10,114 C 4,98 14,82 18,88 C 18,98 28,100 36,86 C 54,56 64,28 58,10 Z" fill="#FFD426" stroke="#D9A300" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M 28,24 C 4,46 -22,76 -46,106" fill="none" stroke="#E5B000" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

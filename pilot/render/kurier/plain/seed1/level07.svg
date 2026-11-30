@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="640" fill="#ADD8E6"/>
+  <circle cx="320" cy="100" r="40" fill="#FFFFFF"/>
+  <circle cx="200" cy="150" r="30" fill="#FFFFFF"/>
+  <circle cx="450" cy="120" r="35" fill="#FFFFFF"/>
+  <rect x="0" y="500" width="640" height="140" fill="#CCCCCC"/>
+  <circle cx="100" cy="520" r="5" fill="#FFFFFF"/>
+  <circle cx="250" cy="580" r="5" fill="#FFFFFF"/>
+  <circle cx="400" cy="530" r="5" fill="#FFFFFF"/>
+  <circle cx="550" cy="590" r="5" fill="#FFFFFF"/>
+  <path d="M 0 500 L 640 500 L 640 640 L 0 640 Z" fill="#E0E0E0"/>
+  <path d="M 100 500 L 120 400 L 140 500 Z" fill="#A0A0A0"/>
+  <path d="M 500 500 L 520 400 L 540 500 Z" fill="#A0A0A0"/>
+  <rect x="100" y="300" width="440" height="200" fill="#C0C0C0"/>
+  <rect x="150" y="350" width="30" height="50" fill="#A0A0A0"/>
+  <rect x="200" y="350" width="30" height="50" fill="#A0A0A0"/>
+  <rect x="250" y="350" width="30" height="50" fill="#A0A0A0"/>
+  <rect x="300" y="350" width="30" height="50" fill="#A0A0A0"/>
+  <rect x="350" y="350" width="30" height="50" fill="#A0A0A0"/>
+  <rect x="400" y="350" width="30" height="50" fill="#A0A0A0"/>
+  <rect x="450" y="350" width="30" height="50" fill="#A0A0A0"/>
+  <rect x="500" y="350" width="30" height="50" fill="#A0A0A0"/>
+  <rect x="220" y="300" width="200" height="200" fill="#4169E1"/>
+  <path d="M 220 300 L 200 280 L 400 280 L 420 300 Z" fill="#6495ED"/>
+  <path d="M 420 300 L 400 280 L 400 480 L 420 500 Z" fill="#6495ED"/>
+  <circle cx="320" cy="270" r="20" fill="#000000"/>
+  <path d="M 320 270 L 330 260 L 330 280 Z" fill="#000000"/>
+  <circle cx="320" cy="550" r="30" fill="#000000"/>
+  <circle cx="380" cy="550" r="30" fill="#000000"/>
+  <rect x="300" y="540" width="80" height="20" fill="#8B4513"/>
+  <rect x="330" y="520" width="20" height="20" fill="#8B4513"/>
+  <rect x="330" y="500" width="20" height="20" fill="#8B4513"/>
+  <rect x="330" y="480" width="20" height="20" fill="#8B4513"/>
+  <rect x="330" y="460" width="20" height="20" fill="#8B4513"/>
+  <rect x="330" y="440" width="20" height="20" fill="#8B4513"/>
+  <rect x="330" y="420" width="20" height="20" fill="#8B4513"/>
+  <rect x="330" y="400" width="20" height="20" fill="#8B4513"/>
+  <rect x="330" y="380" width="20" height="20" fill="#8B4513"/>
+  <rect x="330" y="360" width="20" height="20" fill="#8B4513"/>
+  <rect x="330" y="340" width="20" height="20" fill="#8B4513"/>
+  <rect x="330" y="320" width="20" height="20" fill="#8B4513"/>
+  <rect x="330" y="300" width="20" height="20" fill="#8B4513"/>
+  <circle cx="340" cy="300" r="20" fill="#FFA500"/>
+  <rect x="330" y="300" width="20" height="40" fill="#8B4513"/>
+  <rect x="330" y="340" width="20" height="40" fill="#8B4513"/>
+  <rect x="330" y="380" width="20" height="40" fill="#8B4513"/>
+  <rect x="330" y="420" width="20" height="40" fill="#8B4513"/>
+  <rect x="330" y="460" width="20" height="40" fill="#8B4513"/>
+  <rect x="330" y="500" width="20" height="40" fill="#8B4513"/>
+  <rect x="330" y="540" width="20" height="40" fill="#8B4513"/>
+  <rect x="330" y="580" width="20" height="40" fill="#8B4513"/>
+  <rect x="330" y="620" width="20" height="40" fill="#8B4513"/>
+  <rect x="330" y="660" width="20" height="40" fill="#8B4513"/>
+  <rect x="330" y="700" width="20" height="40" fill="#8B4513"/>
+</svg>

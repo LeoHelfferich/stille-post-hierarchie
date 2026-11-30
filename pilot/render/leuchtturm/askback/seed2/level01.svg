@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="640" fill="#000033"/>
+
+  <!-- Stars -->
+  <circle cx="100" cy="50" r="2" fill="white"/>
+  <circle cx="250" cy="80" r="2" fill="white"/>
+  <circle cx="400" cy="30" r="2" fill="white"/>
+  <circle cx="550" cy="60" r="2" fill="white"/>
+  <circle cx="320" cy="100" r="2" fill="white"/>
+  <circle cx="180" cy="120" r="2" fill="white"/>
+  <circle cx="500" cy="110" r="2" fill="white"/>
+  <circle cx="70" cy="150" r="2" fill="white"/>
+  <circle cx="450" cy="160" r="2" fill="white"/>
+  <circle cx="600" cy="180" r="2" fill="white"/>
+
+  <!-- Sea -->
+  <rect x="0" y="380" width="640" height="260" fill="#003366"/>
+  <path d="M0 380 Q160 360 320 380 T640 380 L640 640 L0 640 Z" fill="#003366"/>
+
+  <!-- Rock -->
+  <path d="M220 640 C180 500 280 390 320 380 C360 390 460 500 420 640 Z" fill="#666666"/>
+  <path d="M220 640 C180 500 280 390 320 380 C360 390 460 500 420 640 Z" fill="#333333" stroke="#000" stroke-width="2" opacity="0.5"/>
+
+  <!-- Lighthouse -->
+  <!-- Base -->
+  <rect x="290" y="300" width="60" height="100" fill="white"/>
+  <rect x="295" y="300" width="50" height="100" fill="red"/>
+  <rect x="290" y="270" width="60" height="30" fill="white"/>
+  <rect x="295" y="270" width="50" height="30" fill="red"/>
+  <rect x="290" y="240" width="60" height="30" fill="white"/>
+  <rect x="295" y="240" width="50" height="30" fill="red"/>
+  <rect x="290" y="210" width="60" height="30" fill="white"/>
+  <rect x="295" y="210" width="50" height="30" fill="red"/>
+  <rect x="290" y="180" width="60" height="30" fill="white"/>
+  <rect x="295" y="180" width="50" height="30" fill="red"/>
+
+  <!-- Top structure -->
+  <rect x="280" y="160" width="80" height="20" fill="#AAAAAA"/>
+  <rect x="285" y="140" width="70" height="20" fill="#666666"/>
+  <rect x="290" y="120" width="60" height="20" fill="yellow"/>
+  <circle cx="320" cy="130" r="20" fill="yellow"/>
+  <circle cx="320" cy="130" r="15" fill="white"/>
+  <path d="M320 130 L250 100 L250 160 Z" fill="yellow" stroke="yellow" stroke-width="2"/>
+  <path d="M320 130 L390 100 L390 160 Z" fill="yellow" stroke="yellow" stroke-width="2"/>
+
+  <!-- Lighthouse keeper -->
+  <circle cx="320" cy="170" r="10" fill="#FFDDCC"/>
+  <rect x="310" y="180" width="20" height="15" fill="#333333"/>
+  <path d="M310 180 Q320 170 330 180" fill="#333333"/>
+  <path d="M310 170 L300 160 L300 180 Z" fill="#FFDDCC"/>
+  <path d="M330 170 L340 160 L340 180 Z" fill="#FFDDCC"/>
+  <rect x="310" y="160" width="20" height="10" fill="#000099"/>
+  <path d="M310 160 L305 150 L320 150 L320 160 Z" fill="#000099"/>
+  <path d="M320 160 L335 150 L320 150 Z" fill="#000099"/>
+
+  <!-- Sailboat -->
+  <path d="M100 450 L180 450 L140 480 Z" fill="#774400"/>
+  <polygon points="140 450, 140 380, 100 420" fill="yellow" stroke="#663300" stroke-width="2"/>
+  <circle cx="140" cy="450" r="3" fill="#663300"/>
+</svg>

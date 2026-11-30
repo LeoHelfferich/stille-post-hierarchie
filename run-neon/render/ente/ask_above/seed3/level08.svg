@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#7EC8E3"/>
+  <g transform="translate(335, 325) rotate(-20)">
+    <!-- Thrust flames (upper nozzle) -->
+    <path d="M-92,-62 C-155,-76 -215,-64 -255,-50 C-210,-36 -155,-26 -92,-38 Z" fill="#FF4D00"/>
+    <path d="M-92,-57 C-140,-66 -185,-58 -212,-50 C-180,-42 -140,-35 -92,-43 Z" fill="#FF9E00"/>
+    <path d="M-92,-53 C-122,-58 -150,-54 -168,-50 C-148,-46 -122,-42 -92,-47 Z" fill="#FFF3A1"/>
+    <!-- Thrust flames (lower nozzle) -->
+    <path d="M-86,-30 C-148,-42 -200,-28 -238,-14 C-192,-2 -142,4 -86,-8 Z" fill="#FF4D00"/>
+    <path d="M-86,-25 C-132,-32 -170,-24 -195,-15 C-165,-8 -130,-4 -86,-12 Z" fill="#FF9E00"/>
+    <path d="M-86,-21 C-114,-25 -140,-20 -156,-16 C-138,-12 -114,-9 -86,-15 Z" fill="#FFF3A1"/>
+
+    <!-- Motion lines -->
+    <line x1="-185" y1="-92" x2="-245" y2="-92" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+    <line x1="-175" y1="34" x2="-230" y2="34" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+    <line x1="-120" y1="88" x2="-175" y2="88" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+
+    <!-- Back wing (raised in flight) -->
+    <path d="M-10,-8 C-35,-72 -62,-106 -92,-102 C-76,-68 -66,-34 -50,-4 Z" fill="#EAB308" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Tucked flying webbed feet -->
+    <path d="M-42,64 L-88,78 L-104,70 L-96,86 L-108,96 L-82,92 L-40,76 Z" fill="#FF7A00" stroke="#1E293B" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-24,70 L-68,88 L-84,82 L-76,98 L-88,108 L-62,102 L-22,82 Z" fill="#FF7A00" stroke="#1E293B" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Duck body and tail -->
+    <path d="M-88,18 C-118,8 -124,-6 -102,-8 C-86,-10 -78,-2 -66,-10 C-36,-32 34,-34 76,-6 C106,14 106,52 72,72 C30,96 -54,90 -82,58 C-92,46 -94,30 -88,18 Z" fill="#FFD426" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Silver jetpack harness straps -->
+    <path d="M-12,-24 C-22,12 -18,52 -4,78" fill="none" stroke="#475569" stroke-width="11" stroke-linecap="round"/>
+    <path d="M28,-22 C18,14 22,52 36,78" fill="none" stroke="#475569" stroke-width="11" stroke-linecap="round"/>
+
+    <!-- Silver jetpack (back tank + front tank + nozzles) -->
+    <polygon points="-76,-62 -98,-66 -98,-34 -76,-38" fill="#64748B" stroke="#1E293B" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="-78" y="-74" width="114" height="44" rx="20" fill="#B8C4D0" stroke="#1E293B" stroke-width="5"/>
+    <rect x="-62" y="-66" width="80" height="9" rx="4.5" fill="#F1F5F9"/>
+
+    <polygon points="-70,-30 -92,-34 -92,-2 -70,-6" fill="#64748B" stroke="#1E293B" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="-72" y="-42" width="114" height="44" rx="20" fill="#D5DEE8" stroke="#1E293B" stroke-width="5"/>
+    <rect x="-56" y="-34" width="80" height="9" rx="4.5" fill="#FFFFFF"/>
+    <rect x="-18" y="-42" width="18" height="44" fill="#94A3B8" stroke="#1E293B" stroke-width="4"/>
+
+    <!-- Duck neck & head -->
+    <path d="M58,-6 C70,-30 92,-46 112,-34 C122,-18 112,18 82,34 Z" fill="#FFD426"/>
+    <circle cx="104" cy="-16" r="44" fill="#FFD426" stroke="#1E293B" stroke-width="5"/>
+    <!-- Seam blend for neck -->
+    <path d="M62,2 C74,-18 92,-20 104,-8 C108,8 94,32 72,34 Z" fill="#FFD426"/>
+
+    <!-- Duck head tuft -->
+    <path d="M90,-58 C92,-76 106,-74 106,-58 C114,-70 124,-64 116,-52" fill="#FFD426" stroke="#1E293B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Orange duck bill -->
+    <path d="M142,-20 C166,-22 194,-16 196,-4 C198,8 170,16 142,10 C136,2 136,-12 142,-20 Z" fill="#FF7A00" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M144,-2 C164,-2 180,-4 190,-6" fill="none" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Eye -->
+    <circle cx="122" cy="-24" r="7.5" fill="#1E293B"/>
+    <circle cx="124.5" cy="-26.5" r="2.5" fill="#FFFFFF"/>
+
+    <!-- Front wing (swept out for flying pose) -->
+    <path d="M36,22 C2,16 -44,34 -74,64 C-32,74 16,66 44,44 C50,36 48,24 36,22 Z" fill="#FFD426" stroke="#1E293B" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M-24,52 C-42,56 -56,60 -70,64" fill="none" stroke="#EAB308" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

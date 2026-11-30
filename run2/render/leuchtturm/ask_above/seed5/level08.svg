@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+<rect width="640" height="400" fill="#87CEEB"/>
+<rect y="400" width="640" height="240" fill="#1E6BB8"/>
+<path d="M180 470 Q220 430 280 460 Q340 500 400 450 Q460 410 520 460 L520 520 L180 520 Z" fill="#6B6B6B"/>
+<path d="M210 500 Q260 470 320 495 Q380 520 450 480 L450 540 L210 540 Z" fill="#555"/>
+<rect x="292" y="220" width="56" height="40" fill="#fff"/>
+<rect x="292" y="260" width="56" height="40" fill="#c00"/>
+<rect x="292" y="300" width="56" height="40" fill="#fff"/>
+<rect x="292" y="340" width="56" height="40" fill="#c00"/>
+<rect x="292" y="380" width="56" height="50" fill="#fff"/>
+<polygon points="280,220 360,220 340,180 300,180" fill="#c00"/>
+<rect x="304" y="150" width="32" height="30" fill="#ffe566"/>
+<polygon points="296,150 344,150 320,128" fill="#333"/>
+<rect x="316" y="128" width="8" height="16" fill="#333"/>
+</svg>

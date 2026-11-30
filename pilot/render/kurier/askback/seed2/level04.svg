@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="640" fill="#ADD8E6"/>
+  <rect x="0" y="380" width="640" height="260" fill="#D3D3D3"/>
+  <path d="M0 400h640v240H0z" fill="#C0C0C0"/>
+  <path d="M0 400h640v20H0z" fill="#B0B0B0"/>
+  <path d="M0 440h640v20H0z" fill="#B0B0B0"/>
+  <path d="M0 480h640v20H0z" fill="#B0B0B0"/>
+  <path d="M0 520h640v20H0z" fill="#B0B0B0"/>
+  <path d="M0 560h640v20H0z" fill="#B0B0B0"/>
+  <path d="M0 600h640v20H0z" fill="#B0B0B0"/>
+  <rect x="150" y="200" width="300" height="300" fill="#4169E1"/>
+  <polygon points="150 200 100 150 400 150 450 200" fill="#4169E1"/>
+  <polygon points="450 200 500 150 500 450 450 500" fill="#4169E1"/>
+  <polygon points="100 150 400 150 400 100 100 100" fill="#6495ED"/>
+  <path d="M400 150 500 150 500 450 400 500z" fill="#6A5ACD"/>
+  <circle cx="200" cy="500" r="5" fill="white"/>
+  <circle cx="250" cy="450" r="5" fill="white"/>
+  <circle cx="300" cy="550" r="5" fill="white"/>
+  <circle cx="350" cy="400" r="5" fill="white"/>
+  <circle cx="400" cy="480" r="5" fill="white"/>
+  <circle cx="100" cy="100" r="5" fill="white"/>
+  <circle cx="500" cy="50" r="5" fill="white"/>
+  <circle cx="50" cy="300" r="5" fill="white"/>
+  <circle cx="550" cy="250" r="5" fill="white"/>
+  <circle cx="200" cy="50" r="5" fill="white"/>
+  <circle cx="400" cy="50" r="5" fill="white"/>
+  <circle cx="100" cy="200" r="5" fill="white"/>
+  <circle cx="500" cy="350" r="5" fill="white"/>
+  <path d="M200 500c0-10-20-10-20-20s10-20 20-20 20 10 20 20-10 20-20 20z" fill="#000"/>
+  <path d="M200 500c0-5-10-5-10-10s5-10 10-10 10 5 10 10-5 10-10 10z" fill="#FFF"/>
+  <path d="M180 480c0-5-10-5-10-10s5-10 10-10 10 5 10 10-5 10-10 10z" fill="#000"/>
+  <path d="M180 480c0-2-5-2-5-5s2-5 5-5 5 2 5 5-2 5-5 5z" fill="#FFF"/>
+  <ellipse cx="300" cy="550" rx="30" ry="15" fill="#000"/>
+  <ellipse cx="400" cy="550" rx="30" ry="15" fill="#000"/>
+  <rect x="300" y="520" width="100" height="10" fill="#8B4513"/>
+  <rect x="310" y="510" width="10" height="10" fill="#8B4513"/>
+  <rect x="380" y="510" width="10" height="10" fill="#8B4513"/>
+  <circle cx="350" cy="500" r="15" fill="#FF8C00"/>
+  <polygon points="350 485 340 470 360 470" fill="#FF8C00"/>
+  <path d="M350 500c-10 0-10-10-10-20 0-10 10-10 10-20 0 10 10 10 10 20 0 10-10 10-10 20z" fill="#8B4513"/>
+  <path d="M350 500c-5 0-5-5-5-10 0-5 5-5 5-10 0 5 5 5 5 10 0 5-5 5-5 10z" fill="#000"/>
+  <path d="M350 500c-2 0-2-2-2-5 0-2 2-2 2-5 0 2 2 2 2 5 0 2-2 2-2 5z" fill="#FFF"/>
+  <path d="M350 500c-1 0-1-1-1-2 0-1 1-1 1-2 0 1 1 1 1 2 0 1-1 1-1 2z" fill="#8B4513"/>
+</svg>

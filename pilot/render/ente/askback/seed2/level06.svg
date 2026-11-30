@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <!-- Sky - Gradient from light blue to dark blue at the top -->
+  <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" style="stop-color:#87CEEB"/>
+    <stop offset="100%" style="stop-color:#ADD8E6"/>
+  </linearGradient>
+  <rect x="0" y="0" width="640" height="640" fill="url(#skyGradient)"/>
+
+  <!-- Horizon Line -->
+  <line x1="0" y1="400" x2="640" y2="400" stroke="#6A5ACD" stroke-width="2"/>
+
+  <!-- Setting Sun - Orange -->
+  <circle cx="500" cy="350" r="80" fill="#FFA500"/>
+
+  <!-- Puddle - Blue -->
+  <path d="M0 450 Q100 480 200 440 T400 460 Q500 480 640 450 L640 640 L0 640 Z" fill="#4169E1"/>
+
+  <!-- Duck - Yellow -->
+  <circle cx="320" cy="280" r="60" fill="#FFD700"/> <!-- Body -->
+  <circle cx="380" cy="250" r="40" fill="#FFD700"/> <!-- Head -->
+  <ellipse cx="395" cy="260" rx="15" ry="8" fill="black"/> <!-- Eye 1 -->
+  <ellipse cx="370" cy="260" rx="15" ry="8" fill="black"/> <!-- Eye 2 -->
+  <path d="M400 275 Q420 285 400 295 Z" fill="#FF8C00"/> <!-- Beak -->
+
+  <!-- Jetpack - Silver -->
+  <rect x="270" y="250" width="30" height="80" rx="10" ry="10" fill="#C0C0C0"/>
+  <rect x="330" y="250" width="30" height="80" rx="10" ry="10" fill="#C0C0C0"/>
+  <rect x="290" y="240" width="60" height="30" rx="10" ry="10" fill="#A9A9A9"/>
+
+  <!-- Jetpack Flames - Red/Orange/Yellow (dynamic impression) -->
+  <circle cx="285" cy="350" r="25" fill="#FF4500"/>
+  <circle cx="285" cy="365" r="18" fill="#FF8C00"/>
+  <circle cx="285" cy="375" r="10" fill="#FFD700"/>
+
+  <circle cx="345" cy="350" r="25" fill="#FF4500"/>
+  <circle cx="345" cy="365" r="18" fill="#FF8C00"/>
+  <circle cx="345" cy="375" r="10" fill="#FFD700"/>
+</svg>

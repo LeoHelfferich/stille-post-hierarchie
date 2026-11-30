@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <!-- Sunset Background -->
+  <rect x="0" y="0" width="640" height="640" fill="#FFDDC1"/>
+  <rect x="0" y="320" width="640" height="320" fill="#FFAB91"/>
+  <circle cx="320" cy="200" r="100" fill="#FF7043"/>
+
+  <!-- Puddle -->
+  <path d="M 100 500 C 150 550, 490 550, 540 500 C 500 480, 140 480, 100 500 Z" fill="#42A5F5"/>
+  <path d="M 120 505 C 160 540, 480 540, 520 505 C 490 490, 150 490, 120 505 Z" fill="#2196F3"/>
+  
+  <!-- Duck -->
+  <path d="M 320 300 C 370 250, 450 250, 480 300 C 500 320, 500 380, 480 400 C 450 450, 370 450, 320 400 C 270 450, 190 450, 160 400 C 140 380, 140 320, 160 300 C 190 250, 270 250, 320 300 Z" fill="#FFEB3B"/>
+  <circle cx="280" cy="310" r="15" fill="#000000"/>
+  <path d="M 360 340 C 370 330, 390 330, 400 340 C 390 350, 370 350, 360 340 Z" fill="#FFC107"/>
+
+  <!-- Jetpack -->
+  <rect x="300" y="390" width="40" height="60" rx="10" ry="10" fill="#B0BEC5"/>
+  <rect x="280" y="400" width="20" height="50" rx="5" ry="5" fill="#90A4AE"/>
+  <rect x="340" y="400" width="20" height="50" rx="5" ry="5" fill="#90A4AE"/>
+  <circle cx="290" cy="450" r="15" fill="#E0E0E0"/>
+  <circle cx="350" cy="450" r="15" fill="#E0E0E0"/>
+  
+  <!-- Flames from Jetpack -->
+  <path d="M 280 460 C 270 470, 270 490, 290 500 C 310 490, 310 470, 300 460 Z" fill="#FF9800"/>
+  <path d="M 340 460 C 330 470, 330 490, 350 500 C 370 490, 370 470, 360 460 Z" fill="#FF9800"/>
+  <path d="M 285 465 C 280 470, 280 480, 290 485 C 300 480, 300 470, 295 465 Z" fill="#FFC107"/>
+  <path d="M 345 465 C 340 470, 340 480, 350 485 C 360 480, 360 470, 355 465 Z" fill="#FFC107"/>
+
+</svg>

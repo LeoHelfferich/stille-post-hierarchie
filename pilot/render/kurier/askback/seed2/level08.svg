@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="640" fill="#E0F2F7"/>
+  <rect x="0" y="440" width="640" height="200" fill="#D3D3D3"/>
+  <path d="M0 450 L640 450 L640 640 L0 640 Z" fill="#D3D3D3"/>
+  <path d="M0 450 Q160 430 320 450 T640 450 L640 640 L0 640 Z" fill="#E0E0E0"/>
+  <circle cx="500" cy="100" r="40" fill="#FFFACD"/>
+  <path d="M0 470 L640 470 L640 640 L0 640 Z" fill="#C0C0C0"/>
+  <path d="M0 470 Q160 450 320 470 T640 470 L640 640 L0 640 Z" fill="#D0D0D0"/>
+
+  <rect x="350" y="250" width="200" height="200" fill="#4169E1"/>
+  <polygon points="350,250 320,220 520,220 550,250" fill="#4169E1"/>
+  <polygon points="550,250 580,220 580,420 550,450" fill="#3A5FCD"/>
+  <path d="M320 220 L520 220 L580 280 L380 280 Z" fill="#3A5FCD"/>
+
+  <circle cx="450" cy="350" r="30" fill="#000000"/>
+  <circle cx="460" cy="340" r="5" fill="#FFFFFF"/>
+  <path d="M440 370 Q450 360 460 370" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+
+  <path d="M100 400 L150 400 L150 300 L100 300 Z" fill="#8B4513"/>
+  <circle cx="125" cy="280" r="25" fill="#FFA500"/>
+  <rect x="115" y="310" width="20" height="20" fill="#FFA500"/>
+  <circle cx="125" cy="420" r="20" fill="#222"/>
+  <circle cx="175" cy="420" r="20" fill="#222"/>
+  <line x1="125" y1="420" x2="175" y2="420" stroke="#555" stroke-width="5"/>
+  <line x1="125" y1="350" x2="175" y2="350" stroke="#555" stroke-width="5"/>
+  <line x1="125" y1="350" x2="125" y2="400" stroke="#555" stroke-width="5"/>
+  <line x1="175" y1="350" x2="175" y2="400" stroke="#555" stroke-width="5"/>
+  <line x1="125" y1="300" x2="150" y2="350" stroke="#555" stroke-width="5"/>
+  <line x1="125" y1="300" x2="100" y2="350" stroke="#555" stroke-width="5"/>
+</svg>

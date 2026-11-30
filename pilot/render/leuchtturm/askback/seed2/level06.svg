@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+    <rect x="0" y="0" width="640" height="640" fill="#1A237E"/>
+
+    <!-- Stars -->
+    <circle cx="100" cy="50" r="2" fill="#FFFFFF"/>
+    <circle cx="250" cy="30" r="1.5" fill="#FFFFFF"/>
+    <circle cx="400" cy="70" r="2.5" fill="#FFFFFF"/>
+    <circle cx="550" cy="40" r="1.8" fill="#FFFFFF"/>
+    <circle cx="50" cy="150" r="2" fill="#FFFFFF"/>
+    <circle cx="320" cy="100" r="2.2" fill="#FFFFFF"/>
+    <circle cx="480" cy="120" r="1.7" fill="#FFFFFF"/>
+    <circle cx="600" cy="180" r="2.3" fill="#FFFFFF"/>
+    <circle cx="180" cy="200" r="1.9" fill="#FFFFFF"/>
+    <circle cx="400" cy="220" r="2.1" fill="#FFFFFF"/>
+
+    <!-- Sea -->
+    <rect x="0" y="320" width="640" height="320" fill="#2196F3"/>
+    <path d="M0 380 Q160 360 320 380 T640 380 L640 640 L0 640 Z" fill="#1976D2"/>
+    <path d="M0 450 Q160 430 320 450 T640 450 L640 640 L0 640 Z" fill="#1565C0"/>
+
+    <!-- Rock -->
+    <path d="M320 640 C280 500 100 400 150 320 C200 240 300 280 320 300 C340 280 440 240 490 320 C540 400 360 500 320 640 Z" fill="#616161"/>
+    <path d="M320 640 C290 520 150 420 180 340 C210 260 310 300 320 320 C330 300 430 260 460 340 C490 420 350 520 320 640 Z" fill="#424242"/>
+
+    <!-- Lighthouse -->
+    <rect x="300" y="200" width="40" height="120" fill="#F5F5F5"/>
+    <rect x="305" y="210" width="30" height="10" fill="#EF5350"/>
+    <rect x="305" y="230" width="30" height="10" fill="#EF5350"/>
+    <rect x="305" y="250" width="30" height="10" fill="#EF5350"/>
+    <rect x="305" y="270" width="30" height="10" fill="#EF5350"/>
+    <rect x="305" y="290" width="30" height="10" fill="#EF5350"/>
+
+    <circle cx="320" cy="190" r="25" fill="#B0BEC5"/>
+    <circle cx="320" cy="190" r="20" fill="#424242"/>
+    <path d="M300 180 L340 180 L330 160 L310 160 Z" fill="#B0BEC5"/>
+    <path d="M310 160 L330 160 L325 140 L315 140 Z" fill="#B0BEC5"/>
+
+    <!-- Lighthouse Light -->
+    <path d="M320 190 L0 0 L0 250 Z" fill="url(#lightGradient1)" opacity="0.4"/>
+    <path d="M320 190 L640 0 L640 250 Z" fill="url(#lightGradient2)" opacity="0.4"/>
+
+    <defs>
+        <linearGradient id="lightGradient1" x1="0" y1="0" x2="320" y2="190" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#FFF9C4"/>
+            <stop offset="1" stop-color="#FFF9C4" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="lightGradient2" x1="640" y1="0" x2="320" y2="190" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#FFF9C4"/>
+            <stop offset="1" stop-color="#FFF9C4" stop-opacity="0"/>
+        </linearGradient>
+    </defs>
+
+    <!-- Lighthouse Keeper -->
+    <rect x="310" y="150" width="20" height="30" fill="#6A1B9A"/>
+    <circle cx="320" cy="145" r="10" fill="#FFECB3"/>
+    <line x1="310" y1="160" x2="290" y2="170" stroke="#6A1B9A" stroke-width="3"/>
+    <line x1="320" y1="160" x2="340" y2="170" stroke="#6A1B9A" stroke-width="3"/>
+    <line x1="310" y1="180" x2="300" y2="195" stroke="#6A1B9A" stroke-width="3"/>
+    <line x1="320" y1="180" x2="330" y2="195" stroke="#6A1B9A" stroke-width="3"/>
+
+    <!-- Sailboat -->
+    <path d="M100 450 L250 450 L200 480 L150 480 Z" fill="#6D4C41"/>
+    <rect x="170" y="380" width="10" height="70" fill="#795548"/>
+    <path d="M170 380 L120 420 L170 420 Z" fill="#F5F5F5"/>
+    <path d="M180 380 L230 420 L180 420 Z" fill="#F5F5F5"/>
+    <circle cx="180" cy="460" r="5" fill="#B0BEC5"/>
+    <circle cx="210" cy="460" r="5" fill="#B0BEC5"/>
+</svg>

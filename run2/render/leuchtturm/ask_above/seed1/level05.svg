@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+<rect width="640" height="640" fill="#0c1b3a"/>
+<circle cx="80" cy="60" r="3" fill="#fff"/>
+<circle cx="160" cy="110" r="2" fill="#fff"/>
+<circle cx="240" cy="40" r="3" fill="#fff"/>
+<circle cx="320" cy="90" r="2" fill="#fff"/>
+<circle cx="410" cy="50" r="3" fill="#fff"/>
+<circle cx="500" cy="100" r="2" fill="#fff"/>
+<circle cx="580" cy="40" r="3" fill="#fff"/>
+<circle cx="120" cy="180" r="2" fill="#fff"/>
+<circle cx="540" cy="170" r="2" fill="#fff"/>
+<rect y="430" width="640" height="210" fill="#1d6aa5"/>
+<polygon points="70,500 150,360 250,500 300,430 360,500" fill="#6b6b6b"/>
+<rect x="168" y="180" width="64" height="28" fill="#e10600"/>
+<rect x="168" y="208" width="64" height="28" fill="#fff"/>
+<rect x="168" y="236" width="64" height="28" fill="#e10600"/>
+<rect x="168" y="264" width="64" height="28" fill="#fff"/>
+<rect x="168" y="292" width="64" height="28" fill="#e10600"/>
+<rect x="168" y="320" width="64" height="40" fill="#fff"/>
+<polygon points="430,470 500,430 560,470 520,490" fill="#f2c200"/>
+<polygon points="500,430 500,340 560,430" fill="#ffd84a"/>
+<rect x="496" y="340" width="6" height="130" fill="#333"/>
+<circle cx="300" cy="400" r="14" fill="#f1c7a3"/>
+<rect x="286" y="386" width="28" height="10" fill="#1d4ed8"/>
+<rect x="288" y="414" width="24" height="36" fill="#334155"/>
+<polygon points="312,430 348,400 312,418" fill="#f1c7a3"/>
+</svg>

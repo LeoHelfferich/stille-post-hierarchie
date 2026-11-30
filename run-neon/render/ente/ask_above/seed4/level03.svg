@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#CFE9FF"/>
+  <g transform="translate(335 330) rotate(-18)">
+    <!-- Back wing -->
+    <path d="M 16 -24 C 30 -78, 22 -132, -8 -136 C -34 -138, -42 -96, -24 -52 L -6 -22 Z" fill="#E6B400" stroke="#C49200" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M 4 -42 C 12 -78, 8 -114, -10 -120 C -22 -114, -24 -84, -12 -52 Z" fill="#F5C71A"/>
+
+    <!-- Back jetpack thruster flames & canister -->
+    <path d="M -98 -58 C -144 -70, -194 -62, -214 -53 C -186 -42, -144 -38, -98 -44 Z" fill="#FF6B1A"/>
+    <path d="M -98 -54 C -128 -60, -160 -56, -174 -52 C -154 -46, -128 -44, -98 -47 Z" fill="#FFE047"/>
+    <polygon points="-80,-64 -100,-68 -100,-40 -80,-44" fill="#5D6773"/>
+    <rect x="-84" y="-72" width="88" height="34" rx="16" fill="#A6B0BC" stroke="#6E7885" stroke-width="2.5"/>
+
+    <!-- Tucked flying feet -->
+    <path d="M -96 18 L -136 32 L -128 44 L -90 28 Z" fill="#E06D10"/>
+    <path d="M -88 28 L -128 48 L -116 58 L -80 36 Z" fill="#F28518" stroke="#C45E08" stroke-width="2.5" stroke-linejoin="round"/>
+
+    <!-- Duck tail, body, neck and head -->
+    <path d="M -88 -8 L -130 -20 L -114 6 L -126 18 L -84 22 Z" fill="#FFD426" stroke="#D49B00" stroke-width="3" stroke-linejoin="round"/>
+    <ellipse cx="-14" cy="14" rx="90" ry="50" fill="#FFD426" stroke="#D49B00" stroke-width="3"/>
+    <path d="M -66 36 C -28 58, 34 56, 62 32 C 30 46, -26 48, -66 36 Z" fill="#FFE87A"/>
+    <path d="M 42 -18 L 88 -36 L 94 28 L 48 38 Z" fill="#FFD426"/>
+    <circle cx="108" cy="-12" r="46" fill="#FFD426" stroke="#D49B00" stroke-width="3"/>
+    <path d="M 80 -44 C 98 -54, 124 -52, 138 -36 C 122 -42, 98 -44, 80 -44 Z" fill="#FFE87A"/>
+
+    <!-- Duck bill and eye -->
+    <path d="M 146 -22 C 176 -26, 204 -18, 206 -4 C 206 6, 184 10, 146 6 Z" fill="#FF8C1A" stroke="#CC6600" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M 146 6 C 172 10, 194 12, 192 20 C 188 28, 162 24, 142 16 Z" fill="#E66E00" stroke="#B85200" stroke-width="2.5" stroke-linejoin="round"/>
+    <ellipse cx="168" cy="-12" rx="3.5" ry="2" fill="#B84E00"/>
+    <circle cx="122" cy="-22" r="8" fill="#1E242B"/>
+    <circle cx="125" cy="-25" r="2.8" fill="#FFFFFF"/>
+
+    <!-- Jetpack harness straps -->
+    <path d="M -52 -22 C -44 4, -46 38, -58 55 L -44 58 C -32 40, -30 4, -38 -22 Z" fill="#3B424D"/>
+    <path d="M 18 -24 C 30 0, 26 36, 10 56 L 26 54 C 40 34, 44 0, 32 -24 Z" fill="#3B424D"/>
+    <rect x="-4" y="6" width="16" height="14" rx="3" fill="#C4CDD6" stroke="#4A5460" stroke-width="2"/>
+
+    <!-- Front jetpack thruster flames & canister -->
+    <path d="M -104 -38 C -154 -50, -216 -40, -240 -30 C -206 -18, -154 -14, -104 -22 Z" fill="#FF6B1A"/>
+    <path d="M -104 -34 C -138 -40, -178 -35, -194 -30 C -170 -24, -138 -22, -104 -26 Z" fill="#FFE047"/>
+    <polygon points="-84,-46 -106,-50 -106,-18 -84,-22" fill="#6E7885"/>
+    <rect x="-88" y="-56" width="96" height="40" rx="19" fill="#CFD6DE" stroke="#7A8490" stroke-width="2.5"/>
+    <rect x="-72" y="-50" width="64" height="9" rx="4.5" fill="#F2F6FA"/>
+    <rect x="-72" y="-27" width="64" height="7" rx="3.5" fill="#9AA4B0"/>
+    <rect x="-64" y="-56" width="10" height="40" fill="#8C96A3"/>
+    <rect x="-20" y="-56" width="10" height="40" fill="#8C96A3"/>
+
+    <!-- Front wing -->
+    <path d="M 28 12 C 18 52, -16 96, -54 102 C -74 104, -76 74, -52 44 C -36 24, -18 14, 2 8 Z" fill="#FFD426" stroke="#D49B00" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M 10 22 C 0 52, -24 80, -48 86 C -54 74, -44 52, -26 34 Z" fill="#FFE87A"/>
+  </g>
+</svg>

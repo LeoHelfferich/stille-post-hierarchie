@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#eef2f6"/>
+  <circle cx="140" cy="500" r="52" fill="none" stroke="#1a1a1a" stroke-width="10"/>
+  <circle cx="140" cy="500" r="7" fill="#1a1a1a"/>
+  <circle cx="290" cy="500" r="52" fill="none" stroke="#1a1a1a" stroke-width="10"/>
+  <circle cx="290" cy="500" r="7" fill="#1a1a1a"/>
+  <polyline points="140,500 200,412 210,500 140,500" fill="none" stroke="#333" stroke-width="8"/>
+  <polyline points="200,412 268,398 290,500" fill="none" stroke="#333" stroke-width="8"/>
+  <line x1="210" y1="500" x2="268" y2="398" stroke="#333" stroke-width="8"/>
+  <line x1="268" y1="398" x2="292" y2="378" stroke="#333" stroke-width="8" stroke-linecap="round"/>
+  <rect x="178" y="404" width="40" height="10" rx="3" fill="#222"/>
+  <rect x="186" y="328" width="42" height="78" rx="8" fill="#2f6fbe"/>
+  <line x1="214" y1="348" x2="278" y2="390" stroke="#e2b48c" stroke-width="10" stroke-linecap="round"/>
+  <line x1="202" y1="404" x2="188" y2="478" stroke="#243044" stroke-width="10" stroke-linecap="round"/>
+  <line x1="218" y1="404" x2="236" y2="492" stroke="#243044" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="208" cy="304" r="26" fill="#e2b48c"/>
+  <path d="M180 308 A30 28 0 0 1 236 308 L232 316 L184 316 Z" fill="#ff7a00"/>
+  <rect x="360" y="268" width="210" height="210" fill="#1f6dff" stroke="#0c3f9e" stroke-width="6"/>
+  <polygon points="360,268 404,222 614,222 570,268" fill="#5b97ff"/>
+  <polygon points="570,268 614,222 614,432 570,478" fill="#154fbe"/>
+  <ellipse cx="470" cy="228" rx="42" ry="20" fill="#111"/>
+  <circle cx="444" cy="204" r="16" fill="#111"/>
+  <polygon points="432,196 436,176 448,194" fill="#111"/>
+  <polygon points="452,194 464,176 456,198" fill="#111"/>
+  <path d="M508 226 Q542 198 524 174" fill="none" stroke="#111" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="438" cy="204" r="2.5" fill="#fff"/>
+  <circle cx="450" cy="204" r="2.5" fill="#fff"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+<rect width="640" height="640" fill="#e7eef3"/>
+<rect y="430" width="640" height="210" fill="#8d8d8d"/>
+<g fill="#6a6a6a">
+<ellipse cx="50" cy="470" rx="28" ry="16"/><ellipse cx="120" cy="470" rx="28" ry="16"/><ellipse cx="190" cy="470" rx="28" ry="16"/><ellipse cx="260" cy="470" rx="28" ry="16"/><ellipse cx="330" cy="470" rx="28" ry="16"/><ellipse cx="400" cy="470" rx="28" ry="16"/><ellipse cx="470" cy="470" rx="28" ry="16"/><ellipse cx="540" cy="470" rx="28" ry="16"/><ellipse cx="610" cy="470" rx="28" ry="16"/>
+<ellipse cx="85" cy="520" rx="28" ry="16"/><ellipse cx="155" cy="520" rx="28" ry="16"/><ellipse cx="225" cy="520" rx="28" ry="16"/><ellipse cx="295" cy="520" rx="28" ry="16"/><ellipse cx="365" cy="520" rx="28" ry="16"/><ellipse cx="435" cy="520" rx="28" ry="16"/><ellipse cx="505" cy="520" rx="28" ry="16"/><ellipse cx="575" cy="520" rx="28" ry="16"/>
+<ellipse cx="50" cy="570" rx="28" ry="16"/><ellipse cx="120" cy="570" rx="28" ry="16"/><ellipse cx="190" cy="570" rx="28" ry="16"/><ellipse cx="260" cy="570" rx="28" ry="16"/><ellipse cx="330" cy="570" rx="28" ry="16"/><ellipse cx="400" cy="570" rx="28" ry="16"/><ellipse cx="470" cy="570" rx="28" ry="16"/><ellipse cx="540" cy="570" rx="28" ry="16"/><ellipse cx="610" cy="570" rx="28" ry="16"/>
+</g>
+<circle cx="150" cy="430" r="52" fill="none" stroke="#222" stroke-width="10"/>
+<circle cx="310" cy="430" r="52" fill="none" stroke="#222" stroke-width="10"/>
+<path d="M150 430 L210 430 L250 340 L310 430 M210 430 L250 340 M230 360 L300 330" fill="none" stroke="#222" stroke-width="8"/>
+<circle cx="248" cy="292" r="26" fill="#ff7a00"/>
+<path d="M230 318 L250 360 L210 400 M248 330 L290 350" fill="none" stroke="#222" stroke-width="10" stroke-linecap="round"/>
+<polygon points="360,250 500,250 500,390 360,390" fill="#1a4fd6"/>
+<polygon points="500,250 560,210 560,350 500,390" fill="#1238a8"/>
+<polygon points="360,250 420,210 560,210 500,250" fill="#3d6ef5"/>
+<path d="M470 500 q20 8 36 0 q8 22 -8 30 q-20 6 -32 -4 q-10 -12 4 -26z M500 492 q6 -14 16 -8 q2 10 -6 14z M512 488 q8 -12 14 -4 q0 8 -8 10z M506 520 q18 8 8 16" fill="#111"/>
+<g fill="#fff">
+<circle cx="40" cy="40" r="5"/><circle cx="140" cy="80" r="4"/><circle cx="240" cy="30" r="6"/><circle cx="360" cy="70" r="4"/><circle cx="480" cy="40" r="5"/><circle cx="580" cy="90" r="4"/><circle cx="90" cy="160" r="4"/><circle cx="200" cy="140" r="5"/><circle cx="520" cy="150" r="4"/><circle cx="600" cy="200" r="5"/>
+</g>
+</svg>

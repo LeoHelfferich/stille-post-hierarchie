@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#eef2f5"/>
+  <rect x="0" y="510" width="640" height="130" fill="#cbd5e1"/>
+  <ellipse cx="325" cy="522" rx="235" ry="14" fill="#94a3b8"/>
+
+  <!-- Bicycle wheels -->
+  <circle cx="180" cy="465" r="55" fill="none" stroke="#1e293b" stroke-width="14"/>
+  <circle cx="180" cy="465" r="42" fill="none" stroke="#e2e8f0" stroke-width="4"/>
+  <circle cx="180" cy="465" r="10" fill="#475569"/>
+
+  <circle cx="485" cy="465" r="55" fill="none" stroke="#1e293b" stroke-width="14"/>
+  <circle cx="485" cy="465" r="42" fill="none" stroke="#e2e8f0" stroke-width="4"/>
+  <circle cx="485" cy="465" r="10" fill="#475569"/>
+
+  <!-- Bicycle frame and cargo rack -->
+  <path d="M180,465 L350,465 L440,345 L335,355 Z M350,465 L335,355 M440,345 L485,465 M440,345 L455,310 L476,312" fill="none" stroke="#334155" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M180,465 L140,400 M180,465 L285,400" fill="none" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+  <rect x="105" y="390" width="225" height="14" rx="4" fill="#334155"/>
+  <rect x="315" y="344" width="42" height="11" rx="5" fill="#0f172a"/>
+  <circle cx="350" cy="465" r="16" fill="#475569"/>
+
+  <!-- Giant blue cube -->
+  <polygon points="110,230 165,180 325,180 270,230" fill="#60a5fa"/>
+  <polygon points="270,230 325,180 325,340 270,390" fill="#1d4ed8"/>
+  <rect x="110" y="230" width="160" height="160" fill="#2563eb"/>
+
+  <!-- Black cat on top of the cube -->
+  <path d="M192,196 C158,196 154,152 174,142" fill="none" stroke="#111827" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="212" cy="178" rx="22" ry="27" fill="#111827"/>
+  <ellipse cx="226" cy="202" rx="11" ry="5" fill="#111827"/>
+  <circle cx="222" cy="144" r="17" fill="#111827"/>
+  <polygon points="208,134 211,114 221,130" fill="#111827"/>
+  <polygon points="223,130 233,114 236,134" fill="#111827"/>
+  <circle cx="220" cy="143" r="2.6" fill="#facc15"/>
+  <circle cx="230" cy="143" r="2.6" fill="#facc15"/>
+
+  <!-- Bike courier -->
+  <polyline points="342,354 388,398 358,468" fill="none" stroke="#334155" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="334,354 370,266 406,280 364,362" fill="#475569"/>
+  <polyline points="346,356 402,388 360,456" fill="none" stroke="#1e293b" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="366" cy="462" rx="14" ry="7" fill="#0f172a"/>
+  <polyline points="388,282 428,312 466,312" fill="none" stroke="#475569" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="470" cy="312" r="7" fill="#f1c29b"/>
+  <circle cx="396" cy="242" r="22" fill="#f1c29b"/>
+  <circle cx="408" cy="242" r="2.5" fill="#1e293b"/>
+
+  <!-- Orange helmet -->
+  <path d="M369,240 C370,208 424,206 426,238 Z" fill="#f97316"/>
+  <polygon points="408,230 434,234 420,242" fill="#ea580c"/>
+  <line x1="388" y1="240" x2="395" y2="263" stroke="#1e293b" stroke-width="3"/>
+</svg>

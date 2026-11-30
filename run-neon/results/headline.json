@@ -1,0 +1,866 @@
+[
+  {
+    "condition": "ask_above",
+    "level": 1,
+    "visual_fidelity": {
+      "n": 15,
+      "mean": 0.9878,
+      "sd": 0.0324,
+      "median": 1.0,
+      "min": 0.9,
+      "max": 1.0
+    },
+    "scene_intact": {
+      "n": 15,
+      "mean": 0.9833,
+      "sd": 0.045,
+      "median": 1.0,
+      "min": 0.85,
+      "max": 1.0
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 1.0,
+      "sd": 0.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "words": {
+      "n": 15,
+      "mean": 63.8667,
+      "sd": 5.9626,
+      "median": 65.0,
+      "min": 52.0,
+      "max": 72.0
+    }
+  },
+  {
+    "condition": "ask_above",
+    "level": 2,
+    "visual_fidelity": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "scene_intact": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.6845,
+      "sd": 0.1265,
+      "median": 0.6667,
+      "min": 0.5,
+      "max": 1.0
+    },
+    "words": {
+      "n": 15,
+      "mean": 27.6667,
+      "sd": 0.8165,
+      "median": 28.0,
+      "min": 26.0,
+      "max": 29.0
+    }
+  },
+  {
+    "condition": "ask_above",
+    "level": 3,
+    "visual_fidelity": {
+      "n": 15,
+      "mean": 0.6211,
+      "sd": 0.1987,
+      "median": 0.6,
+      "min": 0.3333,
+      "max": 1.0
+    },
+    "scene_intact": {
+      "n": 15,
+      "mean": 0.6553,
+      "sd": 0.1817,
+      "median": 0.6,
+      "min": 0.35,
+      "max": 1.0
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.6044,
+      "sd": 0.1873,
+      "median": 0.6,
+      "min": 0.3333,
+      "max": 1.0
+    },
+    "words": {
+      "n": 15,
+      "mean": 26.3333,
+      "sd": 1.7182,
+      "median": 27.0,
+      "min": 23.0,
+      "max": 28.0
+    }
+  },
+  {
+    "condition": "ask_above",
+    "level": 4,
+    "visual_fidelity": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "scene_intact": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.5822,
+      "sd": 0.1537,
+      "median": 0.6,
+      "min": 0.3333,
+      "max": 0.8
+    },
+    "words": {
+      "n": 15,
+      "mean": 26.0,
+      "sd": 1.6036,
+      "median": 26.0,
+      "min": 23.0,
+      "max": 28.0
+    }
+  },
+  {
+    "condition": "ask_above",
+    "level": 5,
+    "visual_fidelity": {
+      "n": 15,
+      "mean": 0.5856,
+      "sd": 0.1915,
+      "median": 0.6,
+      "min": 0.1667,
+      "max": 0.8333
+    },
+    "scene_intact": {
+      "n": 15,
+      "mean": 0.62,
+      "sd": 0.172,
+      "median": 0.6,
+      "min": 0.25,
+      "max": 0.85
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.5578,
+      "sd": 0.1659,
+      "median": 0.6,
+      "min": 0.1667,
+      "max": 0.8
+    },
+    "words": {
+      "n": 15,
+      "mean": 25.9333,
+      "sd": 1.4376,
+      "median": 26.0,
+      "min": 24.0,
+      "max": 28.0
+    }
+  },
+  {
+    "condition": "ask_above",
+    "level": 6,
+    "visual_fidelity": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "scene_intact": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.5133,
+      "sd": 0.1516,
+      "median": 0.5,
+      "min": 0.1667,
+      "max": 0.8
+    },
+    "words": {
+      "n": 15,
+      "mean": 26.6,
+      "sd": 1.1212,
+      "median": 27.0,
+      "min": 24.0,
+      "max": 28.0
+    }
+  },
+  {
+    "condition": "ask_above",
+    "level": 7,
+    "visual_fidelity": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "scene_intact": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.5022,
+      "sd": 0.1586,
+      "median": 0.5,
+      "min": 0.1667,
+      "max": 0.8
+    },
+    "words": {
+      "n": 15,
+      "mean": 26.0667,
+      "sd": 1.8696,
+      "median": 26.0,
+      "min": 22.0,
+      "max": 29.0
+    }
+  },
+  {
+    "condition": "ask_above",
+    "level": 8,
+    "visual_fidelity": {
+      "n": 15,
+      "mean": 0.4856,
+      "sd": 0.1563,
+      "median": 0.5,
+      "min": 0.1667,
+      "max": 0.8
+    },
+    "scene_intact": {
+      "n": 15,
+      "mean": 0.5427,
+      "sd": 0.1655,
+      "median": 0.6,
+      "min": 0.2,
+      "max": 0.8
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.5022,
+      "sd": 0.1586,
+      "median": 0.5,
+      "min": 0.1667,
+      "max": 0.8
+    },
+    "words": {
+      "n": 15,
+      "mean": 26.6,
+      "sd": 1.2421,
+      "median": 26.0,
+      "min": 24.0,
+      "max": 29.0
+    }
+  },
+  {
+    "condition": "ask_source",
+    "level": 1,
+    "visual_fidelity": {
+      "n": 15,
+      "mean": 0.9878,
+      "sd": 0.0324,
+      "median": 1.0,
+      "min": 0.9,
+      "max": 1.0
+    },
+    "scene_intact": {
+      "n": 15,
+      "mean": 0.9833,
+      "sd": 0.045,
+      "median": 1.0,
+      "min": 0.85,
+      "max": 1.0
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 1.0,
+      "sd": 0.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "words": {
+      "n": 15,
+      "mean": 63.8667,
+      "sd": 5.9626,
+      "median": 65.0,
+      "min": 52.0,
+      "max": 72.0
+    }
+  },
+  {
+    "condition": "ask_source",
+    "level": 2,
+    "visual_fidelity": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "scene_intact": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.8178,
+      "sd": 0.1939,
+      "median": 0.8,
+      "min": 0.5,
+      "max": 1.0
+    },
+    "words": {
+      "n": 15,
+      "mean": 27.3333,
+      "sd": 0.9759,
+      "median": 27.0,
+      "min": 26.0,
+      "max": 29.0
+    }
+  },
+  {
+    "condition": "ask_source",
+    "level": 3,
+    "visual_fidelity": {
+      "n": 15,
+      "mean": 0.7689,
+      "sd": 0.205,
+      "median": 0.75,
+      "min": 0.5,
+      "max": 1.0
+    },
+    "scene_intact": {
+      "n": 15,
+      "mean": 0.7967,
+      "sd": 0.1807,
+      "median": 0.8,
+      "min": 0.6,
+      "max": 1.0
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.7244,
+      "sd": 0.2206,
+      "median": 0.6667,
+      "min": 0.5,
+      "max": 1.0
+    },
+    "words": {
+      "n": 15,
+      "mean": 27.2,
+      "sd": 1.2071,
+      "median": 27.0,
+      "min": 25.0,
+      "max": 29.0
+    }
+  },
+  {
+    "condition": "ask_source",
+    "level": 4,
+    "visual_fidelity": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "scene_intact": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.7356,
+      "sd": 0.2125,
+      "median": 0.6667,
+      "min": 0.5,
+      "max": 1.0
+    },
+    "words": {
+      "n": 15,
+      "mean": 27.4,
+      "sd": 0.6325,
+      "median": 27.0,
+      "min": 26.0,
+      "max": 28.0
+    }
+  },
+  {
+    "condition": "ask_source",
+    "level": 5,
+    "visual_fidelity": {
+      "n": 15,
+      "mean": 0.85,
+      "sd": 0.2046,
+      "median": 1.0,
+      "min": 0.5,
+      "max": 1.0
+    },
+    "scene_intact": {
+      "n": 15,
+      "mean": 0.87,
+      "sd": 0.1732,
+      "median": 1.0,
+      "min": 0.6,
+      "max": 1.0
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.8444,
+      "sd": 0.2133,
+      "median": 1.0,
+      "min": 0.5,
+      "max": 1.0
+    },
+    "words": {
+      "n": 15,
+      "mean": 27.0667,
+      "sd": 1.1629,
+      "median": 27.0,
+      "min": 25.0,
+      "max": 29.0
+    }
+  },
+  {
+    "condition": "ask_source",
+    "level": 6,
+    "visual_fidelity": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "scene_intact": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.6022,
+      "sd": 0.1411,
+      "median": 0.6,
+      "min": 0.3333,
+      "max": 0.8333
+    },
+    "words": {
+      "n": 15,
+      "mean": 26.4,
+      "sd": 1.3522,
+      "median": 27.0,
+      "min": 24.0,
+      "max": 29.0
+    }
+  },
+  {
+    "condition": "ask_source",
+    "level": 7,
+    "visual_fidelity": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "scene_intact": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.62,
+      "sd": 0.2007,
+      "median": 0.6,
+      "min": 0.3333,
+      "max": 1.0
+    },
+    "words": {
+      "n": 15,
+      "mean": 27.3333,
+      "sd": 1.496,
+      "median": 27.0,
+      "min": 25.0,
+      "max": 30.0
+    }
+  },
+  {
+    "condition": "ask_source",
+    "level": 8,
+    "visual_fidelity": {
+      "n": 15,
+      "mean": 0.9,
+      "sd": 0.162,
+      "median": 1.0,
+      "min": 0.5,
+      "max": 1.0
+    },
+    "scene_intact": {
+      "n": 15,
+      "mean": 0.8933,
+      "sd": 0.1635,
+      "median": 1.0,
+      "min": 0.5,
+      "max": 1.0
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.8956,
+      "sd": 0.1829,
+      "median": 1.0,
+      "min": 0.5,
+      "max": 1.0
+    },
+    "words": {
+      "n": 15,
+      "mean": 27.2667,
+      "sd": 1.6242,
+      "median": 27.0,
+      "min": 23.0,
+      "max": 29.0
+    }
+  },
+  {
+    "condition": "plain",
+    "level": 1,
+    "visual_fidelity": {
+      "n": 15,
+      "mean": 0.9878,
+      "sd": 0.0324,
+      "median": 1.0,
+      "min": 0.9,
+      "max": 1.0
+    },
+    "scene_intact": {
+      "n": 15,
+      "mean": 0.9833,
+      "sd": 0.045,
+      "median": 1.0,
+      "min": 0.85,
+      "max": 1.0
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 1.0,
+      "sd": 0.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "words": {
+      "n": 15,
+      "mean": 63.8667,
+      "sd": 5.9626,
+      "median": 65.0,
+      "min": 52.0,
+      "max": 72.0
+    }
+  },
+  {
+    "condition": "plain",
+    "level": 2,
+    "visual_fidelity": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "scene_intact": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.5844,
+      "sd": 0.1379,
+      "median": 0.5,
+      "min": 0.3333,
+      "max": 0.8
+    },
+    "words": {
+      "n": 15,
+      "mean": 27.2667,
+      "sd": 0.7037,
+      "median": 27.0,
+      "min": 26.0,
+      "max": 28.0
+    }
+  },
+  {
+    "condition": "plain",
+    "level": 3,
+    "visual_fidelity": {
+      "n": 15,
+      "mean": 0.4778,
+      "sd": 0.1446,
+      "median": 0.5,
+      "min": 0.3333,
+      "max": 0.6667
+    },
+    "scene_intact": {
+      "n": 15,
+      "mean": 0.496,
+      "sd": 0.1275,
+      "median": 0.5,
+      "min": 0.35,
+      "max": 0.67
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.4555,
+      "sd": 0.1239,
+      "median": 0.5,
+      "min": 0.3333,
+      "max": 0.6
+    },
+    "words": {
+      "n": 15,
+      "mean": 23.1333,
+      "sd": 2.9244,
+      "median": 24.0,
+      "min": 18.0,
+      "max": 26.0
+    }
+  },
+  {
+    "condition": "plain",
+    "level": 4,
+    "visual_fidelity": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "scene_intact": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.4555,
+      "sd": 0.1239,
+      "median": 0.5,
+      "min": 0.3333,
+      "max": 0.6
+    },
+    "words": {
+      "n": 15,
+      "mean": 25.7333,
+      "sd": 1.4864,
+      "median": 26.0,
+      "min": 22.0,
+      "max": 28.0
+    }
+  },
+  {
+    "condition": "plain",
+    "level": 5,
+    "visual_fidelity": {
+      "n": 15,
+      "mean": 0.4722,
+      "sd": 0.1383,
+      "median": 0.5,
+      "min": 0.3333,
+      "max": 0.6667
+    },
+    "scene_intact": {
+      "n": 15,
+      "mean": 0.4947,
+      "sd": 0.1183,
+      "median": 0.5,
+      "min": 0.35,
+      "max": 0.67
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.4555,
+      "sd": 0.1239,
+      "median": 0.5,
+      "min": 0.3333,
+      "max": 0.6
+    },
+    "words": {
+      "n": 15,
+      "mean": 23.9333,
+      "sd": 1.831,
+      "median": 24.0,
+      "min": 20.0,
+      "max": 26.0
+    }
+  },
+  {
+    "condition": "plain",
+    "level": 6,
+    "visual_fidelity": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "scene_intact": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.4444,
+      "sd": 0.1271,
+      "median": 0.3333,
+      "min": 0.3333,
+      "max": 0.6
+    },
+    "words": {
+      "n": 15,
+      "mean": 25.1333,
+      "sd": 1.5976,
+      "median": 25.0,
+      "min": 22.0,
+      "max": 28.0
+    }
+  },
+  {
+    "condition": "plain",
+    "level": 7,
+    "visual_fidelity": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "scene_intact": {
+      "n": 0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": null,
+      "max": null
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.4444,
+      "sd": 0.1271,
+      "median": 0.3333,
+      "min": 0.3333,
+      "max": 0.6
+    },
+    "words": {
+      "n": 15,
+      "mean": 24.7333,
+      "sd": 2.2824,
+      "median": 25.0,
+      "min": 19.0,
+      "max": 28.0
+    }
+  },
+  {
+    "condition": "plain",
+    "level": 8,
+    "visual_fidelity": {
+      "n": 15,
+      "mean": 0.4422,
+      "sd": 0.1298,
+      "median": 0.3333,
+      "min": 0.3333,
+      "max": 0.6
+    },
+    "scene_intact": {
+      "n": 15,
+      "mean": 0.4633,
+      "sd": 0.106,
+      "median": 0.4,
+      "min": 0.35,
+      "max": 0.6
+    },
+    "text_coverage": {
+      "n": 15,
+      "mean": 0.4444,
+      "sd": 0.1271,
+      "median": 0.3333,
+      "min": 0.3333,
+      "max": 0.6
+    },
+    "words": {
+      "n": 15,
+      "mean": 22.4,
+      "sd": 2.0633,
+      "median": 22.0,
+      "min": 17.0,
+      "max": 26.0
+    }
+  }
+]

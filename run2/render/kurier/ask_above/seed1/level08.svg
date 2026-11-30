@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#f3f3f3"/>
+  <polygon points="430,150 560,150 560,320 430,320" fill="#1565c0"/>
+  <polygon points="430,150 500,100 630,100 560,150" fill="#42a5f5"/>
+  <polygon points="560,150 630,100 630,270 560,320" fill="#0d47a1"/>
+  <circle cx="150" cy="470" r="70" fill="none" stroke="#222" stroke-width="14"/>
+  <circle cx="390" cy="470" r="70" fill="none" stroke="#222" stroke-width="14"/>
+  <circle cx="150" cy="470" r="8" fill="#222"/>
+  <circle cx="390" cy="470" r="8" fill="#222"/>
+  <polyline points="150,470 230,350 340,350 260,470 150,470" fill="none" stroke="#222" stroke-width="10"/>
+  <polyline points="260,470 340,350 390,470" fill="none" stroke="#222" stroke-width="10"/>
+  <line x1="340" y1="350" x2="372" y2="308" stroke="#222" stroke-width="10"/>
+  <line x1="348" y1="308" x2="412" y2="308" stroke="#222" stroke-width="8"/>
+  <rect x="198" y="338" width="52" height="12" fill="#222"/>
+  <line x1="248" y1="455" x2="292" y2="455" stroke="#222" stroke-width="8"/>
+  <polygon points="210,360 250,290 270,300 236,372" fill="#333"/>
+  <line x1="248" y1="300" x2="390" y2="308" stroke="#333" stroke-width="10"/>
+  <line x1="220" y1="365" x2="260" y2="455" stroke="#333" stroke-width="10"/>
+  <line x1="248" y1="360" x2="292" y2="455" stroke="#333" stroke-width="10"/>
+  <circle cx="236" cy="258" r="28" fill="#e6c3a1"/>
+  <path d="M204 262c2-36 18-58 32-58s30 22 32 58h-14c-2-24-8-40-18-40s-16 16-18 40z" fill="#ff8c00"/>
+</svg>

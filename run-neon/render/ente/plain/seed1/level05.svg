@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#eef2f6"/>
+  <g transform="translate(335, 340) rotate(-14)" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -112 -52 L -208 -68 L -175 -46 L -222 -36 L -112 -28 Z" fill="#f97316" stroke="none"/>
+    <path d="M -112 -47 L -172 -56 L -152 -44 L -180 -38 L -112 -33 Z" fill="#fde047" stroke="none"/>
+    <path d="M -106 -16 L -196 -28 L -168 -10 L -210 2 L -106 8 Z" fill="#f97316" stroke="none"/>
+    <path d="M -106 -11 L -162 -18 L -146 -8 L -172 0 L -106 3 Z" fill="#fde047" stroke="none"/>
+    <path d="M 10 -22 C 22 -88, 66 -138, 108 -144 C 98 -106, 78 -62, 54 -22 Z" fill="#eab308"/>
+    <path d="M -78 44 L -132 66 L -144 52 L -126 76 L -146 84 L -114 82 L -74 56 Z" fill="#ea580c"/>
+    <path d="M -58 52 L -112 86 L -126 76 L -104 98 L -122 108 L -90 100 L -50 62 Z" fill="#f97316"/>
+    <path d="M -104 -2 C -122 -14, -124 -26, -108 -28 C -94 -30, -80 -22, -62 -24 C -28 -28, 22 -26, 62 -16 C 88 -10, 106 14, 96 42 C 84 74, 34 84, -22 76 C -70 68, -102 44, -104 -2 Z" fill="#facc15"/>
+    <path d="M -54 54 C -10 68, 46 66, 76 44" fill="none" stroke="#fef08a" stroke-width="8"/>
+    <path d="M -98 -18 L -116 -22 L -116 6 L -98 2 Z" fill="#475569"/>
+    <rect x="-98" y="-26" width="104" height="34" rx="17" fill="#94a3b8"/>
+    <path d="M -104 -54 L -122 -58 L -122 -26 L -104 -30 Z" fill="#475569"/>
+    <rect x="-104" y="-62" width="114" height="38" rx="19" fill="#cbd5e1"/>
+    <line x1="-84" y1="-50" x2="-6" y2="-50" stroke="#f8fafc" stroke-width="6"/>
+    <rect x="-74" y="-64" width="16" height="72" rx="4" fill="#64748b"/>
+    <rect x="-26" y="-64" width="16" height="72" rx="4" fill="#64748b"/>
+    <path d="M -66 8 C -60 44, -44 64, -28 72" fill="none" stroke="#334155" stroke-width="10"/>
+    <path d="M -18 8 C -10 46, 12 68, 34 72" fill="none" stroke="#334155" stroke-width="10"/>
+    <path d="M 48 -8 C 54 -40, 74 -72, 108 -76 C 142 -80, 166 -54, 164 -24 C 162 8, 134 26, 102 22 C 80 20, 62 12, 48 -8 Z" fill="#facc15"/>
+    <path d="M 102 -74 C 98 -90, 112 -96, 118 -84 C 124 -94, 136 -86, 128 -72" fill="#facc15"/>
+    <path d="M 156 -38 C 184 -42, 214 -34, 216 -18 C 218 -4, 190 4, 152 -2 Z" fill="#f97316"/>
+    <path d="M 160 -16 C 182 -14, 200 -16, 212 -20" fill="none" stroke="#1e293b" stroke-width="4"/>
+    <circle cx="134" cy="-42" r="9" fill="#1e293b" stroke="none"/>
+    <circle cx="137" cy="-45" r="3" fill="#ffffff" stroke="none"/>
+    <path d="M 24 14 C -4 26, -54 78, -68 124 C -20 112, 26 78, 52 30 C 56 20, 44 8, 24 14 Z" fill="#fde047"/>
+  </g>
+</svg>

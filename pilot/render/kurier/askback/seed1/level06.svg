@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <!-- Background: Winter sky -->
+  <rect x="0" y="0" width="640" height="640" fill="#E0F2F7"/>
+
+  <!-- Ground: Snow-covered cobblestone street -->
+  <rect x="0" y="480" width="640" height="160" fill="#B0BEC5"/>
+  <!-- Cobblestone texture (simplified) -->
+  <g fill="#90A4AE">
+    <rect x="0" y="480" width="640" height="10" opacity="0.3"/>
+    <rect x="0" y="495" width="640" height="10" opacity="0.3"/>
+    <rect x="0" y="510" width="640" height="10" opacity="0.3"/>
+    <rect x="0" y="525" width="640" height="10" opacity="0.3"/>
+    <rect x="0" y="540" width="640" height="10" opacity="0.3"/>
+    <rect x="0" y="555" width="640" height="10" opacity="0.3"/>
+    <rect x="0" y="570" width="640" height="10" opacity="0.3"/>
+    <rect x="0" y="585" width="640" height="10" opacity="0.3"/>
+    <rect x="0" y="600" width="640" height="10" opacity="0.3"/>
+    <rect x="0" y="615" width="640" height="10" opacity="0.3"/>
+    <rect x="0" y="630" width="640" height="10" opacity="0.3"/>
+  </g>
+
+  <!-- Distant city buildings (simplified, snowy) -->
+  <g fill="#CFD8DC">
+    <rect x="50" y="300" width="80" height="180"/>
+    <rect x="150" y="250" width="70" height="230"/>
+    <rect x="230" y="320" width="90" height="160"/>
+    <rect x="340" y="280" width="60" height="200"/>
+    <rect x="420" y="350" width="100" height="130"/>
+    <rect x="540" y="290" width="70" height="190"/>
+  </g>
+
+  <!-- Bicycle Courier -->
+  <g transform="translate(320, 400) scale(0.8)">
+    <!-- Body -->
+    <ellipse cx="0" cy="0" rx="30" ry="60" fill="#424242"/>
+    <!-- Legs -->
+    <path d="M-15 60 L-30 120 L-10 120 L0 60 Z" fill="#424242"/>
+    <path d="M15 60 L30 120 L10 120 L0 60 Z" fill="#424242"/>
+    <!-- Arms -->
+    <path d="M-30 -30 L-60 20 L-40 30 L-10 -20 Z" fill="#424242"/>
+    <path d="M30 -30 L60 20 L40 30 L10 -20 Z" fill="#424242"/>
+    <!-- Head -->
+    <circle cx="0" cy="-70" r="25" fill="#FFDDC1"/>
+    <!-- Orange Helmet -->
+    <path d="M-30 -80 Q 0 -120 30 -80 L 25 -60 Q 0 -90 -25 -60 Z" fill="#FF5722"/>
+    <!-- Goggles (optional, for winter feel) -->
+    <rect x="-15" y="-75" width="30" height="10" fill="#212121" rx="3"/>
+
+    <!-- Bicycle (simplified) -->
+    <g transform="translate(0, 100)">
+      <!-- Wheels -->
+      <circle cx="-60" cy="0" r="30" fill="#212121" stroke="#424242" stroke-width="5"/>
+      <circle cx="60" cy="0" r="30" fill="#212121" stroke="#424242" stroke-width="5"/>
+      <!-- Frame -->
+      <path d="M-60 0 L0 -30 L60 0 L0 30 Z" fill="none" stroke="#424242" stroke-width="8"/>
+      <path d="M0 -30 L0 -50" fill="none" stroke="#424242" stroke-width="8"/>
+      <path d="M0 -50 L-20 -60" fill="none" stroke="#424242" stroke-width="8"/>
+      <path d="M0 -50 L20 -60" fill="none" stroke="#424242" stroke-width="8"/>
+    </g>
+  </g>
+
+  <!-- Giant Blue Cube -->
+  <g transform="translate(450, 280) scale(1.2)">
+    <!-- Back face -->
+    <rect x="0" y="0" width="100" height="100" fill="#2196F3"/>
+    <!-- Top face -->
+    <path d="M0 0 L50 -50 L150 -50 L100 0 Z" fill="#64B5F6"/>
+    <!-- Right face -->
+    <path d="M100 0 L150 -50 L150 50 L100 100 Z" fill="#42A5F5"/>
+  </g>
+
+  <!-- Black Cat on the Cube -->
+  <g transform="translate(480, 250) scale(0.6)">
+    <!-- Body -->
+    <ellipse cx="0" cy="0" rx="30" ry="20" fill="#000000"/>
+    <!-- Head -->
+    <circle cx="25" cy="-20" r="15" fill="#000000"/>
+    <!-- Ears -->
+    <path d="M15 -30 L25 -40 L35 -30 Z" fill="#000000"/>
+    <path d="M30 -30 L40 -40 L50 -30 Z" fill="#000000"/>
+    <!-- Tail -->
+    <path d="M-30 0 Q -50 -20 -40 -40" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round"/>
+    <!-- Eyes (optional) -->
+    <circle cx="20" cy="-25" r="2" fill="#FFFFFF"/>
+    <circle cx="30" cy="-25" r="2" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Snowflakes (simplified) -->
+  <g fill="#FFFFFF" opacity="0.7">
+    <circle cx="50" cy="50" r="3"/>
+    <circle cx="120" cy="100" r="2"/>
+    <circle cx="200" cy="70" r="4"/>
+    <circle cx="300" cy="120" r="2.5"/>
+    <circle cx="400" cy="60" r="3.5"/>
+    <circle cx="500" cy="110" r="2"/>
+    <circle cx="600" cy="80" r="3"/>
+    <circle cx="80" cy="200" r="2.5"/>
+    <circle cx="180" cy="150" r="3"/>
+    <circle cx="250" cy="220" r="2"/>
+    <circle cx="350" cy="180" r="4"/>
+    <circle cx="450" cy="230" r="2.5"/>
+    <circle cx="550" cy="170" r="3.5"/>
+  </g>
+
+</svg>

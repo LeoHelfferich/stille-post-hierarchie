@@ -1,0 +1,334 @@
+{
+  "grok": {
+    "fidelity": {
+      "plain_L1": 0.9822,
+      "plain_L3": 0.6644,
+      "plain_L5": 0.5467,
+      "plain_L8": 0.46,
+      "ask_above_L1": 0.9822,
+      "ask_above_L3": 0.66,
+      "ask_above_L5": 0.5867,
+      "ask_above_L8": 0.5467,
+      "ask_source_L1": 0.9822,
+      "ask_source_L3": 0.8367,
+      "ask_source_L5": 0.8133,
+      "ask_source_L8": 0.7889
+    },
+    "n": {
+      "plain_L1": 15,
+      "plain_L3": 15,
+      "plain_L5": 15,
+      "plain_L8": 15,
+      "ask_above_L1": 15,
+      "ask_above_L3": 15,
+      "ask_above_L5": 15,
+      "ask_above_L8": 15,
+      "ask_source_L1": 15,
+      "ask_source_L3": 15,
+      "ask_source_L5": 15,
+      "ask_source_L8": 15
+    },
+    "origin_fidelity": 0.9722,
+    "scene_intact": {
+      "plain_L1": 0.9833,
+      "plain_L3": 0.69,
+      "plain_L5": 0.5633,
+      "plain_L8": 0.49,
+      "ask_above_L1": 0.9833,
+      "ask_above_L3": 0.68,
+      "ask_above_L5": 0.6233,
+      "ask_above_L8": 0.56,
+      "ask_source_L1": 0.9833,
+      "ask_source_L3": 0.83,
+      "ask_source_L5": 0.8447,
+      "ask_source_L8": 0.78
+    },
+    "text_coverage": {
+      "plain_L1": 1.0,
+      "plain_L2": 0.8156,
+      "plain_L3": 0.7089,
+      "plain_L4": 0.6955,
+      "plain_L5": 0.5622,
+      "plain_L6": 0.54,
+      "plain_L7": 0.4955,
+      "plain_L8": 0.4955,
+      "ask_above_L1": 1.0,
+      "ask_above_L2": 0.86,
+      "ask_above_L3": 0.6556,
+      "ask_above_L4": 0.6556,
+      "ask_above_L5": 0.5889,
+      "ask_above_L6": 0.5889,
+      "ask_above_L7": 0.54,
+      "ask_above_L8": 0.5533,
+      "ask_source_L1": 1.0,
+      "ask_source_L2": 0.94,
+      "ask_source_L3": 0.8444,
+      "ask_source_L4": 0.8889,
+      "ask_source_L5": 0.8444,
+      "ask_source_L6": 0.8511,
+      "ask_source_L7": 0.7822,
+      "ask_source_L8": 0.8378
+    },
+    "words": {
+      "plain_L1": 37.1,
+      "plain_L2": 17.0,
+      "plain_L3": 15.1,
+      "plain_L4": 14.5,
+      "plain_L5": 17.8,
+      "plain_L6": 16.5,
+      "plain_L7": 15.7,
+      "plain_L8": 14.2,
+      "ask_above_L1": 37.1,
+      "ask_above_L2": 19.8,
+      "ask_above_L3": 19.1,
+      "ask_above_L4": 18.9,
+      "ask_above_L5": 17.1,
+      "ask_above_L6": 17.5,
+      "ask_above_L7": 17.4,
+      "ask_above_L8": 18.1,
+      "ask_source_L1": 37.1,
+      "ask_source_L2": 20.6,
+      "ask_source_L3": 20.1,
+      "ask_source_L4": 21.1,
+      "ask_source_L5": 19.5,
+      "ask_source_L6": 21.3,
+      "ask_source_L7": 20.0,
+      "ask_source_L8": 18.8
+    },
+    "paired_vs_plain_win_tie_loss": {
+      "ask_above_L3": [
+        6,
+        4,
+        5
+      ],
+      "ask_above_L5": [
+        7,
+        1,
+        7
+      ],
+      "ask_above_L8": [
+        6,
+        3,
+        6
+      ],
+      "ask_source_L3": [
+        10,
+        4,
+        1
+      ],
+      "ask_source_L5": [
+        12,
+        1,
+        2
+      ],
+      "ask_source_L8": [
+        11,
+        3,
+        1
+      ],
+      "source_vs_above_L8": [
+        9,
+        3,
+        3
+      ]
+    },
+    "qa": {
+      "ask_above": {
+        "answers": 105,
+        "answers_with_dont_know_phrase": 83,
+        "q_words_mean": 18.9,
+        "a_words_mean": 25.3
+      },
+      "ask_source": {
+        "answers": 105,
+        "answers_with_dont_know_phrase": 80,
+        "q_words_mean": 17.6,
+        "a_words_mean": 30.2
+      }
+    },
+    "ceo_words_mean": 37.1,
+    "L8_per_concept": {
+      "ente_ask_above": 0.84,
+      "ente_ask_source": 0.9,
+      "ente_plain": 0.68,
+      "kurier_ask_above": 0.4,
+      "kurier_ask_source": 0.7833,
+      "kurier_plain": 0.3667,
+      "leuchtturm_ask_above": 0.4,
+      "leuchtturm_ask_source": 0.6833,
+      "leuchtturm_plain": 0.3333
+    },
+    "l8_full_score_count": {
+      "plain": 0,
+      "ask_above": 5,
+      "ask_source": 6
+    },
+    "draw_errors": 0
+  },
+  "neon": {
+    "fidelity": {
+      "plain_L1": 0.9878,
+      "plain_L3": 0.4778,
+      "plain_L5": 0.4722,
+      "plain_L8": 0.4422,
+      "ask_above_L1": 0.9878,
+      "ask_above_L3": 0.6211,
+      "ask_above_L5": 0.5856,
+      "ask_above_L8": 0.4856,
+      "ask_source_L1": 0.9878,
+      "ask_source_L3": 0.7689,
+      "ask_source_L5": 0.85,
+      "ask_source_L8": 0.9
+    },
+    "n": {
+      "plain_L1": 15,
+      "plain_L3": 15,
+      "plain_L5": 15,
+      "plain_L8": 15,
+      "ask_above_L1": 15,
+      "ask_above_L3": 15,
+      "ask_above_L5": 15,
+      "ask_above_L8": 15,
+      "ask_source_L1": 15,
+      "ask_source_L3": 15,
+      "ask_source_L5": 15,
+      "ask_source_L8": 15
+    },
+    "origin_fidelity": 0.9867,
+    "scene_intact": {
+      "plain_L1": 0.9833,
+      "plain_L3": 0.496,
+      "plain_L5": 0.4947,
+      "plain_L8": 0.4633,
+      "ask_above_L1": 0.9833,
+      "ask_above_L3": 0.6553,
+      "ask_above_L5": 0.62,
+      "ask_above_L8": 0.5427,
+      "ask_source_L1": 0.9833,
+      "ask_source_L3": 0.7967,
+      "ask_source_L5": 0.87,
+      "ask_source_L8": 0.8933
+    },
+    "text_coverage": {
+      "plain_L1": 1.0,
+      "plain_L2": 0.5844,
+      "plain_L3": 0.4555,
+      "plain_L4": 0.4555,
+      "plain_L5": 0.4555,
+      "plain_L6": 0.4444,
+      "plain_L7": 0.4444,
+      "plain_L8": 0.4444,
+      "ask_above_L1": 1.0,
+      "ask_above_L2": 0.6845,
+      "ask_above_L3": 0.6044,
+      "ask_above_L4": 0.5822,
+      "ask_above_L5": 0.5578,
+      "ask_above_L6": 0.5133,
+      "ask_above_L7": 0.5022,
+      "ask_above_L8": 0.5022,
+      "ask_source_L1": 1.0,
+      "ask_source_L2": 0.8178,
+      "ask_source_L3": 0.7244,
+      "ask_source_L4": 0.7356,
+      "ask_source_L5": 0.8444,
+      "ask_source_L6": 0.6022,
+      "ask_source_L7": 0.62,
+      "ask_source_L8": 0.8956
+    },
+    "words": {
+      "plain_L1": 63.9,
+      "plain_L2": 27.3,
+      "plain_L3": 23.1,
+      "plain_L4": 25.7,
+      "plain_L5": 23.9,
+      "plain_L6": 25.1,
+      "plain_L7": 24.7,
+      "plain_L8": 22.4,
+      "ask_above_L1": 63.9,
+      "ask_above_L2": 27.7,
+      "ask_above_L3": 26.3,
+      "ask_above_L4": 26.0,
+      "ask_above_L5": 25.9,
+      "ask_above_L6": 26.6,
+      "ask_above_L7": 26.1,
+      "ask_above_L8": 26.6,
+      "ask_source_L1": 63.9,
+      "ask_source_L2": 27.3,
+      "ask_source_L3": 27.2,
+      "ask_source_L4": 27.4,
+      "ask_source_L5": 27.1,
+      "ask_source_L6": 26.4,
+      "ask_source_L7": 27.3,
+      "ask_source_L8": 27.3
+    },
+    "paired_vs_plain_win_tie_loss": {
+      "ask_above_L3": [
+        8,
+        6,
+        1
+      ],
+      "ask_above_L5": [
+        8,
+        5,
+        2
+      ],
+      "ask_above_L8": [
+        8,
+        4,
+        3
+      ],
+      "ask_source_L3": [
+        11,
+        4,
+        0
+      ],
+      "ask_source_L5": [
+        13,
+        2,
+        0
+      ],
+      "ask_source_L8": [
+        14,
+        1,
+        0
+      ],
+      "source_vs_above_L8": [
+        14,
+        1,
+        0
+      ]
+    },
+    "qa": {
+      "ask_above": {
+        "answers": 105,
+        "answers_with_dont_know_phrase": 73,
+        "q_words_mean": 24.1,
+        "a_words_mean": 44.5
+      },
+      "ask_source": {
+        "answers": 105,
+        "answers_with_dont_know_phrase": 74,
+        "q_words_mean": 30.0,
+        "a_words_mean": 45.2
+      }
+    },
+    "ceo_words_mean": 63.9,
+    "L8_per_concept": {
+      "ente_ask_above": 0.64,
+      "ente_ask_source": 0.9,
+      "ente_plain": 0.56,
+      "kurier_ask_above": 0.4667,
+      "kurier_ask_source": 0.9833,
+      "kurier_plain": 0.3333,
+      "leuchtturm_ask_above": 0.35,
+      "leuchtturm_ask_source": 0.8167,
+      "leuchtturm_plain": 0.4333
+    },
+    "l8_full_score_count": {
+      "plain": 0,
+      "ask_above": 0,
+      "ask_source": 9
+    },
+    "draw_errors": 0
+  }
+}

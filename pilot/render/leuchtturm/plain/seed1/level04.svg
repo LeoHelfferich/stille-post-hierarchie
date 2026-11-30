@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <!-- Dark Sky with Stars -->
+  <rect x="0" y="0" width="640" height="640" fill="#1A237E"/>
+  <circle cx="100" cy="80" r="3" fill="white"/>
+  <circle cx="250" cy="50" r="2" fill="white"/>
+  <circle cx="400" cy="120" r="4" fill="white"/>
+  <circle cx="550" cy="90" r="3" fill="white"/>
+  <circle cx="180" cy="150" r="2" fill="white"/>
+  <circle cx="480" cy="180" r="3" fill="white"/>
+
+  <!-- Ocean -->
+  <path d="M0 380 Q160 360 320 380 T640 380 L640 640 L0 640 Z" fill="#2196F3"/>
+
+  <!-- Rocky Ground for Lighthouse -->
+  <path d="M320 640 L220 380 C200 350 250 320 280 320 C310 320 340 300 370 320 C400 340 420 380 440 400 L420 640 Z" fill="#616161"/>
+  <path d="M280 640 L200 450 C180 430 200 400 230 400 C260 400 290 380 320 400 C350 420 370 450 390 470 L350 640 Z" fill="#424242"/>
+
+  <!-- Lighthouse (Red and White) -->
+  <!-- Base -->
+  <rect x="290" y="300" width="60" height="20" fill="#B71C1C"/>
+  <!-- Tower segments -->
+  <rect x="295" y="280" width="50" height="20" fill="white"/>
+  <rect x="290" y="260" width="60" height="20" fill="#B71C1C"/>
+  <rect x="295" y="240" width="50" height="20" fill="white"/>
+  <rect x="290" y="220" width="60" height="20" fill="#B71C1C"/>
+  <rect x="295" y="200" width="50" height="20" fill="white"/>
+  <rect x="290" y="180" width="60" height="20" fill="#B71C1C"/>
+
+  <!-- Lighthouse Gallery -->
+  <rect x="280" y="160" width="80" height="20" fill="#424242"/>
+  <circle cx="320" cy="155" r="5" fill="#B0BEC5"/>
+  <circle cx="300" cy="155" r="5" fill="#B0BEC5"/>
+  <circle cx="340" cy="155" r="5" fill="#B0BEC5"/>
+
+  <!-- Lantern Room -->
+  <rect x="300" y="140" width="40" height="20" fill="#B0BEC5"/>
+  <circle cx="320" cy="130" r="15" fill="#FFEB3B"/>
+
+  <!-- Lighthouse Keeper -->
+  <circle cx="320" cy="170" r="8" fill="#FFEB3B"/> <!-- Head -->
+  <rect x="315" y="178" width="10" height="15" fill="#4CAF50"/> <!-- Body -->
+  <rect x="310" y="180" width="5" height="10" fill="#4CAF50" transform="rotate(20 310 180)"/> <!-- Arm waving -->
+  <rect x="325" y="180" width="5" height="10" fill="#4CAF50"/> <!-- Other arm -->
+  <ellipse cx="320" cy="165" rx="10" ry="5" fill="#2196F3"/> <!-- Blue Hat -->
+
+  <!-- Yellow Sailboat -->
+  <!-- Hull -->
+  <path d="M50 450 Q150 430 250 450 L240 480 Q140 500 40 480 Z" fill="#FFEB3B"/>
+  <!-- Mast -->
+  <rect x="150" y="350" width="5" height="90" fill="#795548"/>
+  <!-- Sail -->
+  <path d="M155 350 L200 380 L155 430 Z" fill="#FFEB3B"/>
+  <path d="M150 350 L100 380 L150 430 Z" fill="#FFEB3B"/>
+
+</svg>

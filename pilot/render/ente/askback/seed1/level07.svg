@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <defs>
+    <linearGradient id="sunsetGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700"/>
+      <stop offset="50%" style="stop-color:#FFA500"/>
+      <stop offset="100%" style="stop-color:#FF6347"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Sunset Background -->
+  <rect x="0" y="0" width="640" height="640" fill="url(#sunsetGradient)"/>
+
+  <!-- Puddle -->
+  <path d="M0 480 C100 580, 540 580, 640 480 L640 640 L0 640 Z" fill="#00008B"/>
+  <path d="M0 480 C100 580, 540 580, 640 480 L640 640 L0 640 Z" fill="#0000CD" opacity="0.5"/>
+
+  <!-- Flying Rubber Duck -->
+  <g transform="translate(320, 280) rotate(-10)" filter="url(#shadow)">
+    <!-- Duck Body -->
+    <ellipse cx="0" cy="0" rx="90" ry="70" fill="#FFD700"/>
+    <!-- Duck Head -->
+    <circle cx="90" cy="-40" r="50" fill="#FFD700"/>
+    <!-- Duck Beak -->
+    <path d="M110 -50 L150 -35 L110 -20 Z" fill="#FFA500"/>
+    <!-- Duck Eye -->
+    <circle cx="95" cy="-55" r="10" fill="#000000"/>
+
+    <!-- Jetpack -->
+    <g transform="translate(-80, 20)">
+      <!-- Jetpack Body -->
+      <rect x="-30" y="-40" width="60" height="80" rx="15" ry="15" fill="#C0C0C0"/>
+      <!-- Jetpack Thrusters -->
+      <ellipse cx="-15" cy="50" rx="15" ry="25" fill="#808080"/>
+      <ellipse cx="15" cy="50" rx="15" ry="25" fill="#808080"/>
+      <!-- Jetpack Flames -->
+      <path d="M-15 75 Q-25 95 -15 115 Q-5 95 -15 75 Z" fill="#FF4500"/>
+      <path d="M15 75 Q5 95 15 115 Q25 95 15 75 Z" fill="#FF4500"/>
+      <path d="M-15 75 Q-20 85 -15 95 Q-10 85 -15 75 Z" fill="#FFFF00"/>
+      <path d="M15 75 Q10 85 15 95 Q20 85 15 75 Z" fill="#FFFF00"/>
+    </g>
+  </g>
+
+  <!-- Reflection of Duck in Puddle -->
+  <g transform="translate(320, 280) scale(1, -1) translate(0, 480) rotate(-10)">
+    <g transform="translate(0, 200)">
+      <!-- Duck Body Reflection -->
+      <ellipse cx="0" cy="0" rx="90" ry="70" fill="#FFD700" opacity="0.3"/>
+      <!-- Duck Head Reflection -->
+      <circle cx="90" cy="-40" r="50" fill="#FFD700" opacity="0.3"/>
+      <!-- Duck Beak Reflection -->
+      <path d="M110 -50 L150 -35 L110 -20 Z" fill="#FFA500" opacity="0.3"/>
+      <!-- Duck Eye Reflection -->
+      <circle cx="95" cy="-55" r="10" fill="#000000" opacity="0.3"/>
+
+      <!-- Jetpack Reflection -->
+      <g transform="translate(-80, 20)">
+        <!-- Jetpack Body Reflection -->
+        <rect x="-30" y="-40" width="60" height="80" rx="15" ry="15" fill="#C0C0C0" opacity="0.3"/>
+        <!-- Jetpack Thrusters Reflection -->
+        <ellipse cx="-15" cy="50" rx="15" ry="25" fill="#808080" opacity="0.3"/>
+        <ellipse cx="15" cy="50" rx="15" ry="25" fill="#808080" opacity="0.3"/>
+        <!-- Jetpack Flames Reflection -->
+        <path d="M-15 75 Q-25 95 -15 115 Q-5 95 -15 75 Z" fill="#FF4500" opacity="0.2"/>
+        <path d="M15 75 Q5 95 15 115 Q25 95 15 75 Z" fill="#FF4500" opacity="0.2"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <!-- Sky (light blue) -->
+  <rect x="0" y="0" width="640" height="640" fill="#ADD8E6"/>
+
+  <!-- Cobblestone ground -->
+  <g id="cobblestones">
+    <rect x="0" y="450" width="640" height="190" fill="#808080"/>
+    <rect x="0" y="460" width="640" height="180" fill="#696969"/>
+    <rect x="10" y="470" width="620" height="160" fill="#505050"/>
+    <!-- Cobblestone texture -->
+    <g fill="#404040">
+      <circle cx="50" cy="500" r="8"/>
+      <circle cx="120" cy="530" r="7"/>
+      <circle cx="200" cy="490" r="9"/>
+      <circle cx="280" cy="550" r="6"/>
+      <circle cx="350" cy="510" r="8"/>
+      <circle cx="430" cy="570" r="7"/>
+      <circle cx="500" cy="520" r="9"/>
+      <circle cx="580" cy="480" r="6"/>
+      <circle cx="100" cy="470" r="5"/>
+      <circle cx="180" cy="560" r="8"/>
+      <circle cx="250" cy="500" r="7"/>
+      <circle cx="320" cy="580" r="9"/>
+      <circle cx="400" cy="490" r="6"/>
+      <circle cx="480" cy="540" r="8"/>
+      <circle cx="550" cy="500" r="7"/>
+    </g>
+  </g>
+
+  <!-- Snowflakes -->
+  <g id="snowflakes" fill="#FFFFFF">
+    <circle cx="150" cy="550" r="10"/>
+    <circle cx="200" cy="500" r="12"/>
+    <circle cx="300" cy="580" r="8"/>
+    <circle cx="450" cy="480" r="15"/>
+    <circle cx="550" cy="530" r="10"/>
+    <circle cx="100" cy="100" r="5"/>
+    <circle cx="200" cy="50" r="7"/>
+    <circle cx="350" cy="120" r="6"/>
+    <circle cx="500" cy="70" r="8"/>
+    <circle cx="50" cy="200" r="6"/>
+    <circle cx="150" cy="250" r="7"/>
+    <circle cx="300" cy="220" r="5"/>
+    <circle cx="450" cy="280" r="8"/>
+    <circle cx="580" cy="180" r="6"/>
+    <circle cx="120" cy="350" r="9"/>
+    <circle cx="250" cy="400" r="11"/>
+    <circle cx="400" cy="320" r="7"/>
+    <circle cx="520" cy="380" r="10"/>
+  </g>
+
+  <!-- Large Blue Cube -->
+  <rect x="180" y="300" width="280" height="280" fill="#4169E1"/>
+  <polygon points="460 300, 500 260, 500 540, 460 580" fill="#365BBF"/>
+  <polygon points="180 300, 220 260, 500 260, 460 300" fill="#5A80E6"/>
+
+  <!-- Bicycle Courier -->
+  <g id="courier">
+    <!-- Wheels -->
+    <circle cx="250" cy="590" r="40" fill="#000000"/>
+    <circle cx="400" cy="590" r="40" fill="#000000"/>
+    <!-- Frame -->
+    <path d="M250 590 L325 500 L400 590" stroke="#696969" stroke-width="10" fill="none"/>
+    <path d="M325 500 L325 400" stroke="#696969" stroke-width="10" fill="none"/>
+    <path d="M250 590 L325 500 L400 590" stroke="#696969" stroke-width="10" fill="none"/>
+    <rect x="240" y="580" width="170" height="20" fill="#696969"/>
+    <!-- Seat -->
+    <rect x="300" y="490" width="50" height="10" fill="#8B4513"/>
+    <!-- Handlebars -->
+    <path d="M325 400 L300 380 L280 385" stroke="#696969" stroke-width="8" fill="none"/>
+    <path d="M325 400 L350 380 L370 385" stroke="#696969" stroke-width="8" fill="none"/>
+
+    <!-- Rider's body -->
+    <circle cx="325" cy="400" r="15" fill="#8B4513"/> <!-- Neck/upper body -->
+    <rect x="300" y="350" width="50" height="50" fill="#8B4513"/> <!-- Torso -->
+    <!-- Arms -->
+    <path d="M300 360 L280 380" stroke="#8B4513" stroke-width="10"/>
+    <path d="M350 360 L370 380" stroke="#8B4513" stroke-width="10"/>
+    <!-- Legs -->
+    <path d="M310 400 L280 480" stroke="#8B4513" stroke-width="10"/>
+    <path d="M340 400 L370 480" stroke="#8B4513" stroke-width="10"/>
+
+    <!-- Head with orange helmet -->
+    <circle cx="325" cy="330" r="25" fill="#FFA500"/> <!-- Helmet -->
+    <path d="M315 320 C310 310, 340 310, 335 320" fill="#000000"/> <!-- Visor/shadow -->
+    <rect x="300" y="360" width="50" height="10" fill="#000000"/> <!-- Helmet strap -->
+  </g>
+
+  <!-- Black Cat on the Blue Cube -->
+  <g id="cat" transform="translate(320, 280) scale(0.7)">
+    <!-- Body -->
+    <ellipse cx="0" cy="0" rx="40" ry="30" fill="#000000"/>
+    <!-- Head -->
+    <circle cx="30" cy="-30" r="20" fill="#000000"/>
+    <!-- Ears -->
+    <polygon points="20 -45, 30 -60, 40 -45" fill="#000000"/>
+    <polygon points="40 -45, 50 -60, 60 -45" fill="#000000"/>
+    <!-- Eyes -->
+    <circle cx="25" cy="-35" r="3" fill="#FFFF00"/>
+    <circle cx="35" cy="-35" r="3" fill="#FFFF00"/>
+    <!-- Nose -->
+    <circle cx="30" cy="-28" r="2" fill="#FFC0CB"/>
+    <!-- Tail -->
+    <path d="M-30 10 Q-50 -10, -60 0 Q-70 20, -50 30" stroke="#000000" stroke-width="8" fill="none"/>
+  </g>
+
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="640" fill="#87CEEB"/>
+  <circle cx="500" cy="140" r="100" fill="#FFD700"/>
+  <path d="M0 480 Q160 520 320 480 T640 480 L640 640 L0 640 Z" fill="#4682B4"/>
+  <ellipse cx="320" cy="500" rx="200" ry="40" fill="#00008B"/>
+  <g transform="translate(320, 380)">
+    <path d="M-60 -40 C-100 -80 -80 -140 -20 -140 C40 -140 60 -80 20 -40 C60 -20 80 40 40 60 C0 80 -40 80 -60 60 C-100 40 -100 -20 -60 -40 Z" fill="#FFD700"/>
+    <path d="M-20 -100 C-40 -100 -50 -110 -50 -120 C-50 -130 -40 -140 -20 -140 C0 -140 10 -130 10 -120 C10 -110 0 -100 -20 -100 Z" fill="#FFA500"/>
+    <path d="M-20 -100 C-40 -100 -50 -110 -50 -120 C-50 -130 -40 -140 -20 -140 C0 -140 10 -130 10 -120 C10 -110 0 -100 -20 -100 Z" fill="#FFA500"/>
+    <circle cx="-40" cy="-60" r="8" fill="#000000"/>
+    <circle cx="10" cy="-60" r="8" fill="#000000"/>
+    <path d="M-20 40 C-30 50 -10 50 0 40" fill="none" stroke="#000000" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-60 0 C-80 0 -80 20 -60 20 C-40 20 -40 0 -60 0 Z" fill="#FFA500"/>
+    <path d="M20 0 C40 0 40 20 20 20 C0 20 0 0 20 0 Z" fill="#FFA500"/>
+    <rect x="-30" y="60" width="60" height="40" rx="10" ry="10" fill="#8B0000"/>
+    <rect x="-40" y="70" width="20" height="60" rx="5" ry="5" fill="#8B0000"/>
+    <rect x="20" y="70" width="20" height="60" rx="5" ry="5" fill="#8B0000"/>
+    <path d="M-30 130 C-30 150 -10 150 -10 130 Z" fill="#FF4500"/>
+    <path d="M30 130 C30 150 10 150 10 130 Z" fill="#FF4500"/>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <!-- Sunset Background -->
+  <rect x="0" y="0" width="640" height="640" fill="#FFA500"/>
+  <rect x="0" y="320" width="640" height="320" fill="#FF8C00"/>
+  <circle cx="320" cy="150" r="100" fill="#FFD700"/>
+
+  <!-- Blue Puddle -->
+  <ellipse cx="320" cy="550" rx="250" ry="80" fill="#0000FF"/>
+
+  <!-- Yellow Duck -->
+  <g transform="translate(320, 300) scale(0.8)">
+    <!-- Body -->
+    <ellipse cx="0" cy="0" rx="80" ry="60" fill="#FFD700"/>
+    <!-- Head -->
+    <circle cx="80" cy="-40" r="45" fill="#FFD700"/>
+    <!-- Beak -->
+    <polygon points="110,-40 150,-30 110,-20" fill="#FFA500"/>
+    <!-- Eye -->
+    <circle cx="90" cy="-50" r="8" fill="black"/>
+
+    <!-- Silver Jetpack -->
+    <g transform="translate(-80, 0)">
+      <!-- Main body of jetpack -->
+      <rect x="-30" y="-40" width="60" height="80" rx="10" ry="10" fill="#C0C0C0"/>
+      <!-- Nozzles -->
+      <rect x="-20" y="40" width="20" height="30" rx="5" ry="5" fill="#808080"/>
+      <rect x="0" y="40" width="20" height="30" rx="5" ry="5" fill="#808080"/>
+      <!-- Flames (optional, but adds to "flying") -->
+      <path d="M-10 70 L-15 85 L-5 80 L0 90 L5 80 L10 85 L-10 70 Z" fill="#FF4500"/>
+      <path d="M10 70 L5 85 L15 80 L20 90 L25 80 L30 85 L10 70 Z" fill="#FF4500"/>
+    </g>
+  </g>
+</svg>

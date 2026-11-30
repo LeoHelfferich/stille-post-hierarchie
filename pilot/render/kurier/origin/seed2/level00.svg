@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="640" fill="#ADD8E6"/>
+  
+  <!-- Kopfsteinpflaster-Platz -->
+  <path d="M0 350 L0 640 L640 640 L640 350 Z" fill="#8B4513"/>
+  <g fill="#A0522D">
+    <circle cx="50" cy="400" r="10"/>
+    <circle cx="120" cy="420" r="10"/>
+    <circle cx="80" cy="460" r="10"/>
+    <circle cx="180" cy="480" r="10"/>
+    <circle cx="250" cy="450" r="10"/>
+    <circle cx="320" cy="470" r="10"/>
+    <circle cx="400" cy="440" r="10"/>
+    <circle cx="480" cy="460" r="10"/>
+    <circle cx="550" cy="430" r="10"/>
+    <circle cx="600" cy="480" r="10"/>
+    <circle cx="30" cy="520" r="10"/>
+    <circle cx="100" cy="540" r="10"/>
+    <circle cx="160" cy="510" r="10"/>
+    <circle cx="220" cy="560" r="10"/>
+    <circle cx="290" cy="530" r="10"/>
+    <circle cx="360" cy="580" r="10"/>
+    <circle cx="430" cy="550" r="10"/>
+    <circle cx="500" cy="600" r="10"/>
+    <circle cx="570" cy="570" r="10"/>
+    <circle cx="620" cy="620" r="10"/>
+    <circle cx="70" cy="600" r="10"/>
+    <circle cx="140" cy="580" r="10"/>
+    <circle cx="200" cy="620" r="10"/>
+    <circle cx="270" cy="600" r="10"/>
+    <circle cx="340" cy="630" r="10"/>
+    <circle cx="410" cy="610" r="10"/>
+    <circle cx="480" cy="630" r="10"/>
+    <circle cx="550" cy="610" r="10"/>
+  </g>
+
+  <!-- Fahrradkurier mit Fahrrad -->
+  <g transform="translate(300, 380) scale(0.8)">
+    <!-- Fahrradrahmen -->
+    <line x1="0" y1="0" x2="80" y2="0" stroke="gray" stroke-width="8"/>
+    <line x1="0" y1="0" x2="30" y2="-40" stroke="gray" stroke-width="8"/>
+    <line x1="30" y1="-40" x2="80" y2="0" stroke="gray" stroke-width="8"/>
+    <line x1="30" y1="-40" x2="30" y2="-70" stroke="gray" stroke-width="8"/>
+    <line x1="80" y1="0" x2="100" y2="-30" stroke="gray" stroke-width="8"/>
+    <!-- Räder -->
+    <circle cx="0" cy="0" r="25" fill="black"/>
+    <circle cx="80" cy="0" r="25" fill="black"/>
+    <!-- Lenker -->
+    <line x1="100" y1="-30" x2="110" y2="-40" stroke="gray" stroke-width="8"/>
+    <line x1="110" y1="-40" x2="100" y2="-50" stroke="gray" stroke-width="8"/>
+    <!-- Kopf des Kuriers mit orangem Helm -->
+    <circle cx="90" cy="-70" r="20" fill="#FF8C00"/>
+    <circle cx="90" cy="-70" r="15" fill="#F0EAD6"/>
+    <!-- Körper des Kuriers -->
+    <rect x="70" y="-50" width="40" height="60" fill="darkgreen"/>
+    <!-- Arme -->
+    <line x1="80" y1="-30" x2="100" y2="-30" stroke="darkgreen" stroke-width="8"/>
+    <line x1="90" y1="-30" x2="110" y2="-10" stroke="darkgreen" stroke-width="8"/>
+    <!-- Beine -->
+    <line x1="70" y1="10" x2="50" y2="20" stroke="darkgreen" stroke-width="8"/>
+    <line x1="80" y1="10" x2="70" y2="20" stroke="darkgreen" stroke-width="8"/>
+  </g>
+
+  <!-- Riesiger blauer Würfel -->
+  <g transform="translate(350, 250)">
+    <polygon points="0,0 150,0 150,150 0,150" fill="#4682B4"/>
+    <polygon points="150,0 200,50 200,200 150,150" fill="#6A5ACD"/>
+    <polygon points="0,0 50,50 200,50 150,0" fill="#1E90FF"/>
+  </g>
+
+  <!-- Schwarze Katze auf dem Würfel -->
+  <g transform="translate(420, 260) scale(0.7)">
+    <!-- Körper -->
+    <ellipse cx="0" cy="0" rx="30" ry="20" fill="black"/>
+    <!-- Kopf -->
+    <circle cx="25" cy="-20" r="15" fill="black"/>
+    <!-- Ohren -->
+    <polygon points="15,-30 25,-45 35,-30" fill="black"/>
+    <polygon points="30,-30 40,-45 50,-30" fill="black"/>
+    <!-- Schwanz -->
+    <path d="M-30,10 Q-50,0 -40,-20 T-20,-30" stroke="black" stroke-width="5" fill="none"/>
+  </g>
+
+  <!-- Schnee -->
+  <g fill="white">
+    <circle cx="50" cy="50" r="5"/>
+    <circle cx="150" cy="80" r="5"/>
+    <circle cx="250" cy="40" r="5"/>
+    <circle cx="350" cy="100" r="5"/>
+    <circle cx="450" cy="60" r="5"/>
+    <circle cx="550" cy="90" r="5"/>
+    <circle cx="100" cy="150" r="5"/>
+    <circle cx="200" cy="120" r="5"/>
+    <circle cx="300" cy="180" r="5"/>
+    <circle cx="400" cy="140" r="5"/>
+    <circle cx="500" cy="170" r="5"/>
+    <circle cx="600" cy="110" r="5"/>
+    <circle cx="70" cy="220" r="5"/>
+    <circle cx="170" cy="250" r="5"/>
+    <circle cx="270" cy="210" r="5"/>
+    <circle cx="370" cy="270" r="5"/>
+    <circle cx="470" cy="230" r="5"/>
+    <circle cx="570" cy="260" r="5"/>
+    <circle cx="20" cy="300" r="5"/>
+    <circle cx="120" cy="330" r="5"/>
+    <circle cx="220" cy="290" r="5"/>
+    <circle cx="320" cy="350" r="5"/>
+    <circle cx="420" cy="310" r="5"/>
+    <circle cx="520" cy="340" r="5"/>
+    <circle cx="620" cy="300" r="5"/>
+  </g>
+</svg>

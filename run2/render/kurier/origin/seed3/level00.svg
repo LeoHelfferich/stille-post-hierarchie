@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#d5e3ef"/>
+  <rect y="390" width="640" height="250" fill="#6e6e6e"/>
+  <circle cx="36" cy="455" r="15" fill="#909090"/>
+  <circle cx="100" cy="488" r="15" fill="#a4a4a4"/>
+  <circle cx="48" cy="545" r="15" fill="#888"/>
+  <circle cx="130" cy="575" r="15" fill="#9c9c9c"/>
+  <circle cx="250" cy="500" r="15" fill="#8e8e8e"/>
+  <circle cx="340" cy="545" r="15" fill="#a8a8a8"/>
+  <circle cx="430" cy="575" r="15" fill="#868686"/>
+  <circle cx="530" cy="470" r="15" fill="#9a9a9a"/>
+  <circle cx="590" cy="530" r="15" fill="#8a8a8a"/>
+  <circle cx="500" cy="590" r="15" fill="#a0a0a0"/>
+  <polygon points="220,210 420,210 420,420 220,420" fill="#1e5ad6"/>
+  <polygon points="220,210 300,140 500,140 420,210" fill="#4d82f0"/>
+  <polygon points="420,210 500,140 500,350 420,420" fill="#123a99"/>
+  <circle cx="78" cy="448" r="30" fill="none" stroke="#111" stroke-width="6"/>
+  <circle cx="178" cy="448" r="30" fill="none" stroke="#111" stroke-width="6"/>
+  <path d="M78 448 L125 395 L178 448 M125 395 L148 355" fill="none" stroke="#111" stroke-width="5"/>
+  <circle cx="136" cy="322" r="16" fill="#ff7a00"/>
+  <path d="M130 338 C124 368 118 388 124 400" fill="none" stroke="#111" stroke-width="8"/>
+  <path d="M132 352 L156 388" fill="none" stroke="#111" stroke-width="5"/>
+  <ellipse cx="355" cy="168" rx="26" ry="12" fill="#111"/>
+  <circle cx="378" cy="156" r="11" fill="#111"/>
+  <polygon points="370,148 374,136 382,150" fill="#111"/>
+  <polygon points="384,146 392,134 396,150" fill="#111"/>
+  <path d="M330 170 Q308 152 316 182" fill="none" stroke="#111" stroke-width="4"/>
+  <circle cx="40" cy="36" r="3" fill="#fff"/>
+  <circle cx="150" cy="70" r="3" fill="#fff"/>
+  <circle cx="280" cy="28" r="2.5" fill="#fff"/>
+  <circle cx="470" cy="55" r="3" fill="#fff"/>
+  <circle cx="590" cy="24" r="3" fill="#fff"/>
+  <circle cx="80" cy="180" r="2.5" fill="#fff"/>
+  <circle cx="560" cy="200" r="3" fill="#fff"/>
+  <circle cx="200" cy="250" r="2" fill="#fff"/>
+  <circle cx="360" cy="100" r="2.5" fill="#fff"/>
+</svg>

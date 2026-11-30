@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <defs>
+    <linearGradient id="sunsetGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FF8C00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF4500;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sunset Sky Background -->
+  <rect x="0" y="0" width="640" height="640" fill="url(#sunsetGradient)" />
+
+  <!-- Deep Blue Reflective Puddle -->
+  <path d="M0 450 Q160 400 320 450 T640 450 V640 H0 Z" fill="#000080" />
+  <path d="M0 460 Q160 410 320 460 T640 460 V640 H0 Z" fill="#0000CD" opacity="0.8" />
+  <path d="M0 470 Q160 420 320 470 T640 470 V640 H0 Z" fill="#1E90FF" opacity="0.6" />
+
+  <!-- Reflective Highlights on Puddle -->
+  <ellipse cx="320" cy="500" rx="280" ry="80" fill="#ADD8E6" opacity="0.3" />
+  <ellipse cx="320" cy="500" rx="200" ry="50" fill="#ADD8E6" opacity="0.4" />
+  <ellipse cx="320" cy="500" rx="120" ry="30" fill="#ADD8E6" opacity="0.5" />
+
+  <!-- Rubber Duck Body -->
+  <ellipse cx="320" cy="280" rx="100" ry="80" fill="#FFD700" />
+  <circle cx="270" cy="220" r="50" fill="#FFD700" />
+  <path d="M350 200 C380 180 400 200 390 230 C380 260 350 250 350 200 Z" fill="#FFD700" /> <!-- Tail -->
+
+  <!-- Duck Beak -->
+  <path d="M220 230 Q200 240 220 250 Q240 260 260 240 Q240 220 220 230 Z" fill="#FFA500" />
+
+  <!-- Duck Eye -->
+  <circle cx="280" cy="210" r="10" fill="black" />
+  <circle cx="282" cy="208" r="3" fill="white" />
+
+  <!-- Futuristic Jetpack -->
+  <rect x="380" y="240" width="40" height="80" rx="10" ry="10" fill="#C0C0C0" />
+  <rect x="400" y="220" width="20" height="40" rx="5" ry="5" fill="#C0C0C0" />
+  <circle cx="390" cy="320" r="25" fill="#808080" />
+  <circle cx="410" cy="320" r="25" fill="#808080" />
+
+  <!-- Jetpack Flames -->
+  <path d="M390 345 C380 370 390 390 390 410 C400 390 410 370 400 345 Z" fill="#FF4500">
+    <animate attributeName="d"
+             values="M390 345 C380 370 390 390 390 410 C400 390 410 370 400 345 Z;
+                     M390 345 C375 365 395 385 390 405 C405 385 415 365 400 345 Z;
+                     M390 345 C380 370 390 390 390 410 C400 390 410 370 400 345 Z"
+             dur="0.8s" repeatCount="indefinite" />
+  </path>
+  <path d="M410 345 C400 370 410 390 410 410 C420 390 430 370 420 345 Z" fill="#FF4500">
+    <animate attributeName="d"
+             values="M410 345 C400 370 410 390 410 410 C420 390 430 370 420 345 Z;
+                     M405 365 C395 385 415 405 410 405 C425 385 435 365 420 345 Z;
+                     M410 345 C400 370 410 390 410 410 C420 390 430 370 420 345 Z"
+             dur="0.8s" repeatCount="indefinite" begin="0.4s" />
+  </path>
+  <path d="M390 345 C385 360 390 375 390 390 C395 375 400 360 395 345 Z" fill="#FFFF00">
+    <animate attributeName="d"
+             values="M390 345 C385 360 390 375 390 390 C395 375 400 360 395 345 Z;
+                     M390 345 C380 355 395 370 390 385 C400 370 405 355 395 345 Z;
+                     M390 345 C385 360 390 375 390 390 C395 375 400 360 395 345 Z"
+             dur="0.6s" repeatCount="indefinite" />
+  </path>
+  <path d="M410 345 C405 360 410 375 410 390 C415 375 420 360 415 345 Z" fill="#FFFF00">
+    <animate attributeName="d"
+             values="M410 345 C405 360 410 375 410 390 C415 375 420 360 415 345 Z;
+                     M405 355 C395 370 410 385 405 385 C415 370 425 355 415 345 Z;
+                     M410 345 C405 360 410 375 410 390 C415 375 420 360 415 345 Z"
+             dur="0.6s" repeatCount="indefinite" begin="0.3s" />
+  </path>
+
+  <!-- Reflection of the Duck in the Puddle -->
+  <g transform="translate(0, 700) scale(1, -1)">
+    <ellipse cx="320" cy="280" rx="100" ry="80" fill="#FFD700" opacity="0.2" />
+    <circle cx="270" cy="220" r="50" fill="#FFD700" opacity="0.2" />
+    <path d="M350 200 C380 180 400 200 390 230 C380 260 350 250 350 200 Z" fill="#FFD700" opacity="0.2" />
+    <path d="M220 230 Q200 240 220 250 Q240 260 260 240 Q240 220 220 230 Z" fill="#FFA500" opacity="0.2" />
+    <circle cx="280" cy="210" r="10" fill="black" opacity="0.2" />
+    <rect x="380" y="240" width="40" height="80" rx="10" ry="10" fill="#C0C0C0" opacity="0.2" />
+    <rect x="400" y="220" width="20" height="40" rx="5" ry="5" fill="#C0C0C0" opacity="0.2" />
+    <circle cx="390" cy="320" r="25" fill="#808080" opacity="0.2" />
+    <circle cx="410" cy="320" r="25" fill="#808080" opacity="0.2" />
+  </g>
+</svg>

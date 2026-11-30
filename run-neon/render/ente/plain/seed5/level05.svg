@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="640" fill="#D8EEFF"/>
+  <g transform="translate(345, 345) rotate(-14)">
+    <path d="M 10 -20 C -5 -85, -35 -125, -60 -138 C -20 -128, 35 -95, 62 -35 Z" fill="#E6B400" stroke="#A67C00" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M -98 12 L -150 -8 L -132 20 L -152 38 L -98 44 Z" fill="#FFD426" stroke="#A67C00" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M -78 62 L -138 78 L -126 88 L -144 96 L -116 96 L -70 76 Z" fill="#F57C00" stroke="#B35300" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M -58 68 L -115 92 L -102 102 L -120 110 L -90 108 L -48 80 Z" fill="#FF8F1F" stroke="#B35300" stroke-width="3.5" stroke-linejoin="round"/>
+    <polygon points="-96,-88 -195,-78 -160,-68 -182,-58 -96,-64" fill="#FF6B1A"/>
+    <polygon points="-96,-82 -152,-76 -136,-70 -96,-68" fill="#FFE066"/>
+    <polygon points="-86,-72 -215,-56 -172,-44 -198,-32 -86,-42" fill="#FF6B1A"/>
+    <polygon points="-86,-65 -162,-54 -142,-46 -86,-47" fill="#FFE066"/>
+    <polygon points="-80,-92 -100,-97 -100,-57 -80,-62" fill="#5C6773" stroke="#364152" stroke-width="3.5" stroke-linejoin="round"/>
+    <rect x="-82" y="-96" width="104" height="36" rx="18" fill="#AEB8C4" stroke="#364152" stroke-width="4"/>
+    <ellipse cx="0" cy="22" rx="116" ry="64" fill="#FFD426" stroke="#A67C00" stroke-width="4"/>
+    <path d="M 55 -28 C 78 -35, 118 -25, 134 2 C 118 42, 85 68, 45 72 L 55 -28 Z" fill="#FFD426"/>
+    <path d="M 12 -40 C 32 -12, 34 38, 12 83" fill="none" stroke="#364152" stroke-width="11" stroke-linecap="round"/>
+    <path d="M -42 -34 C -54 2, -52 46, -34 80" fill="none" stroke="#364152" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="116" cy="-34" r="52" fill="#FFD426" stroke="#A67C00" stroke-width="4"/>
+    <path d="M 74 -5 C 86 15, 108 18, 130 6" fill="#FFD426"/>
+    <path d="M 158 -40 C 194 -46, 224 -36, 226 -22 C 228 -8, 198 -2, 154 -8 Z" fill="#FF8F1F" stroke="#B35300" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 164 -20 C 188 -18, 206 -20, 220 -24" fill="none" stroke="#B35300" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="182" cy="-32" r="3" fill="#B35300"/>
+    <circle cx="128" cy="-46" r="10" fill="#1E242B"/>
+    <circle cx="131" cy="-49" r="3.5" fill="#FFFFFF"/>
+    <polygon points="-72,-74 -94,-80 -94,-36 -72,-42" fill="#5C6773" stroke="#364152" stroke-width="3.5" stroke-linejoin="round"/>
+    <rect x="-74" y="-78" width="110" height="40" rx="20" fill="#D5DCE4" stroke="#364152" stroke-width="4"/>
+    <rect x="-60" y="-71" width="80" height="9" rx="4.5" fill="#F4F7FA"/>
+    <rect x="-52" y="-80" width="14" height="44" rx="3" fill="#7D8997" stroke="#364152" stroke-width="3"/>
+    <rect x="-4" y="-80" width="14" height="44" rx="3" fill="#7D8997" stroke="#364152" stroke-width="3"/>
+    <path d="M 28 8 C -10 -4, -68 2, -108 38 C -62 56, -2 58, 42 36 Z" fill="#FFE34D" stroke="#A67C00" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+</svg>

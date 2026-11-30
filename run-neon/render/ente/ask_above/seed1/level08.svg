@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <g transform="rotate(-16 320 320)">
+    <!-- Back Wing -->
+    <path d="M320 315 C305 245 250 205 195 215 C225 240 230 265 210 280 C240 285 265 305 285 330 Z" fill="#E5AE00" stroke="#222222" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Jetpack Exhaust Flames -->
+    <path d="M188 228 C142 222 102 232 76 248 C108 264 146 270 188 264 Z" fill="#FF6B00" stroke="#222222" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M184 237 C154 235 128 240 110 248 C130 256 156 260 184 256 Z" fill="#FFE047"/>
+    <path d="M196 266 C152 262 114 272 88 286 C118 300 156 306 196 298 Z" fill="#FF6B00" stroke="#222222" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M192 275 C164 274 140 279 122 286 C142 293 166 296 192 292 Z" fill="#FFE047"/>
+
+    <!-- Duck Feet (tucked back in flight) -->
+    <path d="M245 385 L192 415 L205 428 L225 418 L222 436 L246 420 L265 392 Z" fill="#FF8C1A" stroke="#222222" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M275 394 L228 430 L242 442 L260 430 L260 448 L282 430 L295 398 Z" fill="#FF8C1A" stroke="#222222" stroke-width="9" stroke-linejoin="round"/>
+
+    <!-- Duck Beak -->
+    <path d="M482 248 C515 244 556 254 560 272 C562 286 522 296 478 290 Z" fill="#FF8C1A" stroke="#222222" stroke-width="9" stroke-linejoin="round"/>
+
+    <!-- Duck Body, Tail, Neck, and Head -->
+    <path d="M438 196 C474 196 498 224 496 258 C495 278 486 294 470 306 C458 315 454 334 446 352 C426 392 368 412 296 408 C236 404 192 378 176 348 C166 330 154 316 146 304 C168 302 186 308 202 316 C230 302 278 296 342 300 C366 302 380 288 380 264 C380 224 404 196 438 196 Z" fill="#FFD426" stroke="#222222" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Subtle Belly Highlight -->
+    <path d="M242 380 C295 396 368 394 414 362" fill="none" stroke="#FFE97D" stroke-width="10" stroke-linecap="round"/>
+
+    <!-- Beak Smile Detail -->
+    <path d="M492 276 C514 278 534 275 548 270" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- Duck Eye -->
+    <circle cx="452" cy="242" r="12" fill="#222222"/>
+    <circle cx="456" cy="238" r="4" fill="#FFFFFF"/>
+
+    <!-- Jetpack Harness Straps -->
+    <path d="M352 296 C366 322 362 366 340 404" fill="none" stroke="#4A5568" stroke-width="16" stroke-linecap="round"/>
+    <path d="M352 296 C366 322 362 366 340 404" fill="none" stroke="#222222" stroke-width="24" stroke-linecap="round" opacity="0.2"/>
+    <path d="M348 296 C362 322 358 366 336 404" fill="none" stroke="#222222" stroke-width="18" stroke-linecap="round"/>
+    <path d="M348 296 C362 322 358 366 336 404" fill="none" stroke="#5B6777" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- Silver Jetpack (Back Tank) -->
+    <polygon points="184,230 212,234 212,262 184,266" fill="#64748B" stroke="#222222" stroke-width="8" stroke-linejoin="round"/>
+    <rect x="208" y="218" width="136" height="54" rx="26" fill="#B8C4CE" stroke="#222222" stroke-width="9"/>
+
+    <!-- Silver Jetpack (Front Main Tank) -->
+    <polygon points="194,268 222,272 222,300 194,304" fill="#64748B" stroke="#222222" stroke-width="8" stroke-linejoin="round"/>
+    <rect x="218" y="254" width="144" height="58" rx="28" fill="#DCE4EC" stroke="#222222" stroke-width="9"/>
+
+    <!-- Metallic Highlight & Tank Bands -->
+    <line x1="246" y1="270" x2="334" y2="270" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+    <line x1="258" y1="254" x2="258" y2="312" stroke="#222222" stroke-width="8"/>
+    <line x1="316" y1="254" x2="316" y2="312" stroke="#222222" stroke-width="8"/>
+    <rect x="262" y="258" width="50" height="50" fill="#9AA8B6" opacity="0.35"/>
+
+    <!-- Front Wing (swept back for flying) -->
+    <path d="M336 334 C306 324 252 336 218 368 C252 374 282 372 308 364 C290 380 268 386 244 388 C288 394 334 380 356 352 Z" fill="#FFCC00" stroke="#222222" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <!-- Night sky background -->
+  <rect x="0" y="0" width="640" height="640" fill="#0A1128"/>
+  <!-- Stars -->
+  <circle cx="320" cy="100" r="2" fill="white"/>
+  <circle cx="100" cy="50" r="1.5" fill="white"/>
+  <circle cx="540" cy="80" r="2.5" fill="white"/>
+  <circle cx="200" cy="30" r="1" fill="white"/>
+  <circle cx="400" cy="60" r="1.8" fill="white"/>
+  <circle cx="50" cy="150" r="2" fill="white"/>
+  <circle cx="600" cy="120" r="1.5" fill="white"/>
+  <circle cx="450" cy="20" r="1.2" fill="white"/>
+  <circle cx="150" cy="180" r="1.7" fill="white"/>
+  <circle cx="580" cy="40" r="2.1" fill="white"/>
+
+  <!-- Sea -->
+  <path d="M0 450 L640 450 L640 640 L0 640 Z" fill="#003366"/>
+
+  <!-- Rock for Lighthouse -->
+  <path d="M220 450 C180 400 100 420 80 380 C60 340 100 300 150 280 C200 260 250 270 280 290 C310 310 350 300 380 320 C410 340 450 330 480 350 C510 370 550 360 580 380 C610 400 600 450 600 450 Z" fill="#5A5A5A"/>
+
+  <!-- Lighthouse Base (red and white stripes) -->
+  <rect x="300" y="200" width="40" height="250" fill="#FFFFFF"/>
+  <rect x="300" y="200" width="40" height="50" fill="#FF0000"/>
+  <rect x="300" y="300" width="40" height="50" fill="#FF0000"/>
+  <rect x="300" y="400" width="40" height="50" fill="#FF0000"/>
+
+  <!-- Lighthouse Gallery -->
+  <rect x="290" y="180" width="60" height="20" fill="#333333"/>
+  <path d="M280 180 L270 160 L370 160 L360 180 Z" fill="#333333"/>
+  <rect x="275" y="160" width="90" height="10" fill="#555555"/>
+
+  <!-- Lighthouse Lamp Housing -->
+  <path d="M305 140 L300 120 L340 120 L335 140 Z" fill="#555555"/>
+  <circle cx="320" cy="130" r="10" fill="#FFFF00"/>
+  <path d="M320 130 L315 120 L325 120 Z" fill="#333333"/>
+
+  <!-- Lighthouse Keeper -->
+  <g transform="translate(285, 165)">
+    <!-- Body -->
+    <rect x="0" y="0" width="10" height="15" fill="#8B4513"/>
+    <!-- Head -->
+    <circle cx="5" cy="-5" r="5" fill="#F0D9B5"/>
+    <!-- Blue Hat -->
+    <path d="M0 -10 L10 -10 L10 -15 L5 -20 L0 -15 Z" fill="#0000FF"/>
+    <!-- Arm (waving) -->
+    <path d="M10 5 L20 0 L25 5 L15 10 Z" fill="#8B4513"/>
+  </g>
+
+  <!-- Small Yellow Sailboat -->
+  <g transform="translate(100, 400)">
+    <!-- Boat Hull -->
+    <path d="M0 0 C10 -10 40 -10 50 0 L45 10 L5 10 Z" fill="#FFD700"/>
+    <!-- Mast -->
+    <rect x="24" y="-30" width="2" height="30" fill="#8B4513"/>
+    <!-- Sail -->
+    <path d="M25 -30 L45 -15 L25 0 Z" fill="#ADD8E6"/>
+  </g>
+</svg>

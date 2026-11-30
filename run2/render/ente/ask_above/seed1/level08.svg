@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+<rect width="640" height="640" fill="#e8f4ff"/>
+<ellipse cx="250" cy="430" rx="70" ry="16" fill="#c5d8ea"/>
+<g transform="translate(40,20) rotate(-18 300 320)">
+<ellipse cx="250" cy="340" rx="130" ry="78" fill="#f5c400"/>
+<ellipse cx="360" cy="250" rx="62" ry="52" fill="#ffd84a"/>
+<ellipse cx="400" cy="258" rx="28" ry="14" fill="#f08a12"/>
+<circle cx="378" cy="236" r="7" fill="#1a1a1a"/>
+<ellipse cx="210" cy="300" rx="46" ry="22" fill="#e6b000"/>
+<ellipse cx="175" cy="390" rx="18" ry="10" fill="#f08a12"/>
+<ellipse cx="230" cy="398" rx="18" ry="10" fill="#f08a12"/>
+<rect x="118" y="292" width="36" height="70" rx="8" fill="#c0c6ce"/>
+<rect x="108" y="278" width="56" height="28" rx="6" fill="#d8dee6"/>
+<rect x="118" y="360" width="16" height="22" rx="4" fill="#9aa3ad"/>
+<rect x="138" y="360" width="16" height="22" rx="4" fill="#9aa3ad"/>
+<circle cx="126" cy="292" r="6" fill="#8e98a3"/>
+<circle cx="146" cy="292" r="6" fill="#8e98a3"/>
+</g>
+</svg>

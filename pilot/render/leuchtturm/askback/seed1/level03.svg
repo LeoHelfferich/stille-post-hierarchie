@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="640" fill="#0A192F"/>
+  <circle cx="100" cy="100" r="5" fill="#FFF"/>
+  <circle cx="200" cy="50" r="3" fill="#FFF"/>
+  <circle cx="350" cy="120" r="4" fill="#FFF"/>
+  <circle cx="500" cy="70" r="6" fill="#FFF"/>
+  <circle cx="600" cy="150" r="3" fill="#FFF"/>
+  <circle cx="450" cy="20" r="5" fill="#FFF"/>
+  <circle cx="50" cy="180" r="4" fill="#FFF"/>
+  <polygon points="320,640 0,640 0,400 320,350" fill="#333"/>
+  <polygon points="320,640 640,640 640,400 320,350" fill="#444"/>
+  <path d="M320,350 C280,300 200,320 180,380 C160,440 100,480 80,550 L320,640 Z" fill="#555"/>
+  <path d="M320,350 C360,300 440,320 460,380 C480,440 540,480 560,550 L320,640 Z" fill="#666"/>
+
+  <rect x="290" y="200" width="60" height="300" fill="#EEE"/>
+  <rect x="290" y="200" width="60" height="50" fill="#C00"/>
+  <rect x="290" y="300" width="60" height="50" fill="#C00"/>
+  <rect x="290" y="400" width="60" height="50" fill="#C00"/>
+  <rect x="280" y="180" width="80" height="20" fill="#777"/>
+  <circle cx="320" cy="170" r="15" fill="#FFC107"/>
+  <rect x="270" y="160" width="100" height="10" fill="#777"/>
+  <rect x="270" y="190" width="100" height="10" fill="#777"/>
+  
+  <circle cx="320" cy="160" r="25" fill="#777"/>
+  <rect x="310" y="140" width="20" height="20" fill="#FFC107"/>
+  <circle cx="320" cy="120" r="5" fill="#FFC107"/>
+  
+  <rect x="290" y="160" width="60" height="20" fill="#777"/>
+  <rect x="290" y="160" width="60" height="20" fill="#777"/>
+  <path d="M270,140 L370,140 L370,160 L270,160 Z" fill="#777"/>
+  
+  <path d="M270,160 L370,160 L370,180 L270,180 Z" fill="#777"/>
+
+  <rect x="310" y="140" width="20" height="20" fill="#FFC107"/>
+
+  <rect x="280" y="180" width="80" height="20" fill="#777"/>
+  <rect x="270" y="160" width="100" height="10" fill="#777"/>
+  <rect x="270" y="190" width="100" height="10" fill="#777"/>
+  
+  <circle cx="320" cy="170" r="15" fill="#FFC107"/>
+  <circle cx="320" cy="170" r="10" fill="white"/>
+  <circle cx="320" cy="170" r="5" fill="#FFC107"/>
+
+  <rect x="310" y="140" width="20" height="20" fill="#FFC107"/>
+  <circle cx="320" cy="120" r="5" fill="#FFC107"/>
+
+  <path d="M290,160 L350,160 L350,180 L290,180 Z" fill="#777"/>
+  <path d="M280,180 L360,180 L360,200 L280,200 Z" fill="#777"/>
+  <path d="M270,190 L370,190 L370,200 L270,200 Z" fill="#777"/>
+  <path d="M270,160 L370,160 L370,170 L270,170 Z" fill="#777"/>
+
+  <circle cx="320" cy="170" r="15" fill="#FFC107"/>
+  <circle cx="320" cy="170" r="10" fill="white"/>
+  <circle cx="320" cy="170" r="5" fill="#FFC107"/>
+  
+  <rect x="310" y="140" width="20" height="20" fill="#FFC107"/>
+  <circle cx="320" cy="120" r="5" fill="#FFC107"/>
+
+  <path d="M270,160 L370,160 L370,170 L270,170 Z" fill="#777"/>
+  <path d="M270,190 L370,190 L370,200 L270,200 Z" fill="#777"/>
+  <path d="M280,180 L360,180 L360,200 L280,200 Z" fill="#777"/>
+
+  <rect x="270" y="160" width="100" height="10" fill="#777"/>
+  <rect x="270" y="190" width="100" height="10" fill="#777"/>
+  <rect x="280" y="180" width="80" height="20" fill="#777"/>
+  <circle cx="320" cy="170" r="15" fill="#FFC107"/>
+  <circle cx="320" cy="170" r="10" fill="white"/>
+  <circle cx="320" cy="170" r="5" fill="#FFC107"/>
+  
+  <rect x="310" y="140" width="20" height="20" fill="#FFC107"/>
+  <circle cx="320" cy="120" r="5" fill="#FFC107"/>
+
+  <circle cx="320" cy="170" r="15" fill="#FFC107"/>
+  <circle cx="320" cy="170" r="10" fill="white"/>
+  <circle cx="320" cy="170" r="5" fill="#FFC107"/>
+
+  <path d="M300,160 L340,160 L340,180 L300,180 Z" fill="#777"/>
+  <path d="M290,180 L350,180 L350,200 L290,200 Z" fill="#777"/>
+
+  <path d="M310,120 L330,120 L330,140 L310,140 Z" fill="#FFC107"/>
+  <path d="M310,100 L330,100 L330,120 L310,120 Z" fill="#FFC107"/>
+  <path d="M310,140 L330,140 L330,160 L310,160 Z" fill="#FFC107"/>
+
+  <path d="M310,140 L330,140 L330,160 L310,160 Z" fill="#FFC107"/>
+  <path d="M310,120 L330,120 L330,140 L310,140 Z" fill="#FFC107"/>
+  <path d="M310,100 L330,100 L330,120 L310,120 Z" fill="#FFC107"/>
+
+  <path d="M300,160 L340,160 L340,180 L300,180 Z" fill="#777"/>
+  <path d="M290,180 L350,180 L350,200 L290,200 Z" fill="#777"/>
+  
+  <rect x="300" y="160" width="40" height="20" fill="#777"/>
+  <rect x="290" y="180" width="60" height="20" fill="#777"/>
+  <rect x="280" y="200" width="80" height="20" fill="#777"/>
+
+  <circle cx="320" cy="170" r="15" fill="#FFC107"/>
+  <circle cx="320" cy="170" r="10" fill="white"/>
+  <circle cx="320" cy="170" r="5" fill="#FFC107"/>
+
+  <rect x="310" y="140" width="20" height="20" fill="#FFC107"/>
+  <circle cx="320" cy="120" r="5" fill="#FFC107"/>
+
+  <path d="M310,140 L330,140 L330,160 L310,160 Z" fill="#FFC107"/>
+  <path d="M310,120 L330,120 L330,140 L310,140 Z" fill="#FFC107"/>
+  <path d="M310,100 L330,100 L330,120 L310,120 Z" fill="#FFC107"/>
+
+  <rect x="300" y="160" width="40" height="20" fill="#777"/>
+  <rect x="290" y="180" width="60" height="20" fill="#777"/>
+  <rect x="280" y="200" width="80" height="20" fill="#777"/>
+  <rect x="270" y="220" width="100" height="20" fill="#777"/>
+
+  <circle cx="320" cy="170" r="15" fill="#FFC107"/>
+  <circle cx="320" cy="170" r="10" fill="white"/>
+  <circle cx="320" cy="170" r="5" fill="#FFC107"/>
+  
+  <rect x="310" y="140" width="20" height="20" fill="#FFC107"/>
+  <circle cx="320" cy="120" r="5" fill="#FFC107"/>
+
+  <path d="M310,140 L330,140 L330,160 L310,160 Z" fill="#FFC107"/>
+  <path d="M310,120 L330,120 L330,140 L310,140 Z" fill="#FFC107"/>
+  <path d="M310,100 L330,100 L330,120 L310,120 Z" fill="#FFC107"/>
+
+  <rect x="300" y="160" width="40" height="20" fill="#777"/>
+  <rect x="290" y="180" width="60" height="20" fill="#777"/>
+  <rect x="280" y="200" width="80" height="20" fill="#777"/>
+  <rect x="270" y="220" width="100" height="20" fill="#777"/>
+
+  <path d="M290,200 L350,200 L350,220 L290,220 Z" fill="#777"/>
+  <path d="M280,220 L360,220 L360,240 L280,240 Z" fill="#777"/>
+  <path d="M270,240 L370,240 L370,260 L270,260 Z" fill="#777"/>
+
+  <path d="M310,240 C310,230 330,230 330,240 L330,260 L310,260 Z" fill="#3A86FF"/>
+  <circle cx="320" cy="235" r="5" fill="#3A86FF"/>
+  <rect x="315" y="240" width="10" height="15" fill="#FFF"/>
+  <path d="M325,255 L335,265 L325,265 Z" fill="#FFF"/>
+  <path d="M315,255 L305,265 L315,265 Z" fill="#FFF"/>
+  <rect x="315" y="255" width="10" height="10" fill="#FFF"/>
+  <path d="M310,250 C300,245 290,250 280,260 L290,265 L300,260 Z" fill="#FFF"/>
+  <path d="M330,250 C340,245 350,250 360,260 L350,265 L340,260 Z" fill="#FFF"/>
+
+  <path d="M100,500 L150,500 L140,450 L110,450 Z" fill="#FFC107"/>
+  <path d="M125,450 L125,350 L175,400 Z" fill="#FFC107"/>
+  <rect x="90" y="500" width="70" height="20" fill="#8B4513"/>
+  <path d="M90,500 L80,520 L170,520 L160,500 Z" fill="#8B4513"/>
+  <path d="M80,520 L70,530 L180,530 L170,520 Z" fill="#8B4513"/>
+</svg>

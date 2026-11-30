@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <!-- Sky (wintery blue) -->
+  <rect x="0" y="0" width="640" height="640" fill="#ADD8E6"/>
+
+  <!-- Cobblestone ground (darker grey) -->
+  <rect x="0" y="400" width="640" height="240" fill="#A9A9A9"/>
+  <!-- Cobblestone texture (simplified) -->
+  <path d="M0 400 L640 400 L640 440 L0 440 Z" fill="#808080"/>
+  <path d="M0 480 L640 480 L640 520 L0 520 Z" fill="#808080"/>
+  <path d="M0 560 L640 560 L640 600 L0 600 Z" fill="#808080"/>
+  <path d="M0 440 L640 440 L640 480 L0 480 Z" fill="#909090"/>
+  <path d="M0 520 L640 520 L640 560 L0 560 Z" fill="#909090"/>
+  <path d="M0 600 L640 600 L640 640 L0 640 Z" fill="#909090"/>
+
+  <!-- Snowflakes -->
+  <circle cx="100" cy="100" r="5" fill="white"/>
+  <circle cx="200" cy="50" r="5" fill="white"/>
+  <circle cx="300" cy="120" r="5" fill="white"/>
+  <circle cx="400" cy="70" r="5" fill="white"/>
+  <circle cx="500" cy="150" r="5" fill="white"/>
+  <circle cx="600" cy="90" r="5" fill="white"/>
+  <circle cx="50" cy="200" r="5" fill="white"/>
+  <circle cx="150" cy="250" r="5" fill="white"/>
+  <circle cx="250" cy="180" r="5" fill="white"/>
+  <circle cx="350" cy="230" r="5" fill="white"/>
+  <circle cx="450" cy="280" r="5" fill="white"/>
+  <circle cx="550" cy="220" r="5" fill="white"/>
+  <circle cx="120" cy="300" r="5" fill="white"/>
+  <circle cx="220" cy="350" r="5" fill="white"/>
+  <circle cx="320" cy="300" r="5" fill="white"/>
+  <circle cx="420" cy="350" r="5" fill="white"/>
+  <circle cx="520" cy="300" r="5" fill="white"/>
+  <circle cx="620" cy="350" r="5" fill="white"/>
+
+  <!-- Gigantic, glowing blue cube -->
+  <rect x="300" y="250" width="200" height="200" fill="#0000FF"/>
+  <path d="M300 250 L280 230 L480 230 L500 250 Z" fill="#0000CC"/>
+  <path d="M500 250 L520 230 L520 430 L500 450 Z" fill="#0000AA"/>
+
+  <!-- Black cat on the cube -->
+  <circle cx="400" cy="200" r="30" fill="black"/>
+  <circle cx="400" cy="200" r="15" fill="white"/>
+  <ellipse cx="400" cy="235" rx="40" ry="20" fill="black"/>
+  <path d="M380 180 L370 160 L390 160 Z" fill="black"/>
+  <path d="M420 180 L430 160 L410 160 Z" fill="black"/>
+  <path d="M390 200 L395 205 L390 210 Z" fill="white"/>
+  <path d="M410 200 L405 205 L410 210 Z" fill="white"/>
+  <circle cx="390" cy="205" r="2" fill="black"/>
+  <circle cx="410" cy="205" r="2" fill="black"/>
+  <path d="M400 215 L395 220 L405 220 Z" fill="pink"/>
+
+  <!-- Bicycle courier -->
+  <!-- Body -->
+  <rect x="380" y="450" width="40" height="100" fill="#333"/>
+  <!-- Wheels -->
+  <circle cx="350" cy="580" r="40" fill="black"/>
+  <circle cx="450" cy="580" r="40" fill="black"/>
+  <!-- Frame -->
+  <rect x="350" y="560" width="100" height="40" fill="#333"/>
+  <rect x="380" y="520" width="10" height="40" fill="#333"/>
+  <path d="M380 520 L370 480 L390 480 L400 520 Z" fill="#333"/>
+  <path d="M370 480 L360 460 L380 460 L390 480 Z" fill="#333"/>
+  <path d="M370 460 L350 440 L370 440 L390 460 Z" fill="#333"/>
+  <path d="M360 440 L340 420 L360 420 L380 440 Z" fill="#333"/>
+  <path d="M350 420 L330 400 L350 400 L370 420 Z" fill="#333"/>
+  <path d="M340 400 L320 380 L340 380 L360 400 Z" fill="#333"/>
+  <path d="M330 380 L310 360 L330 360 L350 380 Z" fill="#333"/>
+  <path d="M320 360 L300 340 L320 340 L340 360 Z" fill="#333"/>
+  <path d="M310 340 L290 320 L310 320 L330 340 Z" fill="#333"/>
+  <path d="M300 320 L280 300 L300 300 L320 320 Z" fill="#333"/>
+  <path d="M290 300 L270 280 L290 280 L310 300 Z" fill="#333"/>
+  <path d="M280 280 L260 260 L280 260 L300 280 Z" fill="#333"/>
+  <path d="M270 260 L250 240 L270 240 L290 260 Z" fill="#333"/>
+  <path d="M260 240 L240 220 L260 220 L280 240 Z" fill="#333"/>
+  <path d="M250 220 L230 200 L250 200 L270 220 Z" fill="#333"/>
+  <path d="M240 200 L220 180 L240 180 L260 200 Z" fill="#333"/>
+  <path d="M230 180 L210 160 L230 160 L250 180 Z" fill="#333"/>
+  <path d="M220 160 L200 140 L220 140 L240 160 Z" fill="#333"/>
+  <path d="M210 140 L190 120 L210 120 L230 140 Z" fill="#333"/>
+  <path d="M200 120 L180 100 L200 100 L220 120 Z" fill="#333"/>
+  <path d="M190 100 L170 80 L190 80 L210 100 Z" fill="#333"/>
+  <path d="M180 80 L160 60 L180 60 L200 80 Z" fill="#333"/>
+  <path d="M170 60 L150 40 L170 40 L190 60 Z" fill="#333"/>
+  <path d="M160 40 L140 20 L160 20 L180 40 Z" fill="#333"/>
+  <path d="M150 20 L130 0 L150 0 L170 20 Z" fill="#333"/>
+  <path d="M140 0 L120 -20 L140 -20 L160 0 Z" fill="#333"/>
+  <path d="M130 -20 L110 -40 L130 -40 L150 -20 Z" fill="#333"/>
+  <path d="M120 -40 L100 -60 L120 -60 L140 -40 Z" fill="#333"/>
+  <path d="M110 -60 L90 -80 L110 -80 L130 -60 Z" fill="#333"/>
+  <path d="M100 -80 L80 -100 L100 -100 L120 -80 Z" fill="#333"/>
+  <path d="M90 -100 L70 -120 L90 -120 L110 -100 Z" fill="#333"/>
+  <path d="M80 -120 L60 -140 L80 -140 L100 -120 Z" fill="#333"/>
+  <path d="M70 -140 L50 -160 L70 -160 L90 -140 Z" fill="#333"/>
+  <path d="M60 -160 L40 -180 L60 -180 L80 -160 Z" fill="#333"/>
+  <path d="M50 -180 L30 -200 L50 -200 L70 -180 Z" fill="#333"/>
+  <path d="M40 -200 L20 -220 L40 -220 L60 -200 Z" fill="#333"/>
+  <path d="M30 -220 L10 -240 L30 -240 L50 -220 Z" fill="#333"/>
+  <path d="M20 -240 L0 -260 L20 -260 L40 -240 Z" fill="#333"/>
+  <path d="M10 -260 L-10 -280 L10 -280 L30 -260 Z" fill="#333"/> <!-- Fixed the truncated path -->
+
+  <!-- Courier's head and orange helmet -->
+  <circle cx="390" cy="420" r="25" fill="#FF8C00"/>
+  <circle cx="390" cy="430" r="15" fill="#333"/>
+  <rect x="380" y="440" width="20" height="10" fill="#333"/>
+</svg>

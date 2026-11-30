@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="400" fill="#0c1a38"/>
+  <rect y="390" width="640" height="250" fill="#1d6eae"/>
+  <circle cx="48" cy="36" r="3" fill="#fff"/>
+  <circle cx="120" cy="78" r="2" fill="#fff"/>
+  <circle cx="190" cy="28" r="3" fill="#fff"/>
+  <circle cx="260" cy="64" r="2" fill="#fff"/>
+  <circle cx="340" cy="22" r="3" fill="#fff"/>
+  <circle cx="410" cy="70" r="2" fill="#fff"/>
+  <circle cx="480" cy="30" r="3" fill="#fff"/>
+  <circle cx="560" cy="58" r="2" fill="#fff"/>
+  <circle cx="90" cy="140" r="2" fill="#fff"/>
+  <circle cx="170" cy="160" r="2" fill="#fff"/>
+  <circle cx="520" cy="130" r="3" fill="#fff"/>
+  <circle cx="600" cy="150" r="2" fill="#fff"/>
+  <ellipse cx="250" cy="500" rx="100" ry="40" fill="#7a756c"/>
+  <rect x="222" y="200" width="56" height="280" fill="#fff"/>
+  <rect x="222" y="230" width="56" height="28" fill="#d00000"/>
+  <rect x="222" y="286" width="56" height="28" fill="#d00000"/>
+  <rect x="222" y="342" width="56" height="28" fill="#d00000"/>
+  <rect x="222" y="398" width="56" height="28" fill="#d00000"/>
+  <rect x="200" y="188" width="100" height="14" fill="#444"/>
+  <rect x="232" y="148" width="36" height="42" fill="#e8e8e8"/>
+  <polygon points="226,148 274,148 250,124" fill="#d00000"/>
+  <circle cx="268" cy="176" r="8" fill="#f2c9a0"/>
+  <rect x="262" y="166" width="14" height="7" fill="#1a4db5"/>
+  <rect x="264" y="184" width="8" height="16" fill="#333"/>
+  <line x1="264" y1="190" x2="248" y2="172" stroke="#333" stroke-width="3"/>
+  <polygon points="430,470 520,470 500,440 450,440" fill="#f2c200"/>
+  <line x1="475" y1="440" x2="475" y2="360" stroke="#333" stroke-width="3"/>
+  <polygon points="478,364 530,410 478,410" fill="#f2c200"/>
+</svg>

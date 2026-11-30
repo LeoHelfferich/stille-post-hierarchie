@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+logs/
+*.log
+.cache/
+.env
+.env.*
+*.frames/
+frames_preview/
+.DS_Store

@@ -1,0 +1,69 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1200px;height:700px;overflow:hidden;background:#f7f5f0;font-family:'IBM Plex Sans',sans-serif;color:#1f1f1f}
+#cap,#take{position:absolute;left:0;right:0;top:36px;text-align:center;font-size:34px;font-weight:600;letter-spacing:-.3px}
+#take{opacity:0}
+.panel{position:absolute;top:128px;width:340px}
+.head{font-size:19px;font-weight:600;margin-bottom:10px;display:flex;align-items:center;gap:9px;white-space:nowrap}
+.sw{width:11px;height:11px;border-radius:3px}
+.frame{position:relative;width:340px;height:340px;border-radius:16px;overflow:hidden;background:#fbfaf7;
+  box-shadow:0 0 0 1px rgba(60,70,80,.12),0 20px 44px rgba(40,35,25,.12)}
+.art{position:absolute;inset:0;width:100%;height:100%}
+.meta{margin-top:14px;display:flex;justify-content:space-between;font-size:20px;color:#4a4740;font-variant-numeric:tabular-nums}
+.sc{font-weight:600}
+#sub{position:absolute;left:0;right:0;bottom:30px;text-align:center;font-size:18px;color:#77736b}
+</style></head><body>
+<div id="cap">Der Zeichner malt nur, was im Briefing ankommt</div><div id="take">Frag die Quelle, nicht den Chef.</div>
+%%PANELS%%
+<div id="sub">Kurier und Würfel · Seed 4 · jede Form ist ein SVG-Element des Zeichner-Agenten, in Originalreihenfolge</div>
+<script>
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const ease=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const seg=(t,a,b)=>ease((t-a)/(b-a));
+const lerp=(a,b,u)=>a+(b-a)*u;
+const GREEN=[47,107,79],RED=[163,58,42];
+function col(v){const u=clamp((v-0.3)/0.6);return `rgb(${GREEN.map((g,k)=>Math.round(lerp(RED[k],g,u))).join(',')})`}
+const SCH=[[0.3,3.0,0.45],[3.45,1.45,0.6],[5.05,1.95,0.5]]; // start, window, per-shape duration
+const P=[0,1,2].map(i=>{
+  const svg=document.getElementById('svg'+i);
+  const els=[...svg.querySelectorAll('rect,circle,ellipse,path,polygon,polyline,line')].filter(e=>!e.closest('defs'));
+  const info=els.map(e=>{const cs=getComputedStyle(e);const L=e.getTotalLength();
+     return {e,L,own:cs.stroke!=='none',fill:cs.fill!=='none'}});
+  const [S,W,D]=SCH[i]; const DT=(W-D)/Math.max(1,info.length-1);
+  return {info,S,DT,D,el:svg.closest('.panel'),c:document.getElementById('c'+i),sc:document.getElementById('sc'+i)};
+});
+window.render=function(t){
+  const erase=seg(t,8.85,9.35);         // wipe for loop
+  const tk=seg(t,7.3,7.6)*(1-seg(t,8.6,8.9));
+  P.forEach((p,pi)=>{
+    let done=0;
+    p.info.forEach((o,k)=>{
+      const u=(t-(p.S+k*p.DT))/p.D; const e=o.e;
+      if(u>0)done++;
+      const keep=1-erase;
+      if(o.own){
+        e.style.strokeDasharray=o.L+' '+o.L; e.style.strokeDashoffset=o.L*(1-ease(u));
+        e.style.strokeOpacity=keep;
+        e.style.fillOpacity=(o.fill?ease((u-0.5)/0.5):0)*keep;
+      }else{
+        e.style.stroke='#2b2b2b'; e.style.strokeWidth='2.6';
+        e.style.strokeDasharray=o.L+' '+o.L; e.style.strokeDashoffset=o.L*(1-ease(u/0.6));
+        e.style.strokeOpacity=(u<=0?0:1-ease((u-0.7)/0.3))*keep;
+        e.style.fillOpacity=ease((u-0.4)/0.5)*keep;
+      }
+    });
+    const n=p.info.length;
+    p.c.textContent=`${Math.round(lerp(done,0,erase))} von ${n} Formen`;
+    p.c.style.opacity= 1-erase;
+    const fin=(t>p.S+(n-1)*p.DT+p.D)?1:0; const v=parseFloat(p.sc.dataset.v);
+    p.sc.textContent=fin?`${Math.round(v*100)}\u202f% im Bild`:'';
+    p.sc.style.color=col(v); p.sc.style.opacity=fin*(1-erase);
+  });
+  // focus: active panel bright, others dimmed; all bright after 7.0
+  const w=SCH.map(([S,W])=>seg(t,S-0.3,S)*(1-seg(t,S+W,S+W+0.3)));
+  P.forEach((p,pi)=>{let o=0;w.forEach((x,j)=>{if(j!==pi)o=Math.max(o,x)});
+    p.el.style.opacity=lerp(1,0.4,o*(1-w[pi]));});
+  document.getElementById('cap').style.opacity=(1-tk);
+  document.getElementById('take').style.opacity=tk;
+};
+document.fonts.ready.then(()=>{window.render(0);window.ready=true});
+</script></body></html>

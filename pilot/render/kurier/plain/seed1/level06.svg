@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <!-- Winter sky and ground -->
+  <rect x="0" y="0" width="640" height="640" fill="#ADD8E6"/>
+  <rect x="0" y="480" width="640" height="160" fill="#D3D3D3"/>
+
+  <!-- Distant buildings (simplified) -->
+  <path d="M100 480 L120 400 L180 400 L200 480 Z" fill="#A9A9A9"/>
+  <path d="M250 480 L270 400 L330 400 L350 480 Z" fill="#A9A9A9"/>
+  <path d="M400 480 L420 400 L480 400 L500 480 Z" fill="#A9A9A9"/>
+
+  <!-- Bicycle wheels -->
+  <circle cx="200" cy="500" r="30" fill="#333"/>
+  <circle cx="440" cy="500" r="30" fill="#333"/>
+
+  <!-- Bicycle frame -->
+  <rect x="180" y="460" width="280" height="20" fill="#333"/>
+  <rect x="250" y="440" width="140" height="20" fill="#333"/>
+  <rect x="290" y="420" width="60" height="20" fill="#333"/>
+
+  <!-- Large, glowing blue cube -->
+  <rect x="200" y="300" width="240" height="240" fill="#0000FF"/>
+  <polygon points="200 300 180 280 180 500 200 520" fill="#0000FF" opacity="0.8"/>
+  <polygon points="440 300 460 280 460 500 440 520" fill="#0000FF" opacity="0.8"/>
+  <polygon points="200 300 440 300 460 280 220 280" fill="#0000FF" opacity="0.8"/>
+
+  <!-- Cat on the cube -->
+  <path d="M300 300 C300 320 340 320 340 300 L330 300 L330 340 L310 340 L310 300 Z" fill="#333"/>
+  <circle cx="320" cy="290" r="15" fill="#333"/>
+  <path d="M310 290 L330 290 L320 280 Z" fill="#333"/>
+  <circle cx="315" cy="290" r="2" fill="#FFF"/>
+  <circle cx="325" cy="290" r="2" fill="#FFF"/>
+
+  <!-- Cyclist's body (simplified) -->
+  <rect x="310" y="340" width="20" height="40" fill="#333"/>
+  <rect x="300" y="380" width="40" height="10" fill="#333"/>
+  <rect x="300" y="350" width="10" height="30" fill="#333"/>
+  <rect x="330" y="350" width="10" height="30" fill="#333"/>
+
+  <!-- Cyclist's head and orange helmet -->
+  <circle cx="320" cy="320" r="20" fill="#FF8C00"/>
+  <path d="M310 320 L330 320 L320 310 Z" fill="#FF8C00"/>
+  <path d="M320 340 C315 335 325 335 320 340 Z" fill="#333"/>
+
+  <!-- Snowflakes -->
+  <circle cx="50" cy="50" r="3" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="150" cy="100" r="3" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="250" cy="70" r="3" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="350" cy="120" r="3" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="450" cy="90" r="3" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="550" cy="140" r="3" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="100" cy="200" r="3" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="200" cy="250" r="3" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="300" cy="220" r="3" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="400" cy="270" r="3" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="500" cy="240" r="3" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="600" cy="290" r="3" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="70" cy="350" r="3" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="170" cy="400" r="3" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="270" cy="370" r="3" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="370" cy="420" r="3" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="470" cy="390" r="3" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="570" cy="440" r="3" fill="#FFFFFF" opacity="0.7"/>
+</svg>

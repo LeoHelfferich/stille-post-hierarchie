@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+    <rect x="0" y="0" width="640" height="640" fill="#1A237E"/>
+    <circle cx="320" cy="100" r="5" fill="white"/>
+    <circle cx="100" cy="50" r="3" fill="white"/>
+    <circle cx="500" cy="70" r="4" fill="white"/>
+    <circle cx="200" cy="150" r="2" fill="white"/>
+    <circle cx="450" cy="180" r="3" fill="white"/>
+    <circle cx="600" cy="120" r="5" fill="white"/>
+    <circle cx="40" cy="200" r="4" fill="white"/>
+    <circle cx="350" cy="220" r="2" fill="white"/>
+
+    <!-- Rocky island for lighthouse -->
+    <path d="M250 640 L200 450 L280 400 L350 420 L400 450 L420 640 Z" fill="#424242"/>
+    <path d="M280 640 L250 500 L290 480 L320 500 L350 640 Z" fill="#616161"/>
+
+    <!-- Lighthouse Base -->
+    <rect x="290" y="380" width="60" height="100" fill="#B71C1C"/>
+    <rect x="290" y="360" width="60" height="20" fill="white"/>
+    <rect x="290" y="340" width="60" height="20" fill="#B71C1C"/>
+    <rect x="290" y="320" width="60" height="20" fill="white"/>
+    <rect x="290" y="300" width="60" height="20" fill="#B71C1C"/>
+
+    <!-- Lighthouse Gallery -->
+    <rect x="280" y="280" width="80" height="20" fill="#424242"/>
+    <rect x="290" y="270" width="60" height="10" fill="#BDBDBD"/>
+    <circle cx="320" cy="270" r="10" fill="#FFEB3B"/>
+
+    <!-- Lighthouse keeper -->
+    <circle cx="305" cy="285" r="7" fill="#8D6E63"/>
+    <rect x="298" y="292" width="14" height="10" fill="#2196F3"/>
+    <path d="M300 280 L305 275 L310 280 Z" fill="#2196F3"/>
+    <line x1="298" y1="295" x2="290" y2="300" stroke="#8D6E63" stroke-width="3"/>
+    <line x1="312" y1="295" x2="320" y2="300" stroke="#8D6E63" stroke-width="3"/>
+
+    <!-- Sea -->
+    <rect x="0" y="450" width="640" height="190" fill="#1976D2"/>
+    <path d="M0 480 C160 470, 320 490, 480 470, 640 480 L640 640 L0 640 Z" fill="#1565C0"/>
+
+    <!-- Sailboat -->
+    <path d="M100 550 L150 550 L130 570 L120 570 Z" fill="#FFC107"/>
+    <rect x="120" y="490" width="5" height="60" fill="#795548"/>
+    <path d="M125 490 L125 540 L160 515 Z" fill="#FFEB3B"/>
+    <path d="M125 490 L125 540 L90 515 Z" fill="#FFEB3B"/>
+</svg>

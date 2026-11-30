@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <!-- Sky -->
+  <rect x="0" y="0" width="640" height="640" fill="#ADD8E6"/>
+
+  <!-- Cobblestone ground -->
+  <g>
+    <defs>
+      <pattern id="cobblestone" patternUnits="userSpaceOnUse" width="20" height="20">
+        <circle cx="10" cy="10" r="8" fill="#C0C0C0"/>
+        <circle cx="10" cy="10" r="7" fill="#B0B0B0"/>
+      </pattern>
+    </defs>
+    <rect x="0" y="380" width="640" height="260" fill="url(#cobblestone)"/>
+  </g>
+
+  <!-- Giant Blue Cube -->
+  <rect x="200" y="100" width="280" height="280" fill="#4169E1"/>
+  <!-- Cube shading/perspective -->
+  <polygon points="480,100 520,140 520,420 480,380" fill="#365FBF"/>
+  <polygon points="200,100 240,140 520,140 480,100" fill="#5A82E8"/>
+
+  <!-- Bicycle -->
+  <circle cx="270" cy="500" r="40" fill="#333"/>
+  <circle cx="410" cy="500" r="40" fill="#333"/>
+  <line x1="270" y1="500" x2="410" y2="500" stroke="#666" stroke-width="10"/>
+  <line x1="340" y1="500" x2="340" y2="450" stroke="#666" stroke-width="10"/>
+  <line x1="340" y1="450" x2="380" y2="430" stroke="#666" stroke-width="10"/>
+  <line x1="340" y1="450" x2="300" y2="430" stroke="#666" stroke-width="10"/>
+
+  <!-- Cyclist's head (orange helmet) -->
+  <circle cx="340" cy="420" r="25" fill="#666"/>
+  <circle cx="340" cy="420" r="15" fill="#FF8C00"/>
+
+  <!-- Cyclist's body (simplified) -->
+  <rect x="320" y="430" width="40" height="50" fill="#666"/>
+
+  <!-- Cube on bike (simplified connection) -->
+  <rect x="200" y="380" width="280" height="30" fill="#666"/>
+
+  <!-- Black Cat on top of the cube -->
+  <g transform="translate(340, 70)">
+    <ellipse cx="0" cy="0" rx="30" ry="20" fill="#000"/>
+    <path d="M-20 -20 L-30 -30 L-10 -30 Z" fill="#000"/>
+    <path d="M20 -20 L30 -30 L10 -30 Z" fill="#000"/>
+    <circle cx="-10" cy="-5" r="3" fill="#FFF"/>
+    <circle cx="10" cy="-5" r="3" fill="#FFF"/>
+    <circle cx="-10" cy="-5" r="1.5" fill="#000"/>
+    <circle cx="10" cy="-5" r="1.5" fill="#000"/>
+    <path d="M0 5 L-5 15 L5 15 Z" fill="#000"/>
+    <path d="M-30 10 Q -40 30 -20 30 Q -10 30 -10 10 Z" fill="#000"/>
+    <path d="M30 10 Q 40 30 20 30 Q 10 30 10 10 Z" fill="#000"/>
+  </g>
+
+  <!-- Snowflakes -->
+  <circle cx="50" cy="50" r="3" fill="white"/>
+  <circle cx="150" cy="120" r="3" fill="white"/>
+  <circle cx="250" cy="70" r="3" fill="white"/>
+  <circle cx="350" cy="150" r="3" fill="white"/>
+  <circle cx="450" cy="90" r="3" fill="white"/>
+  <circle cx="550" cy="180" r="3" fill="white"/>
+  <circle cx="100" cy="200" r="3" fill="white"/>
+  <circle cx="200" cy="250" r="3" fill="white"/>
+  <circle cx="300" cy="220" r="3" fill="white"/>
+  <circle cx="400" cy="280" r="3" fill="white"/>
+  <circle cx="500" cy="230" r="3" fill="white"/>
+  <circle cx="600" cy="300" r="3" fill="white"/>
+  <circle cx="70" cy="350" r="3" fill="white"/>
+  <circle cx="170" cy="400" r="3" fill="white"/>
+  <circle cx="270" cy="370" r="3" fill="white"/>
+  <circle cx="370" cy="420" r="3" fill="white"/>
+  <circle cx="470" cy="390" r="3" fill="white"/>
+  <circle cx="570" cy="450" r="3" fill="white"/>
+  <circle cx="120" cy="500" r="3" fill="white"/>
+  <circle cx="220" cy="550" r="3" fill="white"/>
+  <circle cx="320" cy="520" r="3" fill="white"/>
+  <circle cx="420" cy="580" r="3" fill="white"/>
+  <circle cx="520" cy="530" r="3" fill="white"/>
+  <circle cx="620" cy="600" r="3" fill="white"/>
+</svg>

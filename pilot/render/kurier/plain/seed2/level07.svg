@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="640" fill="#ADD8E6"/>
+  <rect x="0" y="400" width="640" height="240" fill="#A9A9A9"/>
+  <path d="M0 400 L640 400 L640 420 L0 420 Z" fill="#808080"/>
+  <path d="M0 440 L640 440 L640 460 L0 460 Z" fill="#808080"/>
+  <path d="M0 480 L640 480 L640 500 L0 500 Z" fill="#808080"/>
+  <path d="M0 520 L640 520 L640 540 L0 540 Z" fill="#808080"/>
+  <path d="M0 560 L640 560 L640 580 L0 580 Z" fill="#808080"/>
+  <path d="M0 600 L640 600 L640 620 L0 620 Z" fill="#808080"/>
+
+  <circle cx="320" cy="450" r="40" fill="#333"/>
+  <circle cx="420" cy="450" r="40" fill="#333"/>
+  <rect x="300" y="410" width="140" height="20" fill="#333"/>
+  <rect x="300" y="470" width="140" height="20" fill="#333"/>
+  <rect x="340" y="380" width="60" height="100" fill="#333"/>
+
+  <circle cx="370" cy="350" r="30" fill="orange"/>
+  <rect x="360" y="350" width="20" height="40" fill="#333"/>
+  <rect x="350" y="390" width="40" height="10" fill="#333"/>
+  <rect x="350" y="320" width="40" height="10" fill="#333"/>
+
+  <rect x="350" y="250" width="100" height="100" fill="blue"/>
+  <circle cx="400" cy="270" r="20" fill="black"/>
+  <path d="M390 260 L410 260 L400 240 Z" fill="black"/>
+
+  <circle cx="100" cy="100" r="8" fill="white"/>
+  <circle cx="200" cy="50" r="8" fill="white"/>
+  <circle cx="300" cy="150" r="8" fill="white"/>
+  <circle cx="400" cy="80" r="8" fill="white"/>
+  <circle cx="500" cy="120" r="8" fill="white"/>
+  <circle cx="150" cy="200" r="8" fill="white"/>
+  <circle cx="250" cy="250" r="8" fill="white"/>
+  <circle cx="350" cy="200" r="8" fill="white"/>
+  <circle cx="450" cy="250" r="8" fill="white"/>
+  <circle cx="550" cy="180" r="8" fill="white"/>
+</svg>

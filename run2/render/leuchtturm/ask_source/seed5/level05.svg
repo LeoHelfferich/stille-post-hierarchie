@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="390" fill="#071433"/>
+  <rect y="390" width="640" height="250" fill="#1b6cae"/>
+  <path fill="#fff" d="M40 36h3v3h-3zm70 22h2v2h-2zm120-8h3v3h-3zm40 48h2v2h-2zm90-30h3v3h-3zm30 40h2v2h-2zm80-52h3v3h-3zm50 28h2v2h-2zm70-18h3v3h-3zm40 46h2v2h-2zm-20 36h3v3h-3zm-90 20h2v2h-2zm-140-10h3v3h-3zm-80 34h2v2h-2zm200 18h2v2h-2zm90-8h3v3h-3zm-250 40h2v2h-2zm40-70h2v2h-2z"/>
+  <polygon points="210,400 248,448 360,456 392,412 340,378 236,382" fill="#8d8680"/>
+  <rect x="276" y="168" width="48" height="28" fill="#fff"/>
+  <rect x="276" y="196" width="48" height="28" fill="#d00000"/>
+  <rect x="276" y="224" width="48" height="28" fill="#fff"/>
+  <rect x="276" y="252" width="48" height="28" fill="#d00000"/>
+  <rect x="276" y="280" width="48" height="28" fill="#fff"/>
+  <rect x="276" y="308" width="48" height="28" fill="#d00000"/>
+  <rect x="276" y="336" width="48" height="36" fill="#fff"/>
+  <rect x="286" y="132" width="28" height="36" fill="#d8d8d8"/>
+  <polygon points="282,132 318,132 300,112" fill="#d00000"/>
+  <rect x="252" y="164" width="96" height="10" fill="#cfcfcf"/>
+  <rect x="318" y="146" width="14" height="20" fill="#333"/>
+  <circle cx="325" cy="140" r="7" fill="#e6b48a"/>
+  <polygon points="317,132 334,132 336,140 315,140" fill="#1d4ed8"/>
+  <polygon points="332,150 354,124 360,128 338,156" fill="#e6b48a"/>
+  <polygon points="430,430 520,430 500,458 450,458" fill="#f5d000"/>
+  <polygon points="474,430 474,360 520,420" fill="#ffe14a"/>
+  <rect x="472" y="352" width="4" height="80" fill="#333"/>
+</svg>

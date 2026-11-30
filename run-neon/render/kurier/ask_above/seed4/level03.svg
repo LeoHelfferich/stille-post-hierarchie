@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="640" fill="#F4F6F9"/>
+  <rect x="0" y="500" width="640" height="140" fill="#E3E7EE"/>
+  <ellipse cx="325" cy="502" rx="225" ry="12" fill="#CCD2DC"/>
+
+  <circle cx="155" cy="452" r="46" fill="none" stroke="#1E232A" stroke-width="10"/>
+  <circle cx="155" cy="452" r="10" fill="#4A5568"/>
+  <circle cx="495" cy="466" r="32" fill="none" stroke="#1E232A" stroke-width="9"/>
+  <circle cx="495" cy="466" r="8" fill="#4A5568"/>
+
+  <path d="M 155 452 L 230 455 L 205 345 Z M 230 455 L 292 424 L 284 338 M 292 424 L 495 424 L 495 466" fill="none" stroke="#2D3748" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 284 338 L 274 316 L 254 320" fill="none" stroke="#1E232A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="182" y="336" width="42" height="10" rx="5" fill="#1E232A"/>
+  <rect x="292" y="416" width="234" height="12" rx="4" fill="#2D3748"/>
+  <circle cx="230" cy="455" r="11" fill="#4A5568"/>
+
+  <path d="M 202 338 L 226 388 L 210 436" fill="none" stroke="#1F2937" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 202 338 L 254 390 L 238 456" fill="none" stroke="#2D3748" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 188 336 L 216 258 C 222 246, 240 248, 244 262 L 222 338 Z" fill="#4A5568"/>
+  <path d="M 232 266 L 246 304 L 266 318" fill="none" stroke="#374151" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="244" cy="226" r="19" fill="#E8BE9E"/>
+  <path d="M 224 224 C 224 205, 244 198, 260 208 L 269 214 L 225 224 Z" fill="#1E232A"/>
+
+  <rect x="302" y="246" width="170" height="170" fill="#1D63D5"/>
+  <polygon points="302,246 352,202 522,202 472,246" fill="#4C8DF6"/>
+  <polygon points="472,246 522,202 522,372 472,416" fill="#124196"/>
+
+  <ellipse cx="412" cy="226" rx="34" ry="7" fill="#2F72E0"/>
+  <path d="M 436 222 C 474 222, 488 184, 470 156" fill="none" stroke="#14161A" stroke-width="10" stroke-linecap="round"/>
+  <path d="M 382 225 C 380 184, 392 152, 412 152 C 432 152, 444 184, 442 225 Z" fill="#14161A"/>
+  <circle cx="412" cy="136" r="23" fill="#14161A"/>
+  <polygon points="392,124 395,98 409,116" fill="#14161A"/>
+  <polygon points="415,116 429,98 432,124" fill="#14161A"/>
+  <circle cx="404" cy="134" r="3.5" fill="#F4F6F9"/>
+  <circle cx="420" cy="134" r="3.5" fill="#F4F6F9"/>
+</svg>

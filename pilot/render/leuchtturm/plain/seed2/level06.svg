@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+    <!-- Night Sky Background -->
+    <rect x="0" y="0" width="640" height="640" fill="#1A237E"/>
+
+    <!-- Stars -->
+    <circle cx="100" cy="80" r="3" fill="white"/>
+    <circle cx="250" cy="50" r="2.5" fill="white"/>
+    <circle cx="400" cy="100" r="3.5" fill="white"/>
+    <circle cx="550" cy="70" r="2" fill="white"/>
+    <circle cx="50" cy="200" r="2.8" fill="white"/>
+    <circle cx="300" cy="180" r="3.2" fill="white"/>
+    <circle cx="480" cy="220" r="2.5" fill="white"/>
+    <circle cx="180" cy="150" r="2.2" fill="white"/>
+    <circle cx="600" cy="150" r="3" fill="white"/>
+    <circle cx="40" cy="300" r="2.7" fill="white"/>
+
+    <!-- Sea -->
+    <rect x="0" y="380" width="640" height="260" fill="#0D47A1"/>
+    <path d="M0 380 Q160 360 320 380 T640 380 L640 640 L0 640 Z" fill="#1565C0"/>
+
+    <!-- Rock for Lighthouse -->
+    <path d="M280 640 C200 500 250 350 320 350 C390 350 440 500 360 640 Z" fill="#424242"/>
+    <path d="M290 640 C250 550 280 400 320 400 C360 400 390 550 350 640 Z" fill="#616161"/>
+
+    <!-- Lighthouse Base -->
+    <rect x="290" y="300" width="60" height="100" fill="#E0E0E0"/>
+
+    <!-- Lighthouse Body (Red and White Stripes) -->
+    <rect x="280" y="270" width="80" height="30" fill="#D32F2F"/>
+    <rect x="280" y="240" width="80" height="30" fill="#E0E0E0"/>
+    <rect x="280" y="210" width="80" height="30" fill="#D32F2F"/>
+    <rect x="280" y="180" width="80" height="30" fill="#E0E0E0"/>
+
+    <!-- Lighthouse Gallery -->
+    <rect x="270" y="160" width="100" height="20" fill="#424242"/>
+    <path d="M270 160 Q280 140 320 140 Q360 140 370 160 Z" fill="#424242"/>
+    <rect x="270" y="155" width="100" height="5" fill="#BDBDBD"/>
+
+    <!-- Lighthouse Lantern Room -->
+    <rect x="285" y="120" width="70" height="40" fill="#B0BEC5"/>
+    <rect x="290" y="125" width="60" height="30" fill="#E0E0E0"/>
+
+    <!-- Lighthouse Top -->
+    <path d="M280 120 L360 120 L340 100 L300 100 Z" fill="#424242"/>
+    <path d="M290 100 L350 100 L330 80 L310 80 Z" fill="#616161"/>
+
+    <!-- Lighthouse Beam (simplified for clarity) -->
+    <path d="M320 135 L100 0 L150 0 Z" fill="url(#lightGradient)" opacity="0.6"/>
+    <path d="M320 135 L540 0 L490 0 Z" fill="url(#lightGradient)" opacity="0.6"/>
+    <defs>
+        <linearGradient id="lightGradient" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="white"/>
+            <stop offset="100%" stop-color="yellow"/>
+        </linearGradient>
+    </defs>
+
+    <!-- Lighthouse Keeper -->
+    <!-- Body -->
+    <rect x="310" y="145" width="20" height="20" fill="#3F51B5"/>
+    <!-- Head -->
+    <circle cx="320" cy="138" r="8" fill="#FFECB3"/>
+    <!-- Hat -->
+    <path d="M310 130 C305 125 315 120 320 120 C325 120 335 125 330 130 Z" fill="#1976D2"/>
+    <rect x="310" y="130" width="20" height="5" fill="#1976D2"/>
+    <!-- Arm (waving) -->
+    <path d="M325 148 L335 140 L340 145 L330 153 Z" fill="#FFECB3"/>
+
+    <!-- Small Yellow Sailboat -->
+    <!-- Hull -->
+    <path d="M100 500 Q150 540 200 500 L180 520 L120 520 Z" fill="#FFEB3B"/>
+    <!-- Mast -->
+    <rect x="150" y="450" width="4" height="60" fill="#795548"/>
+    <!-- Sail -->
+    <path d="M154 450 L190 480 L154 510 Z" fill="#FFD600"/>
+    <!-- Water reflection/wave -->
+    <path d="M90 515 Q150 530 210 515" stroke="#BBDEFB" stroke-width="3" fill="none"/>
+</svg>

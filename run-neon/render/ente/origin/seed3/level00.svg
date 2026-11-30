@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="430" fill="#FDBA74"/>
+  <rect x="0" y="290" width="640" height="140" fill="#FB923C"/>
+  <circle cx="320" cy="430" r="120" fill="#EA580C"/>
+  <circle cx="320" cy="430" r="88" fill="#F97316"/>
+  <rect x="0" y="430" width="640" height="210" fill="#78716C"/>
+
+  <path d="M155 535 C150 502 225 486 318 490 C412 494 492 508 488 542 C484 574 405 588 312 586 C218 584 160 568 155 535 Z" fill="#2563EB"/>
+  <path d="M210 526 C245 512 335 510 398 522 C352 528 265 530 210 526 Z" fill="#60A5FA"/>
+  <ellipse cx="365" cy="554" rx="52" ry="9" fill="#93C5FD"/>
+
+  <path d="M322 212 C345 162 390 164 378 216 Z" fill="#CA8A04"/>
+
+  <g transform="translate(298, 188) rotate(68)">
+    <path d="M-12 36 L-22 86 L-4 58 Z" fill="#F97316"/>
+    <polygon points="-20,26 -6,26 -3,38 -23,38" fill="#475569"/>
+    <rect x="-24" y="-28" width="22" height="56" rx="10" fill="#94A3B8" stroke="#475569" stroke-width="2.5"/>
+
+    <path d="M10 38 L0 94 L22 60 Z" fill="#F97316"/>
+    <path d="M10 40 L5 74 L16 54 Z" fill="#FEF08A"/>
+    <polygon points="2,28 18,28 21,40 -1,40" fill="#475569"/>
+    <rect x="-2" y="-30" width="24" height="60" rx="11" fill="#CBD5E1" stroke="#475569" stroke-width="2.5"/>
+    <rect x="6" y="-22" width="6" height="44" rx="3" fill="#F1F5F9"/>
+    <rect x="-26" y="-4" width="50" height="10" rx="3" fill="#64748B"/>
+  </g>
+
+  <polygon points="260,236 226,246 262,262" fill="#FACC15"/>
+  <path d="M292 284 L274 308 L260 302 L272 316 L288 310 Z" fill="#F97316"/>
+  <path d="M320 286 L306 312 L292 308 L304 320 L318 314 Z" fill="#F97316"/>
+  <ellipse cx="325" cy="245" rx="70" ry="44" fill="#FACC15"/>
+
+  <path d="M334 202 Q348 245 328 288" fill="none" stroke="#475569" stroke-width="8" stroke-linecap="round"/>
+  <path d="M298 206 Q312 246 294 285" fill="none" stroke="#475569" stroke-width="7" stroke-linecap="round"/>
+
+  <path d="M306 238 C326 206 368 216 356 254 C344 274 316 272 300 258 Z" fill="#EAB308"/>
+
+  <circle cx="386" cy="196" r="36" fill="#FACC15"/>
+  <path d="M416 188 C442 184 456 192 454 204 C452 214 432 216 412 212 Z" fill="#F97316"/>
+  <path d="M418 202 Q436 205 452 200" fill="none" stroke="#C2410C" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="398" cy="186" r="6" fill="#1E293B"/>
+  <circle cx="400" cy="184" r="2.2" fill="#FFFFFF"/>
+</svg>

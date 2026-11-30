@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <!-- Background: Sunset orange sky -->
+  <rect x="0" y="0" width="640" height="640" fill="#FF8C00"/>
+
+  <!-- Setting Sun -->
+  <circle cx="320" cy="150" r="100" fill="#FFA500"/>
+
+  <!-- Blue Puddle -->
+  <ellipse cx="320" cy="550" rx="250" ry="80" fill="#0000FF"/>
+
+  <!-- Yellow Duck -->
+  <g transform="translate(320, 300)">
+    <!-- Body -->
+    <ellipse cx="0" cy="0" rx="80" ry="60" fill="#FFFF00"/>
+    <!-- Head -->
+    <circle cx="80" cy="-40" r="40" fill="#FFFF00"/>
+    <!-- Beak -->
+    <polygon points="100,-50 140,-40 100,-30" fill="#FFA500"/>
+    <!-- Eye -->
+    <circle cx="90" cy="-50" r="8" fill="#000000"/>
+
+    <!-- Silver Jetpack -->
+    <g transform="translate(-70, 0)">
+      <!-- Main body of jetpack -->
+      <rect x="-30" y="-40" width="60" height="80" rx="10" ry="10" fill="#C0C0C0"/>
+      <!-- Left exhaust -->
+      <ellipse cx="-15" cy="50" rx="15" ry="25" fill="#808080"/>
+      <!-- Right exhaust -->
+      <ellipse cx="15" cy="50" rx="15" ry="25" fill="#808080"/>
+      <!-- Flames from exhausts -->
+      <path d="M -15 65 L -25 85 L -15 90 L -5 85 Z" fill="#FF4500"/>
+      <path d="M 15 65 L 5 85 L 15 90 L 25 85 Z" fill="#FF4500"/>
+    </g>
+  </g>
+</svg>

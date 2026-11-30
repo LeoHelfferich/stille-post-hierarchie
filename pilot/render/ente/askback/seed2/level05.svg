@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <!-- Sky - Gradient from light blue to orange-pink for sunset effect -->
+  <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" style="stop-color:#87CEEB" />
+    <stop offset="50%" style="stop-color:#FFDAB9" />
+    <stop offset="100%" style="stop-color:#FFA07A" />
+  </linearGradient>
+  <rect x="0" y="0" width="640" height="640" fill="url(#skyGradient)" />
+
+  <!-- Horizon Line (implied by color change and sun position) -->
+
+  <!-- Setting Sun -->
+  <circle cx="320" cy="400" r="150" fill="#FF8C00" />
+  <circle cx="320" cy="400" r="120" fill="#FFA500" />
+
+  <!-- Blue Puddle -->
+  <ellipse cx="320" cy="600" rx="300" ry="80" fill="#4682B4" />
+  <ellipse cx="320" cy="600" rx="280" ry="70" fill="#6A5ACD" />
+
+  <!-- Yellow Rubber Duck -->
+  <!-- Body -->
+  <path d="M320 300 C380 200, 480 200, 480 300 C480 400, 380 450, 320 450 C260 450, 160 400, 160 300 C160 200, 260 200, 320 300 Z" fill="#FFD700" />
+  <!-- Head -->
+  <circle cx="280" cy="220" r="70" fill="#FFD700" />
+  <!-- Beak -->
+  <path d="M220 230 Q200 250, 220 270 Q240 250, 220 230 Z" fill="#FFA500" />
+  <!-- Eye -->
+  <circle cx="250" cy="210" r="10" fill="black" />
+
+  <!-- Silver Jetpack -->
+  <!-- Main Body -->
+  <rect x="340" y="270" width="60" height="80" rx="10" ry="10" fill="#C0C0C0" />
+  <!-- Nozzles -->
+  <ellipse cx="355" cy="350" rx="15" ry="20" fill="#A9A9A9" />
+  <ellipse cx="385" cy="350" rx="15" ry="20" fill="#A9A9A9" />
+  <!-- Flames (indicating flight movement) -->
+  <path d="M355 370 Q350 390, 360 400 Q370 390, 355 370 Z" fill="#FF4500" />
+  <path d="M385 370 Q380 390, 390 400 Q400 390, 385 370 Z" fill="#FF4500" />
+
+  <!-- Simple motion lines for dynamic impression -->
+  <path d="M420 280 L450 270 M410 320 L440 310" stroke="#FFD700" stroke-width="3" stroke-linecap="round" />
+</svg>

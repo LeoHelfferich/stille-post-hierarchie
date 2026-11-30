@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#7ec8e3"/>
+  <rect y="420" width="640" height="220" fill="#1a6ea8"/>
+  <ellipse cx="320" cy="500" rx="210" ry="48" fill="#6b6b6b"/>
+  <ellipse cx="250" cy="530" rx="90" ry="28" fill="#555"/>
+  <ellipse cx="400" cy="525" rx="100" ry="30" fill="#4a4a4a"/>
+  <polygon points="280,470 360,470 340,200 300,200" fill="#eee"/>
+  <rect x="300" y="200" width="40" height="28" fill="#c0392b"/>
+  <rect x="302" y="248" width="36" height="28" fill="#eee"/>
+  <rect x="304" y="296" width="32" height="28" fill="#c0392b"/>
+  <rect x="306" y="344" width="28" height="28" fill="#eee"/>
+  <rect x="308" y="392" width="24" height="28" fill="#c0392b"/>
+  <rect x="310" y="440" width="20" height="30" fill="#eee"/>
+  <rect x="292" y="168" width="56" height="36" fill="#333"/>
+  <rect x="300" y="174" width="12" height="22" fill="#f4e27a"/>
+  <rect x="328" y="174" width="12" height="22" fill="#f4e27a"/>
+  <polygon points="286,168 354,168 340,140 300,140" fill="#c0392b"/>
+  <rect x="316" y="118" width="8" height="24" fill="#333"/>
+</svg>

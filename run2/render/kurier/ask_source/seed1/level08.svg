@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+<rect width="640" height="640" fill="#c5d8e8"/>
+<rect y="430" width="640" height="210" fill="#6e6e6e"/>
+<circle cx="50" cy="470" r="28" fill="#8a8a8a"/><circle cx="120" cy="478" r="26" fill="#7a7a7a"/><circle cx="190" cy="468" r="28" fill="#909090"/><circle cx="260" cy="482" r="26" fill="#787878"/>
+<circle cx="330" cy="470" r="28" fill="#8c8c8c"/><circle cx="400" cy="484" r="26" fill="#757575"/><circle cx="470" cy="472" r="28" fill="#888"/><circle cx="540" cy="480" r="26" fill="#7c7c7c"/>
+<circle cx="80" cy="540" r="28" fill="#808080"/><circle cx="160" cy="552" r="26" fill="#909090"/><circle cx="240" cy="538" r="28" fill="#767676"/><circle cx="320" cy="550" r="26" fill="#8a8a8a"/>
+<circle cx="400" cy="536" r="28" fill="#7e7e7e"/><circle cx="480" cy="548" r="26" fill="#888"/><circle cx="560" cy="540" r="28" fill="#747474"/>
+<circle cx="150" cy="400" r="42" fill="none" stroke="#222" stroke-width="10"/>
+<circle cx="310" cy="400" r="42" fill="none" stroke="#222" stroke-width="10"/>
+<path d="M150 400 L220 400 L250 330 L310 400 L230 330 L190 330" fill="none" stroke="#222" stroke-width="8"/>
+<rect x="175" y="318" width="28" height="8" fill="#222"/>
+<rect x="248" y="300" width="8" height="36" fill="#222"/>
+<rect x="200" y="250" width="36" height="70" fill="#2a6fdb"/>
+<circle cx="218" cy="228" r="18" fill="#f1c7a0"/>
+<path d="M200 216 Q218 196 236 216 L236 228 Q218 220 200 228 Z" fill="#ff7a00"/>
+<rect x="188" y="270" width="16" height="40" fill="#2a6fdb"/>
+<rect x="210" y="312" width="14" height="48" fill="#1a1a1a"/>
+<rect x="340" y="150" width="220" height="200" fill="#1e5cff"/>
+<rect x="380" y="120" width="220" height="40" fill="#4d7dff"/>
+<ellipse cx="450" cy="145" rx="36" ry="18" fill="#111"/>
+<circle cx="486" cy="132" r="16" fill="#111"/>
+<path d="M474 120 L480 108 L488 120 Z" fill="#111"/>
+<path d="M492 118 L500 106 L506 120 Z" fill="#111"/>
+<circle cx="480" cy="130" r="2" fill="#fff"/><circle cx="492" cy="130" r="2" fill="#fff"/>
+<circle cx="40" cy="40" r="4" fill="#fff"/><circle cx="120" cy="90" r="3" fill="#fff"/><circle cx="200" cy="30" r="4" fill="#fff"/><circle cx="280" cy="80" r="3" fill="#fff"/>
+<circle cx="360" cy="40" r="4" fill="#fff"/><circle cx="500" cy="70" r="3" fill="#fff"/><circle cx="580" cy="30" r="4" fill="#fff"/><circle cx="90" cy="180" r="3" fill="#fff"/><circle cx="600" cy="200" r="3" fill="#fff"/>
+</svg>

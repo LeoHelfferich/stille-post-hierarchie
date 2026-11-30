@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="640" fill="#82C8E5"/>
+  <g transform="translate(320 330) rotate(-14)">
+    <!-- Back wing -->
+    <path d="M -20 -35 C -55 -120, 15 -145, 55 -75 C 35 -45, 10 -35, -20 -35 Z" fill="#E6B400" stroke="#B88600" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Jetpack thrust flames -->
+    <path d="M -132 -12 C -175 -2, -210 18, -225 45 C -190 42, -160 28, -122 14 Z" fill="#FF6B00"/>
+    <path d="M -130 -6 C -160 2, -182 14, -192 30 C -168 27, -148 18, -124 8 Z" fill="#FFE047"/>
+    <path d="M -112 12 C -155 24, -188 44, -200 72 C -165 68, -138 52, -100 36 Z" fill="#FF6B00"/>
+    <path d="M -110 18 C -138 26, -160 39, -168 56 C -144 52, -126 42, -102 30 Z" fill="#FFE047"/>
+
+    <!-- Duck feet tucked for flight -->
+    <path d="M -95 48 L -142 66 L -152 56 L -145 72 L -156 80 L -134 78 L -88 58 Z" fill="#FF7A00" stroke="#C75600" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M -78 60 L -120 82 L -130 74 L -122 89 L -132 97 L -110 93 L -68 68 Z" fill="#FF7A00" stroke="#C75600" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- Duck tail -->
+    <path d="M -110 10 L -158 -10 L -138 22 L -162 32 L -112 42 Z" fill="#FFD426" stroke="#C99700" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Duck body -->
+    <ellipse cx="-10" cy="25" rx="115" ry="62" fill="#FFD426" stroke="#C99700" stroke-width="4"/>
+
+    <!-- Duck neck and head -->
+    <path d="M 65 2 C 85 -22, 102 -52, 118 -62 C 155 -85, 195 -52, 185 -14 C 178 14, 145 26, 108 38 Z" fill="#FFD426" stroke="#C99700" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="142" cy="-42" r="46" fill="#FFD426" stroke="#C99700" stroke-width="4"/>
+
+    <!-- Duck bill -->
+    <path d="M 182 -44 C 212 -48, 246 -42, 248 -28 C 250 -14, 218 -10, 180 -18 Z" fill="#FF7A00" stroke="#C75600" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 184 -28 C 206 -26, 226 -24, 242 -27" fill="none" stroke="#C75600" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Duck eye -->
+    <circle cx="154" cy="-52" r="10" fill="#FFFFFF"/>
+    <circle cx="157" cy="-52" r="6" fill="#1A202C"/>
+    <circle cx="159" cy="-54" r="2.2" fill="#FFFFFF"/>
+
+    <!-- Jetpack straps -->
+    <path d="M -18 -28 C -25 22, -16 64, 4 84" fill="none" stroke="#4A5568" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 28 -20 C 32 24, 22 64, 12 84" fill="none" stroke="#4A5568" stroke-width="11" stroke-linecap="round"/>
+
+    <!-- Silver jetpack (far tank) -->
+    <rect x="-118" y="-58" width="96" height="32" rx="16" fill="#9AA5B4" stroke="#5A6472" stroke-width="4"/>
+    <polygon points="-118,-50 -136,-54 -136,-30 -118,-34" fill="#647080" stroke="#454F5B" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- Silver jetpack (near tank) -->
+    <rect x="-102" y="-34" width="104" height="38" rx="19" fill="#C9D2DC" stroke="#5A6472" stroke-width="4"/>
+    <rect x="-86" y="-27" width="72" height="9" rx="4" fill="#EBF0F5"/>
+    <rect x="-66" y="-34" width="12" height="38" fill="#7C8796"/>
+    <rect x="-32" y="-34" width="12" height="38" fill="#7C8796"/>
+    <polygon points="-102,-26 -122,-31 -122,-1 -102,-6" fill="#647080" stroke="#454F5B" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- Front wing -->
+    <path d="M 18 14 C -18 32, -55 78, -28 106 C 6 102, 48 64, 62 24 C 48 14, 34 10, 18 14 Z" fill="#FFE047" stroke="#C99700" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+</svg>

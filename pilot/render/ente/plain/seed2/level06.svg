@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="640" fill="#FF8C00"/>
+  <rect x="0" y="320" width="640" height="320" fill="#FFD700"/>
+  <circle cx="500" cy="200" r="120" fill="#FFA500"/>
+  <path d="M0 450 C 160 400, 480 400, 640 450 L 640 640 L 0 640 Z" fill="#4682B4"/>
+  <path d="M320 300 C 300 280, 280 280, 260 300 L 250 320 C 270 340, 310 340, 330 320 Z" fill="#4682B4"/>
+  <path d="M300 310 C 280 330, 360 330, 340 310 Z" fill="#4682B4"/>
+  <ellipse cx="320" cy="300" rx="100" ry="40" fill="#4682B4"/>
+  <path d="M320 180 Q 300 150, 280 180 L 270 200 Q 300 220, 320 200 Q 340 220, 370 200 L 360 180 Q 340 150, 320 180 Z" fill="#FFD700"/>
+  <circle cx="320" cy="180" r="60" fill="#FFD700"/>
+  <path d="M320 120 Q 300 100, 280 120 L 270 140 Q 300 160, 320 140 Q 340 160, 370 140 L 360 120 Q 340 100, 320 120 Z" fill="#FFD700"/>
+  <path d="M280 160 C 270 150, 260 150, 250 160 L 240 170 C 250 180, 270 180, 280 170 Z" fill="#FFD700"/>
+  <path d="M360 160 C 370 150, 380 150, 390 160 L 400 170 C 390 180, 370 180, 360 170 Z" fill="#FFD700"/>
+  <circle cx="300" cy="160" r="5" fill="black"/>
+  <circle cx="340" cy="160" r="5" fill="black"/>
+  <path d="M320 240 C 310 230, 330 230, 320 240 Z" fill="orange"/>
+  <rect x="300" y="200" width="40" height="60" rx="10" ry="10" fill="silver"/>
+  <circle cx="310" cy="250" r="15" fill="silver"/>
+  <circle cx="330" cy="250" r="15" fill="silver"/>
+  <circle cx="310" cy="265" r="10" fill="orange"/>
+  <circle cx="330" cy="265" r="10" fill="orange"/>
+</svg>

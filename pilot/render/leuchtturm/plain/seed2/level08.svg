@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <!-- Night sky background -->
+  <rect x="0" y="0" width="640" height="640" fill="#000033"/>
+  <!-- Stars -->
+  <circle cx="100" cy="100" r="3" fill="white"/>
+  <circle cx="250" cy="50" r="2" fill="white"/>
+  <circle cx="400" cy="150" r="3" fill="white"/>
+  <circle cx="550" cy="80" r="2" fill="white"/>
+  <circle cx="300" cy="200" r="3" fill="white"/>
+  <circle cx="150" cy="250" r="2" fill="white"/>
+  <circle cx="500" cy="220" r="3" fill="white"/>
+  <circle cx="50" cy="300" r="2" fill="white"/>
+  <circle cx="600" cy="180" r="3" fill="white"/>
+  <circle cx="350" cy="100" r="2" fill="white"/>
+
+  <!-- Sea -->
+  <path d="M0 450 L640 450 L640 640 L0 640 Z" fill="#000066"/>
+
+  <!-- Rock for the lighthouse -->
+  <path d="M250 450 Q280 400 320 450 Q360 500 390 450 L390 640 L250 640 Z" fill="#333333"/>
+
+  <!-- Lighthouse body (red and white stripes) -->
+  <rect x="290" y="200" width="60" height="20" fill="red"/>
+  <rect x="290" y="220" width="60" height="20" fill="white"/>
+  <rect x="290" y="240" width="60" height="20" fill="red"/>
+  <rect x="290" y="260" width="60" height="20" fill="white"/>
+  <rect x="290" y="280" width="60" height="20" fill="red"/>
+  <rect x="290" y="300" width="60" height="20" fill="white"/>
+  <rect x="290" y="320" width="60" height="20" fill="red"/>
+  <rect x="290" y="340" width="60" height="20" fill="white"/>
+  <rect x="290" y="360" width="60" height="20" fill="red"/>
+  <rect x="290" y="380" width="60" height="20" fill="white"/>
+  <rect x="290" y="400" width="60" height="20" fill="red"/>
+  <rect x="290" y="420" width="60" height="20" fill="white"/>
+
+  <!-- Lighthouse gallery -->
+  <path d="M280 180 L360 180 L360 200 L280 200 Z" fill="#AAAAAA"/>
+
+  <!-- Lighthouse lamp -->
+  <circle cx="320" cy="170" r="20" fill="#FFD700"/>
+  <path d="M310 170 L330 170 L320 150 Z" fill="white"/>
+
+  <!-- Lighthouse keeper (simplified) -->
+  <g id="lighthouse-keeper">
+    <!-- Body -->
+    <rect x="310" y="188" width="20" height="12" fill="#8B4513"/>
+    <!-- Head -->
+    <circle cx="320" cy="180" r="8" fill="#8B4513"/>
+    <!-- Arms (waving) -->
+    <path d="M305 188 C300 180 300 190 305 198 L305 188 Z" fill="#8B4513"/>
+    <path d="M335 188 C340 180 340 190 335 198 L335 188 Z" fill="#8B4513"/>
+    <!-- Blue hat -->
+    <path d="M310 170 C310 160 330 160 330 170 Z" fill="#4682B4"/>
+    <rect x="310" y="160" width="20" height="10" fill="#4682B4"/>
+  </g>
+
+  <!-- Small yellow sailboat -->
+  <g id="sailboat">
+    <!-- Boat hull -->
+    <path d="M450 480 Q470 460 490 480 Q510 500 490 520 Q470 540 450 520 Z" fill="#FFD700"/>
+    <!-- Sail -->
+    <path d="M470 460 L470 500 L490 480 L470 460 Z" fill="white"/>
+  </g>
+</svg>

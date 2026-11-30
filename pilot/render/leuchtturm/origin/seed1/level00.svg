@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="640" fill="#000033"/>
+  <circle cx="100" cy="100" r="5" fill="white"/>
+  <circle cx="200" cy="50" r="4" fill="white"/>
+  <circle cx="300" cy="120" r="6" fill="white"/>
+  <circle cx="400" cy="70" r="3" fill="white"/>
+  <circle cx="500" cy="150" r="5" fill="white"/>
+  <circle cx="600" cy="100" r="4" fill="white"/>
+  <circle cx="50" cy="200" r="3" fill="white"/>
+  <circle cx="150" cy="250" r="5" fill="white"/>
+  <circle cx="250" cy="180" r="4" fill="white"/>
+  <circle cx="350" cy="220" r="6" fill="white"/>
+  <circle cx="450" cy="280" r="3" fill="white"/>
+  <circle cx="550" cy="230" r="5" fill="white"/>
+  <circle cx="620" cy="30" r="4" fill="white"/>
+  <path d="M0 400 L640 400 L640 640 L0 640 Z" fill="#000088"/>
+  <path d="M280 400 Q320 350 360 400 Z" fill="#666666"/>
+  <rect x="290" y="200" width="60" height="200" fill="red"/>
+  <rect x="290" y="220" width="60" height="20" fill="white"/>
+  <rect x="290" y="260" width="60" height="20" fill="white"/>
+  <rect x="290" y="300" width="60" height="20" fill="white"/>
+  <rect x="290" y="340" width="60" height="20" fill="white"/>
+  <rect x="290" y="380" width="60" height="20" fill="white"/>
+  <rect x="280" y="190" width="80" height="20" fill="#AAAAAA"/>
+  <circle cx="320" cy="180" r="15" fill="yellow"/>
+  <path d="M270 190 L370 190 L370 170 L270 170 Z" fill="#555555"/>
+  <rect x="300" y="170" width="40" height="20" fill="#555555"/>
+  <circle cx="320" cy="160" r="10" fill="#FFDDC1"/>
+  <path d="M310 160 Q320 140 330 160 Z" fill="blue"/>
+  <line x1="310" y1="165" x2="300" y2="175" stroke="#FFDDC1" stroke-width="3"/>
+  <line x1="330" y1="165" x2="340" y2="175" stroke="#FFDDC1" stroke-width="3"/>
+  <path d="M100 450 L250 450 L200 400 Z" fill="#888888"/>
+  <rect x="100" y="450" width="150" height="50" fill="#888888"/>
+  <path d="M120 450 L120 420 L180 420 L180 450 Z" fill="#777777"/>
+  <path d="M150 420 L150 380 L160 380 L160 420 Z" fill="#777777"/>
+  <path d="M155 380 L165 370 L175 380 Z" fill="#777777"/>
+  <path d="M155 380 L165 370 L175 380 Z" fill="#777777"/>
+  <path d="M150 450 Q160 440 170 450 Z" fill="yellow"/>
+  <path d="M170 450 L170 420 L180 420 L180 450 Z" fill="yellow"/>
+  <path d="M170 420 L150 350 L190 350 L170 420 Z" fill="yellow"/>
+</svg>

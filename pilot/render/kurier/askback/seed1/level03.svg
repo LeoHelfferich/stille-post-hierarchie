@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="640" fill="#E0F2F7"/>
+  <rect x="0" y="380" width="640" height="260" fill="#B0C4DE"/>
+  <circle cx="100" cy="400" r="3" fill="#FFFFFF"/>
+  <circle cx="200" cy="450" r="3" fill="#FFFFFF"/>
+  <circle cx="300" cy="420" r="3" fill="#FFFFFF"/>
+  <circle cx="400" cy="480" r="3" fill="#FFFFFF"/>
+  <circle cx="500" cy="430" r="3" fill="#FFFFFF"/>
+  <circle cx="50" cy="390" r="3" fill="#FFFFFF"/>
+  <circle cx="150" cy="410" r="3" fill="#FFFFFF"/>
+  <circle cx="250" cy="460" r="3" fill="#FFFFFF"/>
+  <circle cx="350" cy="430" r="3" fill="#FFFFFF"/>
+  <circle cx="450" cy="490" r="3" fill="#FFFFFF"/>
+  <circle cx="550" cy="440" r="3" fill="#FFFFFF"/>
+  <rect x="150" y="100" width="350" height="350" fill="#007BFF"/>
+  <polygon points="150 450 180 480 530 480 500 450" fill="#0069D9"/>
+  <polygon points="500 100 530 130 530 480 500 450" fill="#0056B3"/>
+  <ellipse cx="325" cy="500" rx="30" ry="15" fill="#333333"/>
+  <ellipse cx="425" cy="500" rx="30" ry="15" fill="#333333"/>
+  <rect x="300" y="470" width="10" height="30" fill="#333333"/>
+  <rect x="400" y="470" width="10" height="30" fill="#333333"/>
+  <path d="M305 470 L305 450 L325 450 L325 470" fill="#666666"/>
+  <path d="M405 470 L405 450 L425 450 L425 470" fill="#666666"/>
+  <rect x="310" y="440" width="10" height="20" fill="#666666"/>
+  <rect x="410" y="440" width="10" height="20" fill="#666666"/>
+  <circle cx="370" cy="430" r="15" fill="#FF8C00"/>
+  <rect x="365" y="445" width="10" height="20" fill="#666666"/>
+  <path d="M360 465 L370 475 L380 465 L370 455 Z" fill="#666666"/>
+  <path d="M370 430 Q375 420 380 430 L380 440 L370 440 Z" fill="#FF8C00"/>
+  <path d="M370 430 Q365 420 360 430 L360 440 L370 440 Z" fill="#FF8C00"/>
+  <circle cx="370" cy="430" r="10" fill="#FFD700"/>
+  <path d="M300 150 L300 250 L350 250 L350 150 Z" fill="#000000"/>
+  <circle cx="325" cy="180" r="10" fill="#FFFFFF"/>
+  <circle cx="320" cy="175" r="3" fill="#000000"/>
+  <circle cx="330" cy="175" r="3" fill="#000000"/>
+  <path d="M320 190 Q325 195 330 190" stroke="#000000" stroke-width="2" fill="none"/>
+  <circle cx="50" cy="50" r="3" fill="#FFFFFF"/>
+  <circle cx="150" cy="70" r="3" fill="#FFFFFF"/>
+  <circle cx="250" cy="40" r="3" fill="#FFFFFF"/>
+  <circle cx="350" cy="90" r="3" fill="#FFFFFF"/>
+  <circle cx="450" cy="60" r="3" fill="#FFFFFF"/>
+  <circle cx="550" cy="80" r="3" fill="#FFFFFF"/>
+  <circle cx="100" cy="20" r="3" fill="#FFFFFF"/>
+  <circle cx="200" cy="100" r="3" fill="#FFFFFF"/>
+  <circle cx="300" cy="10" r="3" fill="#FFFFFF"/>
+  <circle cx="400" cy="110" r="3" fill="#FFFFFF"/>
+  <circle cx="500" cy="30" r="3" fill="#FFFFFF"/>
+  <circle cx="600" cy="120" r="3" fill="#FFFFFF"/>
+</svg>

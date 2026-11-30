@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="640" fill="#ADD8E6"/>
+  <rect x="0" y="320" width="640" height="320" fill="#87CEEB"/>
+  <circle cx="500" cy="150" r="100" fill="orange"/>
+  <path d="M 280 400 C 240 450, 400 450, 360 400 L 320 420 Z" fill="#4682B4"/>
+  <ellipse cx="320" cy="420" rx="150" ry="40" fill="#4682B4"/>
+  <path d="M320 300 C350 250, 420 250, 450 300 C460 330, 440 370, 400 380 C360 390, 280 390, 240 380 C200 370, 180 330, 190 300 Z" fill="#FFD700"/>
+  <circle cx="370" cy="270" r="20" fill="black"/>
+  <circle cx="370" cy="270" r="10" fill="white"/>
+  <path d="M390 300 C400 310, 390 320, 380 310 Z" fill="orange"/>
+  <rect x="290" y="340" width="20" height="50" fill="#C0C0C0"/>
+  <rect x="330" y="340" width="20" height="50" fill="#C0C0C0"/>
+  <circle cx="300" cy="390" r="15" fill="#C0C0C0"/>
+  <circle cx="340" cy="390" r="15" fill="#C0C0C0"/>
+  <path d="M300 390 L300 420 L290 420 L290 390 Z" fill="#FF4500"/>
+  <path d="M340 390 L340 420 L330 420 L330 390 Z" fill="#FF4500"/>
+</svg>

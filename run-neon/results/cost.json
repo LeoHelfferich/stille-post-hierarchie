@@ -1,0 +1,21 @@
+{
+  "prior_usd": 0.0,
+  "session_usd": 0.6849140000000001,
+  "total_usd": 0.6849140000000001,
+  "session_calls": 165,
+  "session_prompt_tokens": 316690,
+  "session_completion_tokens": 14003,
+  "at": "2026-11-21T09:33:59+01:00",
+  "chain_model": "gemini-4-neon-medium",
+  "artist_model": "gemini-4-neon-medium",
+  "judge_model": "grok-4.7",
+  "provider": "agy (chain/artist) + xai (judge)",
+  "agy_calls": 262,
+  "agy_failures": 0,
+  "agy_input_tokens": 1850387,
+  "agy_output_tokens": 966085,
+  "agy_thinking_tokens": 639632,
+  "agy_seconds": 62274.9,
+  "reasoning_effort": "low",
+  "session_reasoning_tokens": 42106
+}

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+<rect width="640" height="640" fill="#d7e4ee"/>
+<rect y="390" width="640" height="250" fill="#8d8680"/>
+<ellipse cx="70" cy="430" rx="28" ry="16" fill="#6e6864"/>
+<ellipse cx="140" cy="455" rx="26" ry="15" fill="#7a746f"/>
+<ellipse cx="210" cy="430" rx="28" ry="16" fill="#6a6460"/>
+<ellipse cx="280" cy="460" rx="26" ry="15" fill="#756f6a"/>
+<ellipse cx="350" cy="435" rx="28" ry="16" fill="#6e6864"/>
+<ellipse cx="420" cy="465" rx="26" ry="15" fill="#7a746f"/>
+<ellipse cx="500" cy="440" rx="28" ry="16" fill="#6a6460"/>
+<ellipse cx="575" cy="470" rx="26" ry="15" fill="#756f6a"/>
+<circle cx="90" cy="120" r="5" fill="#fff"/>
+<circle cx="180" cy="70" r="4" fill="#fff"/>
+<circle cx="260" cy="150" r="5" fill="#fff"/>
+<circle cx="340" cy="90" r="4" fill="#fff"/>
+<circle cx="430" cy="160" r="5" fill="#fff"/>
+<circle cx="520" cy="80" r="4" fill="#fff"/>
+<circle cx="580" cy="140" r="5" fill="#fff"/>
+<circle cx="150" cy="220" r="4" fill="#fff"/>
+<circle cx="300" cy="250" r="5" fill="#fff"/>
+<circle cx="470" cy="230" r="4" fill="#fff"/>
+<circle cx="130" cy="470" r="34" fill="#222" stroke="#111" stroke-width="8"/>
+<circle cx="310" cy="470" r="34" fill="#222" stroke="#111" stroke-width="8"/>
+<polyline points="160,470 210,400 280,400 310,470 210,470" fill="none" stroke="#333" stroke-width="6"/>
+<line x1="210" y1="400" x2="250" y2="360" stroke="#333" stroke-width="6"/>
+<rect x="188" y="300" width="36" height="70" fill="#2f6f4e"/>
+<circle cx="206" cy="286" r="16" fill="#e8c4a0"/>
+<path d="M188,286 h36 v-8 a18,14 0 0 0 -36,0 z" fill="#ff7a1a"/>
+<line x1="206" y1="360" x2="175" y2="455" stroke="#2f6f4e" stroke-width="6"/>
+<line x1="206" y1="360" x2="250" y2="455" stroke="#2f6f4e" stroke-width="6"/>
+<polygon points="360,250 520,250 520,470 360,470" fill="#1f6fe0"/>
+<polygon points="360,250 420,190 580,190 520,250" fill="#4d93f0"/>
+<polygon points="520,250 580,190 580,410 520,470" fill="#1558b8"/>
+<ellipse cx="470" cy="210" rx="28" ry="16" fill="#111"/>
+<circle cx="492" cy="198" r="14" fill="#111"/>
+<polygon points="482,188 488,176 496,188" fill="#111"/>
+<polygon points="498,186 508,174 510,190" fill="#111"/>
+<path d="M442,214 q-20,8 -16,24" fill="none" stroke="#111" stroke-width="5"/>
+</svg>

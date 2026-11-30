@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+<rect width="640" height="640" fill="#f2f2f2"/>
+<polygon points="40,250 230,150 420,250 230,350" fill="#4d94ff"/>
+<polygon points="40,250 230,350 230,530 40,430" fill="#1565e8"/>
+<polygon points="230,350 420,250 420,430 230,530" fill="#0d47c0"/>
+<circle cx="470" cy="500" r="52" fill="none" stroke="#222" stroke-width="12"/>
+<circle cx="590" cy="500" r="42" fill="none" stroke="#222" stroke-width="12"/>
+<path d="M470 500 L520 410 L575 500 M520 410 L555 340 M520 410 L455 360" fill="none" stroke="#222" stroke-width="10" stroke-linecap="round"/>
+<circle cx="530" cy="292" r="30" fill="#f0c4a0"/>
+<path d="M500 278 Q530 236 566 274 Q574 292 552 308 Q530 322 506 304 Z" fill="#ff7a00"/>
+<path d="M508 322 L548 330 L560 400 L500 408 Z" fill="#333"/>
+<path d="M512 360 L455 360" fill="none" stroke="#333" stroke-width="10" stroke-linecap="round"/>
+<path d="M540 340 L555 340" fill="none" stroke="#333" stroke-width="8" stroke-linecap="round"/>
+<path d="M518 404 L490 470 L470 500" fill="none" stroke="#333" stroke-width="10" stroke-linecap="round"/>
+<path d="M548 406 L575 470 L590 500" fill="none" stroke="#333" stroke-width="10" stroke-linecap="round"/>
+</svg>

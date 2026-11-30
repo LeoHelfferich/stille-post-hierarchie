@@ -1,0 +1,106 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1080px;height:1350px;overflow:hidden;background:#f7f5f0;font-family:'IBM Plex Sans',sans-serif;color:#1f1f1f}
+#bg{position:absolute;inset:0;background:#f7f5f0}
+.scene{position:absolute;left:0;top:0;width:1080px;height:1350px;perspective:9000px}
+.stack{position:absolute;width:0;height:0;transform-style:preserve-3d}
+.plane{position:absolute;width:500px;height:500px;left:-250px;top:-250px;transform-style:preserve-3d}
+.card{position:absolute;inset:0;border-radius:24px;overflow:hidden}
+.card img{position:absolute;inset:0;width:100%;height:100%}
+.card .sheen{position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.38) 0%,rgba(255,255,255,0) 38%,rgba(255,255,255,0) 70%,rgba(255,255,255,.16) 100%)}
+.anchor{position:absolute;left:0;top:-26px;width:1px;height:1px}
+.label{position:absolute;white-space:nowrap;font-size:19px;font-weight:500;padding:4px 11px;border-radius:999px;background:rgba(255,255,255,.93);
+  box-shadow:0 2px 10px rgba(0,0,0,.08);transform:translate(-6px,-100%)}
+.label b{font-weight:600}
+.rowh{position:absolute;left:56px;font-size:27px;font-weight:600;display:flex;align-items:center;gap:12px;letter-spacing:-.2px}
+.rowh .sw{width:14px;height:14px;border-radius:4px}
+#cap{position:absolute;left:0;right:0;top:52px;text-align:center;font-size:40px;font-weight:600;letter-spacing:-.3px}
+#foot{position:absolute;left:0;right:0;bottom:36px;text-align:center;font-size:19px;color:#77736b}
+#take{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0}
+#take .big{font-size:60px;font-weight:600;letter-spacing:-.8px}
+#take .small{margin-top:28px;font-size:25px;color:#4a4740;line-height:1.5;text-align:center}
+#veil{position:absolute;inset:0;background:#f7f5f0;opacity:0}
+</style></head><body>
+<div id="bg"></div>
+<div class="scene" id="sc0"><div class="stack" id="st0"></div></div>
+<div class="scene" id="sc1"><div class="stack" id="st1"></div></div>
+<div id="labels"></div>
+<div class="rowh" id="h0" style="top:150px"><span class="sw" style="background:#8a5a3c"></span>Rückfrage an den Chef</div>
+<div class="rowh" id="h1" style="top:705px"><span class="sw" style="background:#2f6b4f"></span>Rückfrage an die Quelle</div>
+<div id="cap"></div>
+<div id="foot">Kurier und Würfel · Seed 4 · gleiches Original, gleicher Zeichner-Agent</div>
+<div id="veil"></div>
+<div id="take"><div class="big">Frag die Quelle, nicht den Chef.</div>
+<div class="small">Ebene 8, Ø aus 15 Läufen<br>Rückfrage an den Chef: 55 % · an die Quelle: 79 %</div></div>
+<script>
+const R='../../render/kurier/';
+const ROWS=[
+ {y:470, c:'ask_above', s:[1,.9167,.1667,0,0]},
+ {y:1025,c:'ask_source',s:[1,.9167,.9167,1,1]},
+];
+const NAMES=['Original','Ebene 1','Ebene 3','Ebene 5','Ebene 8'];
+const CENTER_Y=690;
+let loaded=0,total=0;
+ROWS.forEach((row,ri)=>{
+  const paths=[R+'origin/seed4/level00.svg',R+'plain/seed4/level01.svg',R+row.c+'/seed4/level03.svg',R+row.c+'/seed4/level05.svg',R+row.c+'/seed4/level08.svg'];
+  row.st=document.getElementById('st'+ri); row.L=[];
+  paths.forEach((p,i)=>{
+    const pl=document.createElement('div');pl.className='plane';
+    const c=document.createElement('div');c.className='card';
+    const im=document.createElement('img');im.src=p;total++;im.onload=()=>loaded++;c.appendChild(im);
+    const sh=document.createElement('div');sh.className='sheen';c.appendChild(sh);
+    const an=document.createElement('div');an.className='anchor';pl.appendChild(c);pl.appendChild(an);row.st.appendChild(pl);
+    const lb=document.createElement('div');lb.className='label';document.getElementById('labels').appendChild(lb);
+    row.L.push({pl,card:c,an,lb,v:row.s[i]});
+  });
+});
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const ease=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const seg=(t,a,b)=>ease((t-a)/(b-a));
+const lerp=(a,b,u)=>a+(b-a)*u;
+const GREEN=[47,107,79],RED=[163,58,42];
+function col(v){const u=clamp((v-0.3)/0.6);return `rgb(${GREEN.map((g,k)=>Math.round(lerp(RED[k],g,u))).join(',')})`}
+// focus walk: start times per level
+const FS=[2.6,3.4,4.2,5.2,6.2], FE=7.4;
+window.render=function(t){
+  const e=seg(t,0.8,2.4)*(1-seg(t,8.0,8.9));
+  let focus=-1; for(let k=0;k<5;k++){if(t>=FS[k]&&t<(k<4?FS[k+1]:FE))focus=k}
+  const fIn=seg(t,2.45,2.75)*(1-seg(t,FE-0.05,FE+0.3));
+  const ay=lerp(0,-34,e), ax=lerp(0,10,e), sp=lerp(0,610,e), sc=lerp(1,0.47,e);
+  ROWS.forEach((row,ri)=>{
+    const y=lerp(CENTER_Y,row.y,e), x=lerp(540,572,e);
+    document.getElementById('sc'+ri).style.perspectiveOrigin=`540px ${y-40}px`;
+    row.st.style.left=x+'px'; row.st.style.top=y+'px';
+    row.st.style.transform=`scale(${sc}) rotateX(${ax}deg) rotateY(${ay}deg)`;
+    row.L.forEach((l,i)=>{
+      // smooth per-pane focus weight
+      let w=0; for(let k=0;k<5;k++){if(k!==i)continue;const a=FS[k],b=(k<4?FS[k+1]:FE);w=seg(t,a-0.12,a+0.12)*(1-seg(t,b-0.12,b+0.12));}
+      w*=fIn>0?1:0;
+      const lift=90*w*fIn;
+      const z=(2-i)*Math.max(sp,1.5);
+      l.pl.style.transform=`translate3d(0,${-lift}px,${z}px)`;
+      const dimAmt=fIn*(1-w);
+      l.card.style.opacity=lerp(1-0.05*e,0.26,dimAmt);
+      const sa=(ri===1&&i===0)?1:e;   // only one shadow while merged
+      l.card.style.boxShadow=`0 0 0 1px rgba(255,255,255,.85),0 0 0 2px rgba(60,70,80,.14),0 0 30px rgba(255,255,255,${.55*sa}),0 40px 70px rgba(40,35,25,${.18*sa})`;
+      const lop=seg(t,2.0+i*0.06,2.3+i*0.06)*(1-seg(t,7.7,8.0))*lerp(1,0.3,dimAmt);
+      const r=l.an.getBoundingClientRect();
+      l.lb.style.left=r.left+'px';l.lb.style.top=r.top+'px';l.lb.style.opacity=lop;
+      l.lb.innerHTML=`${NAMES[i]} · <b style="color:${col(l.v)}">${Math.round(l.v*100)}\u202f%</b>`;
+    });
+  });
+  const hop=seg(t,1.8,2.2)*(1-seg(t,7.8,8.1));
+  document.getElementById('h0').style.opacity=hop;document.getElementById('h1').style.opacity=hop;
+  // caption
+  let txt='Ein Bild, acht Hierarchie-Ebenen', op=Math.max(1-seg(t,0.9,1.2), seg(t,11.0,11.35));
+  const c2=seg(t,1.2,1.5)*(1-seg(t,2.35,2.6));
+  if(c2>0.001){txt='Zwei Arten nachzufragen';op=c2}
+  if(t>=2.6&&t<FE+0.3){const k=Math.max(0,focus);txt=focus<0?'Ebene 8':NAMES[k];op=seg(t,2.6,2.85)*(1-seg(t,FE+0.05,FE+0.3));}
+  if(t>=FE+0.3&&t<8.9){txt='Gleiches Original, gleicher Zeichner';op=seg(t,FE+0.3,FE+0.55)*(1-seg(t,8.6,8.9));}
+  const cap=document.getElementById('cap');cap.textContent=txt;cap.style.opacity=op;
+  const tk=seg(t,8.9,9.3)*(1-seg(t,10.7,11.0));
+  document.getElementById('take').style.opacity=tk;
+  document.getElementById('veil').style.opacity=0.88*tk;
+  document.getElementById('foot').style.opacity=1-tk;
+};
+const iv=setInterval(()=>{if(loaded===total){clearInterval(iv);document.fonts.ready.then(()=>{window.render(0);window.ready=true})}},20);
+</script></body></html>

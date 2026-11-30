@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+<rect width="640" height="640" fill="#0b1a3a"/>
+<circle cx="40" cy="36" r="3" fill="#fff"/>
+<circle cx="90" cy="80" r="2" fill="#fff"/>
+<circle cx="150" cy="28" r="2.5" fill="#fff"/>
+<circle cx="210" cy="70" r="2" fill="#fff"/>
+<circle cx="270" cy="24" r="3" fill="#fff"/>
+<circle cx="330" cy="90" r="2" fill="#fff"/>
+<circle cx="390" cy="40" r="2.5" fill="#fff"/>
+<circle cx="450" cy="78" r="2" fill="#fff"/>
+<circle cx="510" cy="30" r="3" fill="#fff"/>
+<circle cx="570" cy="64" r="2" fill="#fff"/>
+<circle cx="600" cy="110" r="2" fill="#fff"/>
+<circle cx="70" cy="140" r="2" fill="#fff"/>
+<circle cx="180" cy="160" r="2.5" fill="#fff"/>
+<circle cx="480" cy="150" r="2" fill="#fff"/>
+<circle cx="540" cy="190" r="2" fill="#fff"/>
+<rect y="400" width="640" height="240" fill="#1a4f8a"/>
+<ellipse cx="250" cy="470" rx="90" ry="36" fill="#6b6258"/>
+<rect x="222" y="250" width="56" height="36" fill="#e8e8e8"/>
+<rect x="222" y="286" width="56" height="28" fill="#d32f2f"/>
+<rect x="222" y="314" width="56" height="28" fill="#e8e8e8"/>
+<rect x="222" y="342" width="56" height="28" fill="#d32f2f"/>
+<rect x="222" y="370" width="56" height="28" fill="#e8e8e8"/>
+<rect x="222" y="398" width="56" height="36" fill="#d32f2f"/>
+<rect x="206" y="230" width="88" height="8" fill="#444"/>
+<rect x="234" y="198" width="32" height="32" fill="#f5e6a8"/>
+<polygon points="234,198 266,198 250,176" fill="#d32f2f"/>
+<circle cx="292" cy="222" r="8" fill="#f0c8a0"/>
+<rect x="286" y="230" width="12" height="18" fill="#333"/>
+<rect x="278" y="222" width="14" height="5" fill="#1e4db7"/>
+<line x1="298" y1="234" x2="318" y2="220" stroke="#333" stroke-width="3"/>
+<polygon points="470,360 530,430 410,430" fill="#f2c200"/>
+<polygon points="430,400 490,430 410,430" fill="#e6b000"/>
+<rect x="448" y="428" width="44" height="14" fill="#c47a12"/>
+</svg>

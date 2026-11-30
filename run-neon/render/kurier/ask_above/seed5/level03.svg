@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="640" fill="#f4f6f8"/>
+  <rect x="0" y="520" width="640" height="120" fill="#e2e8f0"/>
+  <ellipse cx="340" cy="532" rx="220" ry="12" fill="#cbd5e1"/>
+
+  <circle cx="205" cy="450" r="72" fill="#ffffff" stroke="#1e293b" stroke-width="14"/>
+  <circle cx="205" cy="450" r="12" fill="#1e293b"/>
+  <circle cx="475" cy="450" r="72" fill="#ffffff" stroke="#1e293b" stroke-width="14"/>
+  <circle cx="475" cy="450" r="12" fill="#1e293b"/>
+
+  <path d="M205 450 L325 450 L290 330 Z M325 450 L440 318 L290 330" fill="none" stroke="#334155" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M475 450 L440 318 L456 285 L480 285" fill="none" stroke="#1e293b" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="268" y1="324" x2="314" y2="324" stroke="#1e293b" stroke-width="10" stroke-linecap="round"/>
+
+  <path d="M300 322 L352 385 L348 468" fill="none" stroke="#475569" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="336" y="464" width="32" height="12" rx="6" fill="#0f172a"/>
+
+  <circle cx="325" cy="450" r="18" fill="#64748b"/>
+  <line x1="325" y1="450" x2="305" y2="432" stroke="#1e293b" stroke-width="6" stroke-linecap="round"/>
+
+  <path d="M294 318 L372 368 L314 432" fill="none" stroke="#1e293b" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="298" y="426" width="32" height="12" rx="6" fill="#0f172a"/>
+
+  <path d="M282 316 L362 214 C374 202 394 210 392 226 L326 322 C314 334 286 332 282 316 Z" fill="#334155"/>
+  <path d="M378 224 L424 268 L468 285" fill="none" stroke="#1e293b" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="472" cy="285" r="9" fill="#eab676"/>
+
+  <circle cx="406" cy="186" r="25" fill="#eab676"/>
+  <path d="M379 182 C380 154 428 150 434 176 L444 178 C436 184 424 185 412 183 L379 182 Z" fill="#1e293b"/>
+
+  <path d="M300 225 C340 205 365 212 372 224 C362 248 338 272 300 278" fill="none" stroke="#0f172a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <polygon points="205,103 302,159 205,215 108,159" fill="#60a5fa"/>
+  <polygon points="108,159 205,215 205,327 108,271" fill="#2563eb"/>
+  <polygon points="205,215 302,159 302,271 205,327" fill="#1d4ed8"/>
+  <path d="M108 159 L205 215 L302 159 M205 215 L205 327" fill="none" stroke="#93c5fd" stroke-width="3" stroke-linejoin="round"/>
+</svg>

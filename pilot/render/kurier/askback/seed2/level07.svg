@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="640" fill="#E0F2F7"/>
+  <rect x="0" y="450" width="640" height="190" fill="#B0C4DE"/>
+  <path d="M0 450 L640 450 L640 640 L0 640 Z" fill="#B0C4DE"/>
+  <circle cx="500" cy="100" r="40" fill="#FFFFFF"/>
+  <path d="M0 450 L640 450 L640 640 L0 640 Z" fill="#B0C4DE"/>
+  <rect x="100" y="450" width="40" height="10" fill="#A9A9A9"/>
+  <rect x="160" y="450" width="40" height="10" fill="#A9A9A9"/>
+  <rect x="220" y="450" width="40" height="10" fill="#A9A9A9"/>
+  <rect x="280" y="450" width="40" height="10" fill="#A9A9A9"/>
+  <rect x="340" y="450" width="40" height="10" fill="#A9A9A9"/>
+  <rect x="400" y="450" width="40" height="10" fill="#A9A9A9"/>
+  <rect x="460" y="450" width="40" height="10" fill="#A9A9A9"/>
+  <rect x="520" y="450" width="40" height="10" fill="#A9A9A9"/>
+  <rect x="580" y="450" width="40" height="10" fill="#A9A9A9"/>
+  <rect x="220" y="300" width="200" height="200" fill="#0000FF"/>
+  <polygon points="220 300 200 280 400 280 420 300" fill="#0000CC"/>
+  <polygon points="420 300 420 500 440 480 440 280" fill="#000099"/>
+  <path d="M320 250 L300 230 L340 230 L360 250 Z" fill="#000000"/>
+  <path d="M300 230 L300 250 L320 270 L340 250 L340 230 L320 210 Z" fill="#000000"/>
+  <circle cx="320" cy="240" r="10" fill="#000000"/>
+  <ellipse cx="310" cy="240" rx="3" ry="5" fill="#FFFFFF"/>
+  <ellipse cx="330" cy="240" rx="3" ry="5" fill="#FFFFFF"/>
+  <path d="M100 400 L150 400 L150 350 L100 350 Z" fill="#8B4513"/>
+  <circle cx="125" cy="420" r="20" fill="#333333"/>
+  <circle cx="125" cy="420" r="10" fill="#FFFFFF"/>
+  <circle cx="125" cy="340" r="20" fill="#FF8C00"/>
+  <rect x="115" y="320" width="20" height="20" fill="#FF8C00"/>
+  <path d="M125 350 L125 380 L135 380 L135 350 Z" fill="#8B4513"/>
+  <path d="M125 380 L115 380 L115 390 L125 390 Z" fill="#8B4513"/>
+</svg>

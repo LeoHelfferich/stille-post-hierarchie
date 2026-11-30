@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <!-- Sunset Background -->
+  <rect x="0" y="0" width="640" height="640" fill="#FFDAB9"/>
+  <ellipse cx="320" cy="580" rx="400" ry="200" fill="#FF8C00"/>
+  <ellipse cx="320" cy="620" rx="400" ry="200" fill="#FF4500"/>
+
+  <!-- Orange Sun -->
+  <circle cx="320" cy="180" r="100" fill="#FFA500"/>
+
+  <!-- Blue Puddle -->
+  <path d="M100 500 Q200 450 320 500 T540 500 Q440 550 320 580 T100 500 Z" fill="#4682B4"/>
+
+  <!-- Yellow Rubber Duck -->
+  <path d="M320 300 C380 250 420 280 400 340 C380 400 300 420 280 380 C260 340 280 280 320 300 Z" fill="#FFD700"/>
+  <path d="M380 300 C420 280 450 300 440 340 C430 380 400 390 380 360 Z" fill="#FFD700"/>
+  <circle cx="370" cy="310" r="10" fill="black"/>
+  <path d="M400 360 Q420 370 410 380 Q400 370 400 360 Z" fill="#FFA500"/>
+
+  <!-- Silver Jetpack -->
+  <rect x="295" y="340" width="50" height="60" rx="10" ry="10" fill="#C0C0C0"/>
+  <ellipse cx="305" cy="410" rx="15" ry="20" fill="#808080"/>
+  <ellipse cx="335" cy="410" rx="15" ry="20" fill="#808080"/>
+  <path d="M290 420 Q295 430 300 420 Z" fill="#FF4500"/>
+  <path d="M330 420 Q335 430 340 420 Z" fill="#FF4500"/>
+</svg>

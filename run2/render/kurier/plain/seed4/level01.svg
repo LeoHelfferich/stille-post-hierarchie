@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#b0a090"/>
+  <ellipse cx="70" cy="90" rx="36" ry="18" fill="#8d8072"/>
+  <ellipse cx="180" cy="70" rx="40" ry="18" fill="#7e7266"/>
+  <ellipse cx="310" cy="100" rx="38" ry="16" fill="#948678"/>
+  <ellipse cx="450" cy="60" rx="42" ry="18" fill="#867868"/>
+  <ellipse cx="560" cy="110" rx="36" ry="16" fill="#8a7c6e"/>
+  <ellipse cx="100" cy="220" rx="40" ry="18" fill="#867868"/>
+  <ellipse cx="250" cy="200" rx="36" ry="16" fill="#948678"/>
+  <ellipse cx="520" cy="230" rx="40" ry="18" fill="#7e7266"/>
+  <ellipse cx="40" cy="400" rx="34" ry="16" fill="#8d8072"/>
+  <ellipse cx="160" cy="560" rx="42" ry="18" fill="#7a6e62"/>
+  <ellipse cx="340" cy="580" rx="46" ry="18" fill="#867868"/>
+  <ellipse cx="520" cy="540" rx="40" ry="16" fill="#8d8072"/>
+  <ellipse cx="600" cy="400" rx="34" ry="16" fill="#948678"/>
+  <circle cx="78" cy="500" r="42" fill="none" stroke="#222" stroke-width="8"/>
+  <circle cx="196" cy="500" r="42" fill="none" stroke="#222" stroke-width="8"/>
+  <path d="M78 500 L140 430 L196 500 M140 430 L118 372 L176 372 L150 430" fill="none" stroke="#222" stroke-width="6"/>
+  <rect x="108" y="300" width="36" height="78" fill="#333"/>
+  <circle cx="126" cy="286" r="18" fill="#e0b090"/>
+  <ellipse cx="126" cy="272" rx="22" ry="14" fill="#ff7a00"/>
+  <path d="M140 330 L176 372" fill="none" stroke="#333" stroke-width="6"/>
+  <polygon points="210,250 390,150 590,150 410,250" fill="#5b86ff"/>
+  <rect x="210" y="250" width="200" height="210" fill="#1e4fd8"/>
+  <polygon points="410,250 590,150 590,360 410,460" fill="#163aa0"/>
+  <ellipse cx="400" cy="148" rx="28" ry="16" fill="#111"/>
+  <circle cx="424" cy="132" r="12" fill="#111"/>
+  <polygon points="414,122 418,110 426,122" fill="#111"/>
+  <polygon points="426,120 434,108 438,122" fill="#111"/>
+  <path d="M372 150 Q350 130 358 112" fill="none" stroke="#111" stroke-width="4"/>
+  <circle cx="40" cy="40" r="5" fill="#fff"/>
+  <circle cx="130" cy="150" r="4" fill="#fff"/>
+  <circle cx="240" cy="40" r="5" fill="#fff"/>
+  <circle cx="360" cy="80" r="4" fill="#fff"/>
+  <circle cx="500" cy="30" r="5" fill="#fff"/>
+  <circle cx="80" cy="320" r="4" fill="#fff"/>
+  <circle cx="300" cy="300" r="5" fill="#fff"/>
+  <circle cx="560" cy="280" r="4" fill="#fff"/>
+</svg>

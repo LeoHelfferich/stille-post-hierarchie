@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#DCEEFB"/>
+  <g transform="translate(320, 335) scale(1.12) rotate(-12)">
+    <path d="M 10,-22 C 18,-86 58,-126 88,-112 C 74,-82 64,-52 46,-16 Z" fill="#E8B400" stroke="#C29000" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M -84,-60 C -122,-68 -160,-56 -184,-52 C -156,-42 -120,-36 -84,-44 Z" fill="#FF7A00"/>
+    <path d="M -84,-56 C -110,-61 -134,-54 -148,-52 C -130,-47 -110,-44 -84,-48 Z" fill="#FFE066"/>
+    <path d="M -92,-36 C -134,-46 -174,-32 -200,-27 C -168,-16 -130,-10 -92,-18 Z" fill="#FF7A00"/>
+    <path d="M -92,-32 C -120,-37 -146,-30 -162,-27 C -142,-22 -120,-19 -92,-23 Z" fill="#FFE066"/>
+    <polygon points="-68,-60 -86,-66 -86,-38 -68,-44" fill="#6D7B86" stroke="#47535C" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="-68" y="-68" width="94" height="32" rx="16" fill="#9AA8B4" stroke="#55626D" stroke-width="3"/>
+    <polygon points="-74,-36 -94,-43 -94,-11 -74,-18" fill="#7B8994" stroke="#47535C" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="-74" y="-44" width="102" height="36" rx="18" fill="#D2DCE4" stroke="#55626D" stroke-width="3"/>
+    <rect x="-56" y="-38" width="68" height="8" rx="4" fill="#EFF4F8"/>
+    <rect x="-46" y="-45" width="12" height="38" rx="2" fill="#8C9AA6" stroke="#55626D" stroke-width="2"/>
+    <rect x="-8" y="-45" width="12" height="38" rx="2" fill="#8C9AA6" stroke="#55626D" stroke-width="2"/>
+    <path d="M -92,38 L -132,52 L -145,42 L -137,58 L -148,66 L -124,64 L -86,48 Z" fill="#E06310" stroke="#B54C08" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M -80,46 L -120,64 L -134,55 L -126,72 L -137,80 L -112,76 L -72,56 Z" fill="#FF851B" stroke="#C8550A" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M -112,10 C -100,2 -86,-2 -72,-2 C -45,-28 20,-34 72,-12 C 110,4 118,45 86,68 C 44,96 -52,90 -96,56 C -114,42 -124,24 -112,10 Z" fill="#FFD426" stroke="#D49B00" stroke-width="3" stroke-linejoin="round"/>
+    <ellipse cx="4" cy="52" rx="64" ry="24" fill="#FFE675"/>
+    <path d="M 14,-12 C 34,14 40,48 24,76" fill="none" stroke="#4A5560" stroke-width="11" stroke-linecap="round"/>
+    <path d="M -38,-12 C -28,16 -24,50 -36,74" fill="none" stroke="#4A5560" stroke-width="10" stroke-linecap="round"/>
+    <rect x="22" y="20" width="16" height="14" rx="3" fill="#D2DCE4" stroke="#4A5560" stroke-width="2.5"/>
+    <path d="M 52,18 C 62,-18 76,-58 110,-62 C 146,-66 168,-38 164,-4 C 160,26 130,44 92,42 Z" fill="#FFD426" stroke="#D49B00" stroke-width="3"/>
+    <path d="M 94,-59 C 88,-76 104,-78 108,-63 C 114,-74 126,-70 122,-58" fill="#FFD426" stroke="#D49B00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 156,-24 C 186,-26 210,-16 212,-4 C 214,8 192,16 154,12 C 148,2 148,-14 156,-24 Z" fill="#FF851B" stroke="#C8550A" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M 156,-3 C 176,-1 196,-4 208,-7" fill="none" stroke="#C8550A" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="132" cy="-26" r="10" fill="#1F2937"/>
+    <circle cx="135" cy="-30" r="3.5" fill="#FFFFFF"/>
+    <ellipse cx="122" cy="-8" rx="9" ry="5" fill="#FF9F43" opacity="0.55"/>
+    <path d="M 12,16 C -12,56 -56,88 -98,84 C -80,66 -74,52 -88,46 C -62,38 -36,20 -12,8 Z" fill="#FFCC00" stroke="#D49B00" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+</svg>

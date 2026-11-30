@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D94E1F"/>
+      <stop offset="55%" stop-color="#F57C20"/>
+      <stop offset="100%" stop-color="#FFB347"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="640" height="440" fill="url(#sky)"/>
+  <circle cx="320" cy="430" r="115" fill="#FFDD66"/>
+  <rect x="0" y="430" width="640" height="210" fill="#7A3E1D"/>
+
+  <ellipse cx="320" cy="545" rx="185" ry="48" fill="#1E78D8"/>
+  <ellipse cx="452" cy="558" rx="46" ry="15" fill="#1E78D8"/>
+  <ellipse cx="308" cy="540" rx="132" ry="26" fill="#4BA3F2"/>
+  <ellipse cx="285" cy="534" rx="64" ry="10" fill="#9BD0FF"/>
+
+  <path d="M298 205 Q265 142 325 166 Q338 182 326 210 Z" fill="#E6B800"/>
+  <path d="M254 274 L234 294 L248 296 L242 304 L264 282 Z" fill="#F26A1B"/>
+  <path d="M274 278 L256 298 L270 300 L265 308 L286 284 Z" fill="#F26A1B"/>
+
+  <polygon points="248,242 220,226 238,262" fill="#FFD92E"/>
+  <ellipse cx="310" cy="240" rx="68" ry="42" transform="rotate(-10 310 240)" fill="#FFD92E"/>
+  <circle cx="382" cy="202" r="34" fill="#FFD92E"/>
+  <path d="M412 197 L452 204 Q453 215 410 216 Z" fill="#F26A1B"/>
+  <circle cx="394" cy="193" r="5" fill="#1A1A1A"/>
+  <circle cx="396" cy="191" r="1.8" fill="#FFFFFF"/>
+
+  <path d="M310 198 Q336 228 320 275" fill="none" stroke="#5A636C" stroke-width="7" stroke-linecap="round"/>
+
+  <g transform="translate(290, 192) rotate(-18)">
+    <polygon points="-44,-10 -102,-1 -44,12" fill="#FF4500"/>
+    <polygon points="-44,-5 -76,-1 -44,7" fill="#FFE033"/>
+    <polygon points="-30,-8 -44,-13 -44,15 -30,10" fill="#636C75"/>
+    <rect x="-34" y="-26" width="54" height="22" rx="10" fill="#9EA7B0"/>
+    <rect x="-30" y="-12" width="58" height="26" rx="12" fill="#C8D0D8"/>
+    <rect x="-20" y="-7" width="38" height="6" rx="3" fill="#EEF2F5"/>
+    <rect x="-8" y="-14" width="10" height="30" rx="2" fill="#7D8790"/>
+  </g>
+
+  <path d="M312 232 Q284 282 346 268 Q356 250 338 232 Z" fill="#F2C400"/>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="410" fill="#c7d8e8"/>
+  <rect x="0" y="410" width="640" height="230" fill="#8b929a"/>
+  <path d="M10 422 h46 v14 h-46 z M72 422 h52 v14 h-52 z M140 422 h48 v14 h-48 z M204 422 h54 v14 h-54 z M274 422 h46 v14 h-46 z M336 422 h52 v14 h-52 z M404 422 h48 v14 h-48 z M468 422 h54 v14 h-54 z M538 422 h50 v14 h-50 z M602 422 h34 v14 h-34 z M35 450 h58 v18 h-58 z M110 450 h62 v18 h-62 z M190 450 h56 v18 h-56 z M264 450 h64 v18 h-64 z M346 450 h58 v18 h-58 z M422 450 h62 v18 h-62 z M502 450 h58 v18 h-58 z M578 450 h56 v18 h-56 z M12 486 h68 v22 h-68 z M98 486 h74 v22 h-74 z M190 486 h70 v22 h-70 z M278 486 h74 v22 h-74 z M370 486 h68 v22 h-68 z M456 486 h74 v22 h-74 z M548 486 h76 v22 h-76 z M46 530 h80 v26 h-80 z M146 530 h86 v26 h-86 z M252 530 h82 v26 h-82 z M354 530 h86 v26 h-86 z M460 530 h82 v26 h-82 z M562 530 h72 v26 h-72 z M10 580 h94 v30 h-94 z M124 580 h98 v30 h-98 z M242 580 h94 v30 h-94 z M356 580 h98 v30 h-98 z M474 580 h94 v30 h-94 z M588 580 h48 v30 h-48 z" fill="#9fa6ae" stroke="#6f767e" stroke-width="2"/>
+  <path d="M40 422 h24 v14 h-24 z M182 422 h18 v14 h-18 z M318 422 h14 v14 h-14 z M520 422 h14 v14 h-14 z M94 450 h12 v18 h-12 z M246 450 h14 v18 h-14 z M404 450 h14 v18 h-14 z M560 450 h14 v18 h-14 z M82 486 h12 v22 h-12 z M262 486 h12 v22 h-12 z M440 486 h12 v22 h-12 z M128 530 h14 v26 h-14 z M336 530 h14 v26 h-14 z M544 530 h14 v26 h-14 z M106 580 h14 v30 h-14 z M338 580 h14 v30 h-14 z M570 580 h14 v30 h-14 z" fill="#777e86"/>
+  <ellipse cx="340" cy="536" rx="205" ry="18" fill="#5b626a" opacity="0.55"/>
+  <circle cx="195" cy="485" r="48" fill="none" stroke="#22262b" stroke-width="11"/>
+  <circle cx="195" cy="485" r="10" fill="#22262b"/>
+  <circle cx="485" cy="485" r="48" fill="none" stroke="#22262b" stroke-width="11"/>
+  <circle cx="485" cy="485" r="10" fill="#22262b"/>
+  <path d="M112 415 H328 M152 415 L195 485 M305 415 L195 485 M195 485 L370 485 L455 385 L355 390 L370 485 M355 390 L195 485 M485 485 L455 385 L462 356 L480 356" fill="none" stroke="#22262b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="336" y="382" width="38" height="10" rx="5" fill="#181a1e"/>
+  <polygon points="120,235 280,235 280,415 120,415" fill="#1e64c8"/>
+  <polygon points="280,235 330,190 330,370 280,415" fill="#14499a"/>
+  <polygon points="120,235 170,190 330,190 280,235" fill="#428df0"/>
+  <path d="M200 212 C196 184 205 162 224 162 C243 162 252 184 248 212 Z" fill="#15161a"/>
+  <circle cx="222" cy="148" r="19" fill="#15161a"/>
+  <path d="M206 138 L209 118 L220 133 Z M225 133 L236 118 L239 138 Z" fill="#15161a"/>
+  <path d="M244 208 C264 214 282 212 290 198 C295 190 288 182 280 186" fill="none" stroke="#15161a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M213 148 Q217 152 221 148 M225 148 Q229 152 233 148" fill="none" stroke="#f5d76e" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M362 392 L396 436 L360 472" fill="none" stroke="#26323f" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M358 392 L412 432 L386 496" fill="none" stroke="#364657" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M348 390 L404 316 L434 334 L378 398 Z" fill="#2c3e50"/>
+  <path d="M412 328 L462 356" fill="none" stroke="#2c3e50" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="434" cy="296" r="21" fill="#f0c49b"/>
+  <path d="M408 294 C409 266 446 260 462 284 L468 290 L410 296 Z" fill="#ff6a00"/>
+  <path d="M424 295 L430 315" fill="none" stroke="#22262b" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="65" cy="75" r="5" fill="#ffffff"/>
+  <circle cx="155" cy="115" r="4" fill="#ffffff"/>
+  <circle cx="290" cy="70" r="5.5" fill="#ffffff"/>
+  <circle cx="385" cy="125" r="4.5" fill="#ffffff"/>
+  <circle cx="520" cy="85" r="5" fill="#ffffff"/>
+  <circle cx="585" cy="175" r="4" fill="#ffffff"/>
+  <circle cx="75" cy="215" r="4.5" fill="#ffffff"/>
+  <circle cx="495" cy="220" r="5" fill="#ffffff"/>
+  <circle cx="565" cy="315" r="4.5" fill="#ffffff"/>
+  <circle cx="60" cy="355" r="5" fill="#ffffff"/>
+  <circle cx="348" cy="265" r="4" fill="#ffffff"/>
+  <circle cx="545" cy="455" r="4.5" fill="#ffffff"/>
+  <circle cx="95" cy="495" r="4" fill="#ffffff"/>
+</svg>

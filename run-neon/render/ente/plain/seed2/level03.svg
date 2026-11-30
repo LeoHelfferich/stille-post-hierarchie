@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#E6F2FA"/>
+  <g transform="rotate(-15 320 330)">
+    <path d="M370 305 C382 250 402 212 428 202 C436 226 426 266 408 308 Z" fill="#E0A800" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M226 246 L132 258 L226 270 Z" fill="#FF6B1A"/>
+    <path d="M226 251 L168 258 L226 265 Z" fill="#FFE66D"/>
+    <polygon points="222,245 242,248 242,268 222,271" fill="#475569" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="240" y="241" width="108" height="34" rx="17" fill="#94A3B8" stroke="#1E293B" stroke-width="3"/>
+    <path d="M250 382 L200 398 L210 388 L194 388 L208 378 L248 372 Z" fill="#D96810" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M262 388 L210 408 L222 396 L204 396 L220 384 L262 378 Z" fill="#F27D16" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M204 338 C222 326 242 320 264 314 C298 302 350 298 394 308 C416 312 430 296 442 280 C452 264 470 256 488 260 C508 264 520 280 518 298 C516 316 502 328 484 332 C464 336 452 344 440 362 C424 386 388 400 338 400 C282 400 238 386 212 362 C202 352 198 344 204 338 Z" fill="#FFD21F" stroke="#1E293B" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M268 384 C312 394 366 392 408 374 C418 370 426 362 430 356 C394 378 326 388 268 384 Z" fill="#F0B800"/>
+    <path d="M512 286 C534 282 558 286 566 296 C570 302 562 310 546 312 C530 314 516 312 508 308 Z" fill="#F27D16" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M512 302 C528 304 544 304 558 300" fill="none" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="486" cy="284" r="8" fill="#1E293B"/>
+    <circle cx="489" cy="281" r="2.8" fill="#FFFFFF"/>
+    <path d="M326 300 C338 334 342 368 336 398" fill="none" stroke="#334155" stroke-width="11" stroke-linecap="round"/>
+    <path d="M352 298 C382 310 410 326 434 352" fill="none" stroke="#334155" stroke-width="10" stroke-linecap="round"/>
+    <rect x="330" y="338" width="16" height="16" rx="3" fill="#CBD5E1" stroke="#1E293B" stroke-width="2.5"/>
+    <rect x="266" y="274" width="68" height="30" rx="6" fill="#94A3B8" stroke="#1E293B" stroke-width="3"/>
+    <path d="M224 260 L96 276 L224 292 Z" fill="#FF6B1A"/>
+    <path d="M224 267 L146 276 L224 285 Z" fill="#FFF08A"/>
+    <polygon points="220,259 242,263 242,289 220,293" fill="#334155" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="240" y="256" width="122" height="40" rx="20" fill="#CBD5E1" stroke="#1E293B" stroke-width="3.5"/>
+    <rect x="256" y="262" width="90" height="8" rx="4" fill="#F1F5F9"/>
+    <rect x="266" y="256" width="12" height="40" fill="#64748B" stroke="#1E293B" stroke-width="2.5"/>
+    <rect x="322" y="256" width="12" height="40" fill="#64748B" stroke="#1E293B" stroke-width="2.5"/>
+    <path d="M394 338 C374 378 342 422 292 448 C280 436 286 414 298 398 C282 406 270 404 266 396 C284 378 308 358 332 342 C352 328 378 326 394 338 Z" fill="#FFC400" stroke="#1E293B" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M362 350 C344 374 322 396 298 416" fill="none" stroke="#E0A800" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

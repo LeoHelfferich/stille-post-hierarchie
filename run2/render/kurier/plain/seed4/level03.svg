@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#efefef"/>
+  <circle cx="150" cy="520" r="58" fill="none" stroke="#222" stroke-width="10"/>
+  <circle cx="150" cy="520" r="8" fill="#222"/>
+  <circle cx="360" cy="520" r="58" fill="none" stroke="#222" stroke-width="10"/>
+  <circle cx="360" cy="520" r="8" fill="#222"/>
+  <polyline points="150,520 240,400 360,520 255,445 150,520" fill="none" stroke="#222" stroke-width="8"/>
+  <line x1="240" y1="400" x2="205" y2="338" stroke="#222" stroke-width="8"/>
+  <line x1="178" y1="338" x2="232" y2="338" stroke="#222" stroke-width="8"/>
+  <rect x="236" y="388" width="42" height="12" fill="#333"/>
+  <rect x="300" y="368" width="230" height="16" fill="#333"/>
+  <rect x="318" y="128" width="230" height="240" fill="#2f7dff"/>
+  <polygon points="318,128 548,128 590,88 360,88" fill="#79adff"/>
+  <polygon points="548,128 590,88 590,328 548,368" fill="#154fc4"/>
+  <circle cx="228" cy="292" r="26" fill="#f0c48a"/>
+  <rect x="208" y="318" width="42" height="68" fill="#d23a3a"/>
+  <line x1="212" y1="338" x2="190" y2="340" stroke="#d23a3a" stroke-width="8"/>
+  <line x1="246" y1="338" x2="226" y2="340" stroke="#d23a3a" stroke-width="8"/>
+  <line x1="222" y1="386" x2="188" y2="470" stroke="#243044" stroke-width="8"/>
+  <line x1="238" y1="386" x2="292" y2="468" stroke="#243044" stroke-width="8"/>
+</svg>

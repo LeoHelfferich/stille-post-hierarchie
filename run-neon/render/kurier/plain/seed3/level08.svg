@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#F4F5F7"/>
+  <ellipse cx="348" cy="534" rx="205" ry="12" fill="#DFE3EA"/>
+  <circle cx="224" cy="465" r="62" fill="none" stroke="#1E242B" stroke-width="12"/>
+  <circle cx="224" cy="465" r="9" fill="#1E242B"/>
+  <circle cx="479" cy="465" r="62" fill="none" stroke="#1E242B" stroke-width="12"/>
+  <circle cx="479" cy="465" r="9" fill="#1E242B"/>
+  <path d="M170 364 H304 M224 465 L186 364 M224 465 L282 364" fill="none" stroke="#3B4552" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M224 465 L339 465 L442 350 L304 360 Z M339 465 L304 360" fill="none" stroke="#1E242B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M479 465 L442 350 L452 330 L478 330" fill="none" stroke="#1E242B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="286" y1="356" x2="324" y2="356" stroke="#1E242B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M312 355 L360 422 L364 490" fill="none" stroke="#4A5568" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M339 465 L364 490 M339 465 L314 440" fill="none" stroke="#1E242B" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="339" cy="465" r="14" fill="#1E242B"/>
+  <polygon points="99,155 154,110 354,110 299,155" fill="#60A5FA"/>
+  <polygon points="299,155 354,110 354,310 299,355" fill="#1D4ED8"/>
+  <polygon points="99,155 299,155 299,355 99,355" fill="#2563EB"/>
+  <path d="M306 355 L386 275" fill="none" stroke="#1E242B" stroke-width="34" stroke-linecap="round"/>
+  <path d="M312 355 L366 382 L314 440" fill="none" stroke="#1E242B" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M386 275 L426 312 L474 330" fill="none" stroke="#1E242B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M350 264 L388 286 L340 326" fill="none" stroke="#0F172A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="420" cy="238" r="23" fill="#1E242B"/>
+  <path d="M432 224 L457 229" fill="none" stroke="#1E242B" stroke-width="7" stroke-linecap="round"/>
+</svg>

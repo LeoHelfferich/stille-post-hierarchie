@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="640" fill="#1A237E"/>
+  <circle cx="100" cy="100" r="5" fill="#FFFFFF"/>
+  <circle cx="200" cy="50" r="4" fill="#FFFFFF"/>
+  <circle cx="350" cy="120" r="3" fill="#FFFFFF"/>
+  <circle cx="500" cy="80" r="5" fill="#FFFFFF"/>
+  <circle cx="600" cy="150" r="4" fill="#FFFFFF"/>
+  <circle cx="450" cy="20" r="3" fill="#FFFFFF"/>
+  <circle cx="50" cy="200" r="4" fill="#FFFFFF"/>
+  <circle cx="250" cy="250" r="5" fill="#FFFFFF"/>
+  <circle cx="400" cy="180" r="3" fill="#FFFFFF"/>
+  <circle cx="550" cy="220" r="4" fill="#FFFFFF"/>
+
+  <!-- Ocean -->
+  <rect x="0" y="450" width="640" height="190" fill="#0D47A1"/>
+
+  <!-- Lighthouse Rock -->
+  <path d="M 400 640 L 300 450 L 500 450 L 400 640 Z" fill="#616161"/>
+  <path d="M 300 450 Q 320 420 350 430 Q 380 400 400 450 L 300 450 Z" fill="#424242"/>
+
+  <!-- Lighthouse Base -->
+  <rect x="370" y="380" width="60" height="70" fill="#BDBDBD"/>
+  <rect x="375" y="370" width="50" height="10" fill="#757575"/>
+
+  <!-- Lighthouse Tower -->
+  <rect x="380" y="220" width="40" height="150" fill="#EF5350"/>
+  <rect x="380" y="270" width="40" height="50" fill="#FFFFFF"/>
+  <rect x="380" y="220" width="40" height="50" fill="#EF5350"/>
+  <rect x="380" y="320" width="40" height="50" fill="#FFFFFF"/>
+
+  <!-- Lighthouse Lantern Room -->
+  <rect x="370" y="190" width="60" height="30" fill="#757575"/>
+  <path d="M 370 190 L 360 180 L 440 180 L 430 190 Z" fill="#424242"/>
+  <circle cx="400" cy="205" r="15" fill="#FFEB3B"/>
+
+  <!-- Lighthouse Gallery -->
+  <rect x="360" y="170" width="80" height="10" fill="#BDBDBD"/>
+  <rect x="370" y="160" width="60" height="10" fill="#757575"/>
+  <rect x="365" y="150" width="70" height="10" fill="#BDBDBD"/>
+
+  <!-- Lighthouse Keeper -->
+  <circle cx="400" cy="155" r="5" fill="#000000"/>
+  <rect x="395" y="160" width="10" height="10" fill="#3F51B5"/>
+  <path d="M 395 160 L 405 160 L 405 165 L 400 170 L 395 165 Z" fill="#3F51B5"/>
+  <line x1="400" y1="165" x2="410" y2="155" stroke="#000000" stroke-width="2"/>
+  <line x1="400" y1="165" x2="390" y2="155" stroke="#000000" stroke-width="2"/>
+
+  <!-- Sailboat -->
+  <path d="M 200 500 L 250 500 L 225 470 Z" fill="#FFEB3B"/>
+  <path d="M 200 500 L 220 500 L 210 520 Z" fill="#FFC107"/>
+  <rect x="200" y="490" width="2" height="10" fill="#000000"/>
+  <path d="M 180 520 C 190 530 230 530 240 520 L 210 520 Z" fill="#FFEB3B"/>
+</svg>

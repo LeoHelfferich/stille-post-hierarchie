@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <g stroke="#1E242B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Rock -->
+    <polygon points="115,560 152,500 205,482 358,482 408,490 478,490 525,560" fill="#8D99AE"/>
+    <polygon points="115,560 152,500 205,482 238,522 210,560" fill="#6C7A89"/>
+    <polygon points="358,482 408,490 432,530 398,560 328,560" fill="#7B879B"/>
+    <path d="M238,522 L305,512 L345,535" fill="none"/>
+
+    <!-- Lighthouse Tower (5 red-and-white stripes) -->
+    <polygon points="215,482 345,482 340,426 220,426" fill="#D62828"/>
+    <polygon points="220,426 340,426 336,370 224,370" fill="#FFFFFF"/>
+    <polygon points="224,370 336,370 331,314 229,314" fill="#D62828"/>
+    <polygon points="229,314 331,314 327,258 233,258" fill="#FFFFFF"/>
+    <polygon points="233,258 327,258 322,202 238,202" fill="#D62828"/>
+
+    <!-- Door and Windows -->
+    <path d="M266,482 L266,450 A14,14 0 0,1 294,450 L294,482 Z" fill="#2B3440"/>
+    <rect x="271" y="387" width="18" height="22" rx="3" fill="#2B3440"/>
+    <rect x="272" y="276" width="16" height="20" rx="3" fill="#2B3440"/>
+
+    <!-- Lantern Room -->
+    <rect x="246" y="134" width="68" height="58" fill="#FFF3B0"/>
+    <circle cx="280" cy="163" r="11" fill="#FFD166"/>
+    <path d="M268,134 L268,192 M292,134 L292,192" fill="none"/>
+
+    <!-- Roof Dome and Finial -->
+    <path d="M236,134 Q280,82 324,134 Z" fill="#D62828"/>
+    <line x1="280" y1="108" x2="280" y2="82"/>
+    <circle cx="280" cy="80" r="4" fill="#D62828"/>
+
+    <!-- Gallery Deck and Railing -->
+    <rect x="220" y="192" width="120" height="12" rx="2" fill="#2B3440"/>
+    <path d="M226,174 L334,174 M226,174 L226,192 M253,174 L253,192 M280,174 L280,192 M307,174 L307,192 M334,174 L334,192" fill="none"/>
+
+    <!-- Waving Keeper -->
+    <!-- Legs and Boots -->
+    <path d="M435,460 L435,488 M449,460 L449,488 M428,488 L437,488 M447,488 L457,488" fill="none" stroke-width="6"/>
+    <!-- Left Arm (resting) -->
+    <path d="M428,424 L417,452" fill="none" stroke-width="7"/>
+    <!-- Right Arm (raised and waving) -->
+    <path d="M456,424 L475,410 L485,386" fill="none" stroke-width="7"/>
+    <circle cx="486" cy="383" r="5" fill="#F4D1AE" stroke-width="3"/>
+    <!-- Coat / Torso -->
+    <polygon points="428,418 456,418 461,462 423,462" fill="#2B4C7E"/>
+    <line x1="442" y1="418" x2="442" y2="462" stroke-width="3"/>
+    <!-- Head -->
+    <circle cx="442" cy="402" r="14" fill="#F4D1AE"/>
+    <path d="M437,400 L437,401 M447,400 L447,401 M437,407 Q442,411 447,407" fill="none" stroke-width="2.5"/>
+    <!-- Keeper Cap -->
+    <path d="M426,394 Q442,378 458,394 Z" fill="#2B4C7E"/>
+    <path d="M424,394 L462,394" fill="none" stroke-width="4"/>
+    <!-- Waving Motion Lines -->
+    <path d="M495,374 Q502,380 499,389 M504,370 Q512,379 508,391" fill="none" stroke-width="3"/>
+  </g>
+</svg>

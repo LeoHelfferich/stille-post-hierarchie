@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="450" fill="#0b1538"/>
+  <circle cx="48" cy="48" r="2.5" fill="#fff9db"/>
+  <circle cx="115" cy="92" r="2" fill="#fff9db"/>
+  <circle cx="178" cy="38" r="3" fill="#fff9db"/>
+  <circle cx="242" cy="88" r="2" fill="#fff9db"/>
+  <circle cx="385" cy="46" r="2.5" fill="#fff9db"/>
+  <circle cx="458" cy="84" r="2" fill="#fff9db"/>
+  <circle cx="528" cy="42" r="3" fill="#fff9db"/>
+  <circle cx="595" cy="78" r="2" fill="#fff9db"/>
+  <circle cx="74" cy="168" r="2.5" fill="#fff9db"/>
+  <circle cx="152" cy="205" r="3" fill="#fff9db"/>
+  <circle cx="212" cy="162" r="2" fill="#fff9db"/>
+  <circle cx="422" cy="148" r="2.5" fill="#fff9db"/>
+  <circle cx="502" cy="178" r="2" fill="#fff9db"/>
+  <circle cx="576" cy="142" r="3" fill="#fff9db"/>
+  <circle cx="58" cy="295" r="2.5" fill="#fff9db"/>
+  <circle cx="142" cy="348" r="2" fill="#fff9db"/>
+  <circle cx="445" cy="268" r="2.5" fill="#fff9db"/>
+  <circle cx="568" cy="272" r="2.5" fill="#fff9db"/>
+  <rect x="0" y="450" width="640" height="190" fill="#144d7a"/>
+  <path d="M25,505 Q65,492 105,505 T185,505 M260,555 Q305,542 350,555 T440,555" stroke="#2c73a8" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M75,585 Q120,572 165,585 T255,585 M465,565 Q510,552 555,565 T625,565" stroke="#2c73a8" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <polygon points="190,478 218,432 248,412 352,412 384,434 412,478 362,488 238,488" fill="#5c636a"/>
+  <polygon points="260,415 340,415 325,215 275,215" fill="#f8f9fa"/>
+  <polygon points="260,415 340,415 337,375 263,375" fill="#d62828"/>
+  <polygon points="266,335 334,335 331,295 269,295" fill="#d62828"/>
+  <polygon points="272,255 328,255 325,215 275,215" fill="#d62828"/>
+  <rect x="291" y="385" width="18" height="30" rx="8" fill="#4a2c1a"/>
+  <rect x="276" y="155" width="48" height="50" fill="#ffe066" stroke="#2b303a" stroke-width="3"/>
+  <path d="M268,155 Q300,118 332,155 Z" fill="#d62828"/>
+  <rect x="245" y="205" width="115" height="12" fill="#2b303a"/>
+  <rect x="335" y="180" width="12" height="25" rx="3" fill="#263859"/>
+  <circle cx="341" cy="172" r="6" fill="#f4c7a1"/>
+  <path d="M334,170 A7,6 0 0,1 348,170 L353,170 L352,172 L334,172 Z" fill="#1e88e5"/>
+  <path d="M346,184 L359,165 M335,184 L330,196" stroke="#263859" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M247,192 L358,192 M247,192 L247,205 M269,192 L269,205 M291,192 L291,205 M313,192 L313,205 M335,192 L335,205 M358,192 L358,205" stroke="#cbd5e1" stroke-width="2" fill="none"/>
+  <polygon points="462,498 584,498 564,522 480,522" fill="#f5c400" stroke="#b58900" stroke-width="2"/>
+  <line x1="522" y1="498" x2="522" y2="395" stroke="#d4a017" stroke-width="4"/>
+  <polygon points="525,400 574,490 525,490" fill="#ffd93b"/>
+  <polygon points="519,418 474,490 519,490" fill="#ffe873"/>
+</svg>

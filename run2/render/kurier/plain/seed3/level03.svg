@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+<rect width="640" height="640" fill="#f4f1ea"/>
+<circle cx="168" cy="430" r="62" fill="none" stroke="#222" stroke-width="14"/>
+<circle cx="168" cy="430" r="10" fill="#222"/>
+<circle cx="392" cy="430" r="62" fill="none" stroke="#222" stroke-width="14"/>
+<circle cx="392" cy="430" r="10" fill="#222"/>
+<path d="M168 430 L250 430 L300 340 L210 340 L168 430 M250 430 L300 430 L360 340 L300 340" fill="none" stroke="#222" stroke-width="10" stroke-linejoin="round"/>
+<path d="M300 340 L360 280 L410 280" fill="none" stroke="#222" stroke-width="10" stroke-linecap="round"/>
+<rect x="248" y="318" width="70" height="16" rx="4" fill="#333"/>
+<circle cx="268" cy="248" r="28" fill="#e2b48a"/>
+<path d="M250 278 L268 340 L310 360 L292 300 Z" fill="#d23b3b"/>
+<path d="M268 300 L330 250 L360 280" fill="none" stroke="#e2b48a" stroke-width="12" stroke-linecap="round"/>
+<path d="M292 348 L250 430" fill="none" stroke="#223" stroke-width="12" stroke-linecap="round"/>
+<path d="M300 352 L360 400 L392 400" fill="none" stroke="#223" stroke-width="12" stroke-linecap="round"/>
+<polygon points="430,250 560,250 560,380 430,380" fill="#1d6fe0"/>
+<polygon points="430,250 490,200 620,200 560,250" fill="#4d93f0"/>
+<polygon points="560,250 620,200 620,330 560,380" fill="#1456b0"/>
+</svg>

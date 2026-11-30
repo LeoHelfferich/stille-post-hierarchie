@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <g stroke="#1e242b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Sea rock (Meeresfelsen) -->
+    <polygon points="108,562 132,516 174,492 214,458 262,452 384,452 436,466 476,498 518,524 536,562" fill="#6c757d"/>
+    <polygon points="132,516 174,492 214,458 242,482 204,522 162,562 108,562" fill="#8d99ae"/>
+    <polygon points="214,458 262,452 290,486 242,482" fill="#9aa5b1"/>
+    <polygon points="348,452 384,452 436,466 476,498 518,524 536,562 430,562 396,514 352,494" fill="#495057"/>
+    <polygon points="242,482 290,486 352,494 396,514 430,562 292,562 256,520" fill="#5c646d"/>
+    <polygon points="162,562 204,522 256,520 292,562" fill="#7c858e"/>
+
+    <!-- Minimal sea water & foam collar at rock base -->
+    <path d="M84,566 Q128,550 172,562 Q220,574 268,560 Q320,546 372,560 Q424,574 472,560 Q514,548 556,566 Q510,584 446,580 Q384,592 320,582 Q256,592 194,580 Q130,584 84,566 Z" fill="#2a7f9e"/>
+    <path d="M104,562 Q144,548 184,559 Q228,568 272,556 Q320,544 368,556 Q414,568 458,558 Q498,548 536,562 Q496,568 454,566 Q410,576 364,565 Q320,556 276,565 Q230,576 186,566 Q144,568 104,562 Z" fill="#f8f9fa"/>
+
+    <!-- Lighthouse tower stripes (red and white) -->
+    <polygon points="278,180 362,180 368,236 272,236" fill="#d62828"/>
+    <polygon points="272,236 368,236 373,292 267,292" fill="#ffffff"/>
+    <polygon points="267,292 373,292 379,348 261,348" fill="#d62828"/>
+    <polygon points="261,348 379,348 384,404 256,404" fill="#ffffff"/>
+    <polygon points="256,404 384,404 390,460 250,460" fill="#d62828"/>
+
+    <!-- Subtle cylindrical shadow on right side of tower -->
+    <polygon points="334,180 362,180 390,460 350,460" fill="#1e242b" fill-opacity="0.14" stroke="none"/>
+
+    <!-- Re-stroke outer tower contour for crisp edge -->
+    <polygon points="278,180 362,180 390,460 250,460" fill="none"/>
+
+    <!-- Tower door and windows -->
+    <path d="M304,460 L304,424 A16,16 0 0 1 336,424 L336,460 Z" fill="#2b333c"/>
+    <rect x="311" y="362" width="18" height="26" rx="2" fill="#2b333c"/>
+    <rect x="312" y="252" width="16" height="24" rx="2" fill="#2b333c"/>
+
+    <!-- Gallery deck and corbel -->
+    <polygon points="270,180 370,180 378,166 262,166" fill="#c12222"/>
+    <rect x="258" y="160" width="124" height="8" rx="2" fill="#d62828"/>
+
+    <!-- Gallery railing -->
+    <line x1="264" y1="146" x2="376" y2="146"/>
+    <line x1="264" y1="160" x2="264" y2="146"/>
+    <line x1="286" y1="160" x2="286" y2="146"/>
+    <line x1="354" y1="160" x2="354" y2="146"/>
+    <line x1="376" y1="160" x2="376" y2="146"/>
+
+    <!-- Lantern room base -->
+    <rect x="284" y="144" width="72" height="16" fill="#d62828"/>
+
+    <!-- Lantern glass housing and lamp -->
+    <rect x="288" y="102" width="64" height="42" fill="#e6f4f9"/>
+    <ellipse cx="320" cy="123" rx="16" ry="15" fill="#ffd166" stroke="none"/>
+    <circle cx="320" cy="123" r="8" fill="#fff3b0" stroke="none"/>
+    <rect x="288" y="102" width="64" height="42" fill="none"/>
+    <line x1="308" y1="102" x2="308" y2="144"/>
+    <line x1="332" y1="102" x2="332" y2="144"/>
+    <line x1="288" y1="123" x2="352" y2="123" stroke-width="1.8"/>
+
+    <!-- Roof cupola / dome and finial -->
+    <path d="M278,102 Q320,58 362,102 Z" fill="#d62828"/>
+    <rect x="280" y="98" width="80" height="6" rx="2" fill="#b81f1f"/>
+    <circle cx="320" cy="70" r="6" fill="#d62828"/>
+    <line x1="320" y1="64" x2="320" y2="46"/>
+  </g>
+</svg>

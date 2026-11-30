@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="430" fill="#F7BE8C"/>
+  <circle cx="320" cy="430" r="225" fill="#E04F08"/>
+  <rect x="0" y="430" width="640" height="210" fill="#A67C58"/>
+
+  <path d="M 148 532 C 142 500, 212 484, 286 489 C 344 493, 392 478, 450 492 C 504 505, 518 538, 486 562 C 452 586, 374 582, 312 577 C 244 572, 154 564, 148 532 Z" fill="#1C82D6"/>
+  <ellipse cx="524" cy="542" rx="18" ry="9" fill="#1C82D6"/>
+  <path d="M 202 525 C 224 510, 292 506, 358 513 C 330 521, 266 523, 214 533 Z" fill="#63B8FA"/>
+  <ellipse cx="428" cy="528" rx="34" ry="8" fill="#63B8FA"/>
+
+  <path d="M 268 342 L 242 368 L 222 364 L 236 376 L 228 384 L 248 378 L 278 348 Z" fill="#B83606"/>
+  <path d="M 294 348 L 272 376 L 252 372 L 266 385 L 258 394 L 278 386 L 306 352 Z" fill="#D9480F"/>
+
+  <g transform="translate(274, 234) rotate(68)">
+    <polygon points="-20,38 -2,38 -11,88" fill="#FFB703"/>
+    <polygon points="-16,38 -6,38 -11,68" fill="#FFF5C0"/>
+    <polygon points="-19,28 -3,28 1,40 -23,40" fill="#5D6874"/>
+    <rect x="-22" y="-36" width="22" height="66" rx="11" fill="#9AA6B2"/>
+  </g>
+
+  <path d="M 204 314 C 222 298, 246 270, 286 258 C 324 246, 352 242, 368 228 L 410 248 C 402 278, 396 312, 368 336 C 336 362, 272 360, 234 342 C 218 334, 208 324, 204 314 Z" fill="#FFE135"/>
+  <circle cx="392" cy="222" r="40" fill="#FFE135"/>
+  <path d="M 424 214 C 446 212, 472 214, 486 223 C 488 228, 480 234, 464 235 L 424 235 Z" fill="#D9480F"/>
+  <path d="M 424 235 L 472 235 C 468 244, 446 246, 422 242 Z" fill="#B83606"/>
+  <circle cx="404" cy="214" r="6.5" fill="#1F1A17"/>
+  <circle cx="406.5" cy="211.5" r="2.2" fill="#FFFFFF"/>
+
+  <path d="M 306 252 C 328 272, 344 304, 340 344 L 354 338 C 358 300, 342 268, 320 248 Z" fill="#434D57"/>
+  <path d="M 262 266 C 276 286, 282 316, 278 352 L 290 353 C 294 314, 288 282, 274 260 Z" fill="#434D57"/>
+
+  <path d="M 278 292 C 308 286, 344 294, 356 312 C 338 334, 294 338, 260 326 C 254 314, 262 296, 278 292 Z" fill="#F2BE12"/>
+
+  <g transform="translate(274, 234) rotate(68)">
+    <polygon points="-2,46 18,46 8,100" fill="#FFB703"/>
+    <polygon points="2,46 14,46 8,78" fill="#FFF5C0"/>
+    <polygon points="-1,34 17,34 21,48 -5,48" fill="#525D68"/>
+    <rect x="-4" y="-34" width="24" height="70" rx="12" fill="#CFD8E0"/>
+    <rect x="0" y="-24" width="6" height="48" rx="3" fill="#EEF3F7"/>
+    <rect x="-4" y="-4" width="24" height="8" fill="#6E7B87"/>
+  </g>
+</svg>

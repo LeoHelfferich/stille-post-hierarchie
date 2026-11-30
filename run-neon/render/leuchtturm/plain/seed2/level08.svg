@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="430" fill="#DCEEFB"/>
+  <rect x="0" y="430" width="640" height="210" fill="#1E6FA8"/>
+  <path d="M0 462 Q80 452 160 462 T320 462 T480 462 T640 462 L640 640 L0 640 Z" fill="#196094"/>
+  <path d="M0 532 Q90 520 180 532 T360 532 T540 532 T640 528 L640 640 L0 640 Z" fill="#14507D"/>
+  <path d="M0 584 Q100 574 200 584 T400 584 T600 584 L640 582 L640 640 L0 640 Z" fill="#104369"/>
+
+  <polygon points="122,524 166,466 218,440 264,424 378,424 426,442 474,468 518,524" fill="#5A6470"/>
+  <polygon points="122,524 166,466 218,440 264,424 294,458 256,524" fill="#707B87"/>
+  <polygon points="378,424 426,442 474,468 518,524 396,524 358,464" fill="#46505C"/>
+  <polygon points="218,440 264,424 378,424 358,464 294,458" fill="#66717D"/>
+  <path d="M108 524 Q165 516 222 524 T336 524 T450 524 T532 524" fill="none" stroke="#DCEEFB" stroke-width="6" stroke-linecap="round"/>
+
+  <polygon points="268,430 372,430 368,384 272,384" fill="#D6322B"/>
+  <polygon points="272,384 368,384 364,338 276,338" fill="#F8FAFC"/>
+  <polygon points="276,338 364,338 360,292 280,292" fill="#D6322B"/>
+  <polygon points="280,292 360,292 356,246 284,246" fill="#F8FAFC"/>
+  <polygon points="284,246 356,246 352,200 288,200" fill="#D6322B"/>
+
+  <polygon points="334,200 352,200 372,430 344,430" fill="#0F172A" fill-opacity="0.14"/>
+
+  <path d="M308 430 L308 404 A12 12 0 0 1 332 404 L332 430 Z" fill="#2A3441"/>
+  <rect x="313" y="352" width="14" height="18" rx="2" fill="#2A3441"/>
+  <rect x="314" y="260" width="12" height="17" rx="2" fill="#2A3441"/>
+
+  <rect x="274" y="190" width="92" height="11" rx="2" fill="#2A3441"/>
+  <path d="M278 190 V176 H362 V190 M294 176 V190 M312 176 V190 M328 176 V190 M346 176 V190" fill="none" stroke="#2A3441" stroke-width="3" stroke-linejoin="round"/>
+
+  <rect x="292" y="144" width="56" height="46" fill="#FCE588" stroke="#2A3441" stroke-width="4"/>
+  <path d="M306 144 V190 M320 144 V190 M334 144 V190" stroke="#2A3441" stroke-width="3"/>
+
+  <path d="M286 144 Q320 100 354 144 Z" fill="#D6322B"/>
+  <rect x="282" y="140" width="76" height="7" rx="2" fill="#B0231D"/>
+  <line x1="320" y1="98" x2="320" y2="118" stroke="#2A3441" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="320" cy="116" r="5" fill="#D6322B"/>
+</svg>

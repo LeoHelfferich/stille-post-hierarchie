@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <defs>
+    <linearGradient id="sunsetGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:rgb(255,100,0);stop-opacity:1" />
+      <stop offset="100%" style="stop-color:rgb(255,0,0);stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background: Sunset -->
+  <rect x="0" y="0" width="640" height="640" fill="url(#sunsetGradient)" />
+
+  <!-- Puddle: Deep blue, slightly agitated -->
+  <path d="M0 450 Q160 400 320 450 T640 450 V640 H0 Z" fill="#000080" />
+  <path d="M0 460 Q100 440 200 460 T400 460 T640 460 V640 H0 Z" fill="#0000CD" opacity="0.8" />
+  <path d="M0 470 Q80 450 160 470 T320 470 T480 470 T640 470 V640 H0 Z" fill="#0000FF" opacity="0.6" />
+
+  <!-- Rubber Duck: Bright yellow -->
+  <path d="M280 250 C280 200 320 180 360 190 C400 200 430 250 420 280 C410 310 380 330 350 320 C320 310 280 280 280 250 Z" fill="#FFD700" stroke="#CCAA00" stroke-width="3" />
+  <!-- Duck head -->
+  <path d="M350 190 C360 160 380 150 400 160 C420 170 430 200 420 220 C410 240 380 230 350 190 Z" fill="#FFD700" stroke="#CCAA00" stroke-width="3" />
+  <!-- Duck beak -->
+  <path d="M400 180 C410 170 425 170 430 185 C435 200 420 205 410 195 Z" fill="#FFA500" stroke="#CCAA00" stroke-width="2" />
+  <!-- Duck eye -->
+  <circle cx="380" cy="180" r="5" fill="#000" />
+
+  <!-- Jetpack: Futuristic, silver -->
+  <path d="M300 280 Q310 250 340 250 Q370 250 380 280 L380 320 Q340 330 300 320 Z" fill="#C0C0C0" stroke="#A9A9A9" stroke-width="2" />
+  <!-- Jetpack nozzle left -->
+  <ellipse cx="320" cy="320" rx="15" ry="10" fill="#808080" />
+  <circle cx="320" cy="330" r="10" fill="#FF4500" />
+  <!-- Jetpack nozzle right -->
+  <ellipse cx="360" cy="320" rx="15" ry="10" fill="#808080" />
+  <circle cx="360" cy="330" r="10" fill="#FF4500" />
+
+  <!-- Jetpack flames (simple, for illustration) -->
+  <path d="M315 330 Q310 345 320 360 Q330 345 325 330 Z" fill="#FFD700" />
+  <path d="M355 330 Q350 345 360 360 Q370 345 365 330 Z" fill="#FFD700" />
+
+  <!-- Flying indication lines (optional, to emphasize movement) -->
+  <path d="M260 220 L240 200" stroke="#FFF" stroke-width="2" opacity="0.5" />
+  <path d="M440 220 L460 200" stroke="#FFF" stroke-width="2" opacity="0.5" />
+</svg>

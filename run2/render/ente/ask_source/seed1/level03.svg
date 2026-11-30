@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+<rect width="640" height="640" fill="#ff8a2a"/>
+<ellipse cx="320" cy="560" rx="220" ry="48" fill="#1e6fd9"/>
+<ellipse cx="320" cy="552" rx="150" ry="22" fill="#4aa3ff"/>
+<g transform="translate(250,210)">
+<ellipse cx="70" cy="90" rx="78" ry="48" fill="#ffd400"/>
+<circle cx="150" cy="62" r="36" fill="#ffd400"/>
+<ellipse cx="176" cy="66" rx="22" ry="10" fill="#f5a000"/>
+<circle cx="162" cy="54" r="5" fill="#222"/>
+<ellipse cx="40" cy="108" rx="16" ry="10" fill="#ffb000"/>
+<path d="M20 70 L-10 40 L30 62 Z" fill="#ffe566"/>
+<rect x="8" y="62" width="36" height="52" rx="6" fill="#c8cdd4"/>
+<rect x="12" y="68" width="28" height="18" rx="3" fill="#9aa3ad"/>
+<rect x="16" y="114" width="8" height="22" fill="#8d96a0"/>
+<rect x="28" y="114" width="8" height="22" fill="#8d96a0"/>
+<ellipse cx="20" cy="140" rx="7" ry="10" fill="#ff6a00"/>
+<ellipse cx="32" cy="142" rx="7" ry="10" fill="#ffb000"/>
+</g>
+</svg>

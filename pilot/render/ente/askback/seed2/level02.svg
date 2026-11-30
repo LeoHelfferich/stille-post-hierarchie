@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="640" fill="#ADD8E6"/>
+  <rect x="0" y="320" width="640" height="320" fill="#4682B4"/>
+  <circle cx="500" cy="120" r="100" fill="#FFA500"/>
+  <path d="M0 450 C 160 400, 480 400, 640 450 L 640 640 L 0 640 Z" fill="#4169E1"/>
+
+  <!-- Rubber Duck -->
+  <g transform="translate(320, 280) scale(1.5)">
+    <!-- Body -->
+    <path d="M-50 0 C-70 -50, 0 -100, 50 -50 C 70 0, 50 50, 0 70 C -30 60, -50 30, -50 0 Z" fill="#FFD700"/>
+    <!-- Head -->
+    <path d="M-20 -50 C-40 -100, 0 -130, 40 -100 C 60 -70, 40 -40, 0 -30 C -20 -35, -20 -40, -20 -50 Z" fill="#FFD700"/>
+    <!-- Beak -->
+    <path d="M10 -70 C 20 -80, 40 -80, 50 -70 C 40 -60, 20 -60, 10 -70 Z" fill="#FFA500"/>
+    <!-- Eye -->
+    <circle cx="-5" cy="-85" r="5" fill="black"/>
+    
+    <!-- Jetpack -->
+    <g transform="translate(-40, 20) rotate(-10)">
+      <!-- Main body of jetpack -->
+      <rect x="-10" y="-30" width="20" height="40" rx="5" ry="5" fill="#C0C0C0"/>
+      <!-- Left nozzle -->
+      <path d="M-15 10 C-20 20, -10 25, -5 15 L -5 10 Z" fill="#C0C0C0"/>
+      <!-- Right nozzle -->
+      <path d="M5 10 C 10 20, 20 25, 25 15 L 25 10 Z" fill="#C0C0C0"/>
+      <!-- Flames for dynamic impression -->
+      <path d="M-10 15 C-15 25, -5 35, 0 25 C 5 35, 15 25, 10 15 Z" fill="#FF8C00"/>
+      <path d="M-5 20 C-10 30, 0 40, 5 30 C 10 40, 20 30, 15 20 Z" fill="#FFD700"/>
+    </g>
+  </g>
+</svg>

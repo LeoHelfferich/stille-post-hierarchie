@@ -1,0 +1,18 @@
+== grok
+  plain       L1= 98.2% L3= 66.4% L5= 54.7% L8= 46.0%  text L8 49.5%  words L8 14.2
+  ask_above   L1= 98.2% L3= 66.0% L5= 58.7% L8= 54.7%  text L8 55.3%  words L8 18.1
+  ask_source  L1= 98.2% L3= 83.7% L5= 81.3% L8= 78.9%  text L8 83.8%  words L8 18.8
+  origin 0.9722 ceo words 37.1 draw errors 0
+  paired {'ask_above_L3': [6, 4, 5], 'ask_above_L5': [7, 1, 7], 'ask_above_L8': [6, 3, 6], 'ask_source_L3': [10, 4, 1], 'ask_source_L5': [12, 1, 2], 'ask_source_L8': [11, 3, 1], 'source_vs_above_L8': [9, 3, 3]}
+  qa {'ask_above': {'answers': 105, 'answers_with_dont_know_phrase': 83, 'q_words_mean': 18.9, 'a_words_mean': 25.3}, 'ask_source': {'answers': 105, 'answers_with_dont_know_phrase': 80, 'q_words_mean': 17.6, 'a_words_mean': 30.2}}
+  L8 full score {'plain': 0, 'ask_above': 5, 'ask_source': 6}
+  L8 per concept {'ente_ask_above': 0.84, 'ente_ask_source': 0.9, 'ente_plain': 0.68, 'kurier_ask_above': 0.4, 'kurier_ask_source': 0.7833, 'kurier_plain': 0.3667, 'leuchtturm_ask_above': 0.4, 'leuchtturm_ask_source': 0.6833, 'leuchtturm_plain': 0.3333}
+== neon
+  plain       L1= 98.8% L3= 47.8% L5= 47.2% L8= 44.2%  text L8 44.4%  words L8 22.4
+  ask_above   L1= 98.8% L3= 62.1% L5= 58.6% L8= 48.6%  text L8 50.2%  words L8 26.6
+  ask_source  L1= 98.8% L3= 76.9% L5= 85.0% L8= 90.0%  text L8 89.6%  words L8 27.3
+  origin 0.9867 ceo words 63.9 draw errors 0
+  paired {'ask_above_L3': [8, 6, 1], 'ask_above_L5': [8, 5, 2], 'ask_above_L8': [8, 4, 3], 'ask_source_L3': [11, 4, 0], 'ask_source_L5': [13, 2, 0], 'ask_source_L8': [14, 1, 0], 'source_vs_above_L8': [14, 1, 0]}
+  qa {'ask_above': {'answers': 105, 'answers_with_dont_know_phrase': 73, 'q_words_mean': 24.1, 'a_words_mean': 44.5}, 'ask_source': {'answers': 105, 'answers_with_dont_know_phrase': 74, 'q_words_mean': 30.0, 'a_words_mean': 45.2}}
+  L8 full score {'plain': 0, 'ask_above': 0, 'ask_source': 9}
+  L8 per concept {'ente_ask_above': 0.64, 'ente_ask_source': 0.9, 'ente_plain': 0.56, 'kurier_ask_above': 0.4667, 'kurier_ask_source': 0.9833, 'kurier_plain': 0.3333, 'leuchtturm_ask_above': 0.35, 'leuchtturm_ask_source': 0.8167, 'leuchtturm_plain': 0.4333}

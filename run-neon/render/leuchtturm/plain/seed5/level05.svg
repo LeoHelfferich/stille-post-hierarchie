@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="440" fill="#CFE6F5"/>
+  <rect x="0" y="430" width="640" height="210" fill="#1D5B8A"/>
+  <rect x="0" y="430" width="640" height="10" fill="#2A6F9E"/>
+  <rect x="0" y="510" width="640" height="8" fill="#164A73"/>
+  <rect x="0" y="575" width="640" height="10" fill="#144166"/>
+
+  <polygon points="120,520 155,445 215,405 260,390 385,390 440,412 495,455 525,520 475,548 165,548" fill="#596169"/>
+  <polygon points="155,445 215,405 260,390 315,390 290,465 210,515 120,520" fill="#6F7880"/>
+  <polygon points="385,390 440,412 495,455 525,520 475,548 360,548 340,465" fill="#424950"/>
+  <polygon points="120,520 180,536 270,528 360,538 455,526 525,520 495,552 150,552" fill="#353B40"/>
+  <ellipse cx="322" cy="548" rx="195" ry="12" fill="#E6F2FA"/>
+  <ellipse cx="322" cy="552" rx="185" ry="9" fill="#1D5B8A"/>
+
+  <polygon points="288,165 352,165 357,211 283,211" fill="#D62828"/>
+  <polygon points="283,211 357,211 361,257 279,257" fill="#FFFFFF"/>
+  <polygon points="279,257 361,257 366,303 274,303" fill="#D62828"/>
+  <polygon points="274,303 366,303 370,349 270,349" fill="#FFFFFF"/>
+  <polygon points="270,349 370,349 375,395 265,395" fill="#D62828"/>
+  <polygon points="320,165 352,165 375,395 320,395" fill="#000000" fill-opacity="0.08"/>
+
+  <rect x="313" y="224" width="14" height="20" rx="2" fill="#2B3440"/>
+  <rect x="313" y="316" width="14" height="20" rx="2" fill="#2B3440"/>
+  <path d="M308,395 L308,366 A12,12 0 0,1 332,366 L332,395 Z" fill="#2B3440"/>
+
+  <rect x="274" y="155" width="92" height="10" rx="2" fill="#2B3440"/>
+  <rect x="278" y="143" width="84" height="3" fill="#2B3440"/>
+  <rect x="280" y="143" width="3" height="12" fill="#2B3440"/>
+  <rect x="300" y="143" width="3" height="12" fill="#2B3440"/>
+  <rect x="337" y="143" width="3" height="12" fill="#2B3440"/>
+  <rect x="357" y="143" width="3" height="12" fill="#2B3440"/>
+
+  <rect x="294" y="114" width="52" height="41" fill="#FFF3B0" stroke="#2B3440" stroke-width="4"/>
+  <line x1="311" y1="114" x2="311" y2="155" stroke="#2B3440" stroke-width="3"/>
+  <line x1="329" y1="114" x2="329" y2="155" stroke="#2B3440" stroke-width="3"/>
+
+  <path d="M288,114 C288,88 302,78 320,78 C338,78 352,88 352,114 Z" fill="#D62828"/>
+  <rect x="286" y="110" width="68" height="6" rx="2" fill="#B51F1F"/>
+  <polygon points="317,79 323,79 320,62" fill="#2B3440"/>
+</svg>

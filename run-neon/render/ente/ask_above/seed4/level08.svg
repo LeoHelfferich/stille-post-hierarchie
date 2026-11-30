@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#E8F4FC"/>
+  <g transform="translate(332, 338) rotate(-18) scale(1.12)">
+    <!-- Thrust flames -->
+    <path d="M -124,-96 C -158,-98 -190,-89 -208,-84 C -188,-77 -158,-70 -124,-72 Z" fill="#FF6B1A"/>
+    <path d="M -124,-90 C -144,-90 -164,-86 -176,-84 C -164,-80 -144,-78 -124,-78 Z" fill="#FFE047"/>
+    <path d="M -116,-74 C -154,-76 -192,-67 -214,-61 C -190,-52 -154,-46 -116,-48 Z" fill="#FF6B1A"/>
+    <path d="M -116,-68 C -142,-68 -166,-64 -180,-61 C -166,-57 -142,-54 -116,-54 Z" fill="#FFE047"/>
+
+    <!-- Back jetpack cylinder and nozzle -->
+    <path d="M -105,-94 L -124,-100 L -124,-68 L -105,-74 Z" fill="#636E7B" stroke="#2C2C2C" stroke-width="4.5" stroke-linejoin="round"/>
+    <rect x="-105" y="-102" width="96" height="36" rx="18" fill="#A8B2BC" stroke="#2C2C2C" stroke-width="4.5"/>
+
+    <!-- Tucked flying feet -->
+    <path d="M -92,64 L -132,78 L -124,88 L -142,93 L -118,98 L -84,76 Z" fill="#E6640E" stroke="#2C2C2C" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M -72,72 L -114,90 L -106,100 L -124,106 L -98,110 L -64,82 Z" fill="#FF7A1A" stroke="#2C2C2C" stroke-width="4.5" stroke-linejoin="round"/>
+
+    <!-- Yellow duck body and head -->
+    <path d="M 132,-22 C 142,18 122,74 58,86 C -10,98 -88,84 -132,40 C -148,24 -160,-4 -152,-24 C -148,-36 -134,-34 -122,-22 C -104,-6 -76,-12 -40,-22 C 0,-32 32,-38 48,-46 C 42,-82 68,-116 106,-116 C 142,-116 164,-88 156,-52 C 152,-36 142,-28 132,-22 Z" fill="#FFD426" stroke="#2C2C2C" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Subtle belly shading -->
+    <path d="M 118,38 C 102,66 64,80 12,82 C -46,84 -98,66 -126,34 C -92,58 -40,68 18,64 C 66,61 102,50 118,38 Z" fill="#F2B705"/>
+    <!-- Head tuft -->
+    <path d="M 94,-114 C 86,-128 96,-136 104,-124 C 108,-134 118,-130 114,-114 Z" fill="#FFD426" stroke="#2C2C2C" stroke-width="4.5" stroke-linejoin="round"/>
+
+    <!-- Beak -->
+    <path d="M 146,-46 C 164,-44 186,-42 194,-38 C 190,-28 168,-26 146,-34 Z" fill="#E6640E" stroke="#2C2C2C" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M 148,-66 C 172,-70 202,-64 208,-50 C 212,-40 198,-34 176,-36 C 162,-38 152,-40 144,-44 Z" fill="#FF7A1A" stroke="#2C2C2C" stroke-width="4.5" stroke-linejoin="round"/>
+
+    <!-- Eye -->
+    <circle cx="122" cy="-74" r="10" fill="#2C2C2C"/>
+    <circle cx="126" cy="-78" r="3.5" fill="#FFFFFF"/>
+
+    <!-- Jetpack harness straps -->
+    <path d="M -16,-36 C 16,-30 42,-2 48,34 C 50,52 42,68 28,84" fill="none" stroke="#525C66" stroke-width="11" stroke-linecap="round"/>
+    <path d="M -56,-34 C -46,-2 -42,38 -48,84" fill="none" stroke="#525C66" stroke-width="11" stroke-linecap="round"/>
+
+    <!-- Front jetpack cylinder, bands, and nozzle -->
+    <path d="M -95,-72 L -116,-78 L -116,-44 L -95,-50 Z" fill="#758290" stroke="#2C2C2C" stroke-width="4.5" stroke-linejoin="round"/>
+    <rect x="-95" y="-80" width="96" height="38" rx="19" fill="#D0D8E0" stroke="#2C2C2C" stroke-width="4.5"/>
+    <rect x="-74" y="-80" width="10" height="38" fill="#8A95A0" stroke="#2C2C2C" stroke-width="3.5"/>
+    <rect x="-32" y="-80" width="10" height="38" fill="#8A95A0" stroke="#2C2C2C" stroke-width="3.5"/>
+    <rect x="-80" y="-73" width="66" height="8" rx="4" fill="#F0F5F9"/>
+
+    <!-- Outstretched wing -->
+    <path d="M 18,4 C -18,-8 -68,-2 -92,18 C -74,40 -36,48 10,36 C 26,32 30,12 18,4 Z" fill="#FFD426" stroke="#2C2C2C" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M -68,18 C -46,24 -20,24 2,18" fill="none" stroke="#E5A900" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

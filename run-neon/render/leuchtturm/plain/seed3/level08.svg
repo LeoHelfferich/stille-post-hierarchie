@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="470" fill="#CFE6F5"/>
+  <rect x="0" y="470" width="640" height="170" fill="#1D6FA5"/>
+  <polygon points="185,515 215,465 250,432 272,425 368,425 390,432 425,465 455,515" fill="#6E747B"/>
+  <polygon points="325,425 368,425 390,432 425,465 455,515 340,515" fill="#555B62"/>
+  <polygon points="270,425 370,425 366,385 274,385" fill="#D62828"/>
+  <polygon points="274,385 366,385 362,345 278,345" fill="#FFFFFF"/>
+  <polygon points="278,345 362,345 358,305 282,305" fill="#D62828"/>
+  <polygon points="282,305 358,305 354,265 286,265" fill="#FFFFFF"/>
+  <polygon points="286,265 354,265 350,225 290,225" fill="#D62828"/>
+  <path d="M310,425 L310,402 A10,10 0 0,1 330,402 L330,425 Z" fill="#2B303A"/>
+  <rect x="282" y="215" width="76" height="10" fill="#B51F1F"/>
+  <rect x="294" y="175" width="52" height="40" fill="#F2F6F8" stroke="#2B303A" stroke-width="3"/>
+  <line x1="311" y1="175" x2="311" y2="215" stroke="#2B303A" stroke-width="3"/>
+  <line x1="329" y1="175" x2="329" y2="215" stroke="#2B303A" stroke-width="3"/>
+  <polygon points="286,175 354,175 320,138" fill="#D62828"/>
+  <circle cx="320" cy="134" r="5" fill="#D62828"/>
+</svg>

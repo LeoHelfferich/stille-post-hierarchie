@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <!-- Blue puddle -->
+  <g id="puddle">
+    <path d="M 145 544 C 115 538 118 514 166 510 C 206 506 238 518 286 506 C 344 494 422 500 472 516 C 522 532 528 564 468 576 C 414 588 352 574 294 584 C 228 594 148 580 134 562 C 128 554 134 548 145 544 Z" fill="#2E90E8" stroke="#1860A8" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 192 538 C 234 522 332 514 414 526 C 464 534 470 554 422 562 C 362 572 268 566 208 558 C 176 554 172 544 192 538 Z" fill="#5BB4FF"/>
+    <ellipse cx="260" cy="534" rx="34" ry="6" fill="#A8DBFF"/>
+    <ellipse cx="385" cy="544" rx="44" ry="7" fill="#A8DBFF"/>
+    <ellipse cx="315" cy="560" rx="22" ry="4.5" fill="#A8DBFF"/>
+    <ellipse cx="536" cy="552" rx="14" ry="7" fill="#2E90E8" stroke="#1860A8" stroke-width="4"/>
+    <ellipse cx="104" cy="556" rx="11" ry="5.5" fill="#2E90E8" stroke="#1860A8" stroke-width="4"/>
+  </g>
+
+  <!-- Silver jetpack -->
+  <g id="jetpack" transform="translate(288 162) rotate(58)">
+    <!-- Thrust flames -->
+    <path d="M -25 54 Q -28 96 -16 126 Q -4 96 -7 54 Z" fill="#FF5A1F" stroke="#2C221E" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M -21 54 Q -22 82 -16 102 Q -10 82 -11 54 Z" fill="#FFE033"/>
+    <path d="M 7 54 Q 4 96 16 126 Q 28 96 25 54 Z" fill="#FF5A1F" stroke="#2C221E" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M 11 54 Q 10 82 16 102 Q 22 82 21 54 Z" fill="#FFE033"/>
+
+    <!-- Thruster nozzles -->
+    <polygon points="-24,38 -8,38 -4,56 -28,56" fill="#6C7883" stroke="#2C221E" stroke-width="4" stroke-linejoin="round"/>
+    <polygon points="8,38 24,38 28,56 4,56" fill="#6C7883" stroke="#2C221E" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Twin silver cylinders -->
+    <rect x="-30" y="-44" width="28" height="82" rx="13" fill="#B8C2CC" stroke="#2C221E" stroke-width="4.5"/>
+    <rect x="-23" y="-33" width="7" height="60" rx="3.5" fill="#EDF2F7"/>
+    <rect x="2" y="-44" width="28" height="82" rx="13" fill="#CFD8E2" stroke="#2C221E" stroke-width="4.5"/>
+    <rect x="9" y="-33" width="7" height="60" rx="3.5" fill="#F7FAFC"/>
+
+    <!-- Center clamp band -->
+    <rect x="-33" y="-8" width="66" height="16" rx="4" fill="#8C99A6" stroke="#2C221E" stroke-width="4"/>
+  </g>
+
+  <!-- Yellow duck -->
+  <g id="duck">
+    <!-- Webbed feet tucked in flight -->
+    <path d="M 274 282 L 246 306 L 260 310 L 252 320 L 270 314 L 288 286 Z" fill="#FF7A1A" stroke="#2C221E" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M 298 286 L 274 314 L 290 318 L 284 328 L 304 320 L 314 290 Z" fill="#FF7A1A" stroke="#2C221E" stroke-width="4.5" stroke-linejoin="round"/>
+
+    <!-- Head feather tuft -->
+    <path d="M 378 115 C 370 96 388 92 394 112 Z" fill="#FFD426" stroke="#2C221E" stroke-width="4.5" stroke-linejoin="round"/>
+
+    <!-- Duck body and head -->
+    <path d="M 392 112 C 424 112 440 136 438 164 C 436 184 422 198 416 212 C 420 250 388 286 332 292 C 276 298 228 280 204 244 C 198 234 208 224 226 226 C 256 228 308 214 342 190 C 350 176 346 164 346 154 C 346 128 366 112 392 112 Z" fill="#FFD426" stroke="#2C221E" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Jetpack harness strap -->
+    <path d="M 314 206 C 340 226 364 252 372 280" fill="none" stroke="#5A6672" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 314 206 C 340 226 364 252 372 280" fill="none" stroke="#2C221E" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Near wing -->
+    <path d="M 358 228 C 330 220 286 232 264 256 C 276 264 292 262 300 258 C 304 266 320 264 330 258 C 344 256 356 248 364 238" fill="#FFDF59" stroke="#2C221E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Orange beak -->
+    <path d="M 432 150 C 456 146 488 152 494 164 C 498 174 476 182 432 178 Z" fill="#FF7A1A" stroke="#2C221E" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 436 166 Q 464 170 490 165" fill="none" stroke="#2C221E" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Eye -->
+    <circle cx="408" cy="146" r="8" fill="#2C221E"/>
+    <circle cx="411" cy="143" r="2.8" fill="#FFFFFF"/>
+  </g>
+</svg>

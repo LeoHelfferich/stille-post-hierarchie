@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#1B5E91"/>
+
+  <g transform="translate(320 325) rotate(-18)">
+    <!-- Jet thrust flames -->
+    <polygon points="-145,-52 -255,-74 -195,-44 -235,-24 -145,-24" fill="#FF6A00"/>
+    <polygon points="-145,-46 -215,-58 -178,-39 -198,-29 -145,-29" fill="#FFE14D"/>
+    <polygon points="-140,-18 -245,-22 -188,-4 -225,18 -140,8" fill="#FF6A00"/>
+    <polygon points="-140,-12 -205,-14 -172,-3 -192,10 -140,3" fill="#FFE14D"/>
+
+    <!-- Far wing -->
+    <path d="M -5,-58 C 18,-138 78,-152 102,-112 C 80,-92 62,-72 34,-54 Z" fill="#E5B200"/>
+
+    <!-- Tucked feet -->
+    <path d="M -115,48 L -162,62 L -150,76 L -168,84 L -132,80 L -102,58 Z" fill="#FF7A00"/>
+    <path d="M -92,56 L -136,78 L -120,90 L -136,98 L -102,90 L -78,66 Z" fill="#E66800"/>
+
+    <!-- Duck tail and body -->
+    <path d="M -135,18 C -162,-2 -156,-22 -128,-16 C -115,-42 -65,-62 12,-60 C 82,-58 128,-22 128,16 C 128,58 76,84 -10,84 C -82,84 -128,58 -135,18 Z" fill="#FFD426"/>
+    <path d="M -118,36 C -92,66 -46,78 14,76 C 72,74 114,50 120,22 C 92,52 42,64 -18,62 C -68,60 -102,50 -118,36 Z" fill="#F2B800"/>
+
+    <!-- Duck neck and head -->
+    <path d="M 88,-24 C 110,-62 152,-76 184,-58 C 216,-40 222,4 196,28 C 170,52 124,48 96,22 Z" fill="#FFD426"/>
+
+    <!-- Beak -->
+    <path d="M 198,-26 C 234,-32 264,-20 268,-6 C 270,4 252,14 202,10 Z" fill="#FF7A00"/>
+    <path d="M 200,8 C 232,12 252,18 248,26 C 244,34 216,32 192,20 Z" fill="#E66800"/>
+    <circle cx="222" cy="-14" r="3" fill="#B84B00"/>
+
+    <!-- Eye -->
+    <circle cx="172" cy="-26" r="14" fill="#FFFFFF"/>
+    <circle cx="177" cy="-26" r="8" fill="#1A1F26"/>
+    <circle cx="180" cy="-30" r="3" fill="#FFFFFF"/>
+
+    <!-- Silver jetpack (far tank) -->
+    <rect x="-122" y="-102" width="112" height="36" rx="18" fill="#9AA7B4"/>
+    <rect x="-112" y="-96" width="92" height="10" rx="5" fill="#D9E2EC"/>
+    <polygon points="-122,-95 -144,-99 -144,-70 -122,-74" fill="#5A6672"/>
+
+    <!-- Jetpack harness straps -->
+    <path d="M -32,-58 C -18,-10 -8,38 2,78 L 22,76 C 12,34 2,-14 -12,-60 Z" fill="#3B4550"/>
+    <path d="M 46,-54 C 54,-12 58,28 54,68 L 72,64 C 76,26 72,-16 64,-52 Z" fill="#3B4550"/>
+    <rect x="6" y="-8" width="60" height="16" rx="6" fill="#5A6672"/>
+
+    <!-- Silver jetpack (near tank) -->
+    <rect x="-116" y="-76" width="126" height="44" rx="22" fill="#C8D2DC"/>
+    <rect x="-102" y="-69" width="98" height="12" rx="6" fill="#EEF3F8"/>
+    <rect x="-102" y="-44" width="98" height="7" rx="3.5" fill="#8B98A5"/>
+    <rect x="-58" y="-76" width="12" height="44" fill="#7D8B99"/>
+    <polygon points="-116,-68 -142,-73 -142,-36 -116,-41" fill="#4B5662"/>
+    <rect x="-146" y="-74" width="8" height="39" rx="3" fill="#7D8B99"/>
+
+    <!-- Near wing -->
+    <path d="M -26,8 C -52,66 -12,118 44,104 C 36,84 48,74 66,76 C 52,58 64,46 82,46 C 58,20 22,2 -26,8 Z" fill="#FFE047"/>
+    <path d="M -22,12 C -42,60 -10,104 36,96 C 10,82 -8,52 -22,12 Z" fill="#F2B800"/>
+  </g>
+</svg>

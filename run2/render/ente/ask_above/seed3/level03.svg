@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+<rect width="640" height="640" fill="#ff7a1a"/>
+<circle cx="500" cy="150" r="70" fill="#ffd24a"/>
+<ellipse cx="320" cy="560" rx="220" ry="42" fill="#1e6fd9"/>
+<ellipse cx="320" cy="552" rx="150" ry="18" fill="#4aa3ff"/>
+<g transform="translate(250,250)">
+<ellipse cx="70" cy="70" rx="62" ry="40" fill="#ffd000"/>
+<circle cx="118" cy="42" r="28" fill="#ffd000"/>
+<ellipse cx="140" cy="46" rx="22" ry="10" fill="#ff8c00"/>
+<circle cx="128" cy="36" r="5" fill="#222"/>
+<ellipse cx="28" cy="78" rx="22" ry="12" fill="#ffe14a"/>
+<rect x="18" y="48" width="28" height="36" rx="6" fill="#c0c6cc"/>
+<rect x="8" y="56" width="14" height="18" rx="3" fill="#9aa3ab"/>
+<rect x="42" y="56" width="14" height="18" rx="3" fill="#9aa3ab"/>
+<polygon points="12,74 0,110 22,74" fill="#b8c0c8"/>
+<polygon points="46,74 58,110 36,74" fill="#b8c0c8"/>
+</g>
+</svg>

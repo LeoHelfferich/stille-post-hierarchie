@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+    <defs>
+        <linearGradient id="sunsetGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" style="stop-color:rgb(255,100,0);stop-opacity:1" />
+            <stop offset="100%" style="stop-color:rgb(255,200,0);stop-opacity:1" />
+        </linearGradient>
+    </defs>
+
+    <!-- Background: Orange-red sunset -->
+    <rect x="0" y="0" width="640" height="640" fill="url(#sunsetGradient)" />
+
+    <!-- Deep blue puddle -->
+    <ellipse cx="320" cy="550" rx="300" ry="80" fill="#000080" />
+    <ellipse cx="320" cy="550" rx="280" ry="70" fill="#0000CD" />
+
+    <!-- Rubber duck (bright yellow) -->
+    <path d="M350 250 C380 180, 450 180, 480 250 C490 270, 480 300, 450 320 L380 320 C350 350, 280 350, 250 320 C220 300, 210 270, 220 250 C250 180, 320 180, 350 250 Z" fill="#FFD700" />
+    <!-- Duck beak -->
+    <path d="M470 280 Q490 270, 500 290 Q490 310, 470 300 Z" fill="#FFA500" />
+    <!-- Duck eye -->
+    <circle cx="450" cy="240" r="10" fill="black" />
+
+    <!-- Silver Jetpack -->
+    <rect x="290" y="300" width="40" height="60" rx="10" ry="10" fill="#C0C0C0" />
+    <rect x="310" y="300" width="20" height="60" rx="5" ry="5" fill="#A9A9A9" />
+    <!-- Jetpack nozzles -->
+    <circle cx="300" cy="350" r="15" fill="#808080" />
+    <circle cx="320" cy="350" r="15" fill="#808080" />
+    <!-- Flames/thrust from jetpack -->
+    <path d="M295 365 Q290 380, 300 390 Q310 380, 305 365 Z" fill="#FF8C00">
+        <animate attributeName="opacity" values="1;0.5;1" dur="0.5s" repeatCount="indefinite" />
+    </path>
+    <path d="M315 365 Q310 380, 320 390 Q330 380, 325 365 Z" fill="#FF8C00">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="0.5s" repeatCount="indefinite" />
+    </path>
+    <path d="M290 370 Q285 390, 300 400 Q315 390, 310 370 Z" fill="#FFD700">
+        <animate attributeName="opacity" values="1;0.7;1" dur="0.6s" repeatCount="indefinite" />
+    </path>
+    <path d="M310 370 Q305 390, 320 400 Q335 390, 330 370 Z" fill="#FFD700">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="0.6s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Duck flying over puddle (shadow on puddle) -->
+    <ellipse cx="320" cy="480" rx="80" ry="20" fill="rgba(0,0,0,0.2)" />
+</svg>

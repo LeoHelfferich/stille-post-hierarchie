@@ -1,0 +1,130 @@
+[
+  {
+    "condition": "askback",
+    "level": 1,
+    "n": 6,
+    "visual_fidelity_mean": 0.8306,
+    "scene_intact_mean": 0.8833,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "condition": "askback",
+    "level": 2,
+    "n": 6,
+    "visual_fidelity_mean": 0.7222,
+    "scene_intact_mean": 0.7833,
+    "text_coverage_mean": 0.9722
+  },
+  {
+    "condition": "askback",
+    "level": 3,
+    "n": 6,
+    "visual_fidelity_mean": 0.7,
+    "scene_intact_mean": 0.7167,
+    "text_coverage_mean": 0.9389
+  },
+  {
+    "condition": "askback",
+    "level": 4,
+    "n": 6,
+    "visual_fidelity_mean": 0.7278,
+    "scene_intact_mean": 0.75,
+    "text_coverage_mean": 0.9389
+  },
+  {
+    "condition": "askback",
+    "level": 5,
+    "n": 6,
+    "visual_fidelity_mean": 0.6889,
+    "scene_intact_mean": 0.75,
+    "text_coverage_mean": 0.9722
+  },
+  {
+    "condition": "askback",
+    "level": 6,
+    "n": 6,
+    "visual_fidelity_mean": 0.8583,
+    "scene_intact_mean": 0.9667,
+    "text_coverage_mean": 0.9722
+  },
+  {
+    "condition": "askback",
+    "level": 7,
+    "n": 6,
+    "visual_fidelity_mean": 0.5333,
+    "scene_intact_mean": 0.6833,
+    "text_coverage_mean": 0.8889
+  },
+  {
+    "condition": "askback",
+    "level": 8,
+    "n": 6,
+    "visual_fidelity_mean": 0.4556,
+    "scene_intact_mean": 0.6,
+    "text_coverage_mean": 0.8889
+  },
+  {
+    "condition": "plain",
+    "level": 1,
+    "n": 6,
+    "visual_fidelity_mean": 0.8722,
+    "scene_intact_mean": 0.9667,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "condition": "plain",
+    "level": 2,
+    "n": 6,
+    "visual_fidelity_mean": 0.8194,
+    "scene_intact_mean": 0.85,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "condition": "plain",
+    "level": 3,
+    "n": 6,
+    "visual_fidelity_mean": 0.6889,
+    "scene_intact_mean": 0.75,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "condition": "plain",
+    "level": 4,
+    "n": 6,
+    "visual_fidelity_mean": 0.875,
+    "scene_intact_mean": 0.8833,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "condition": "plain",
+    "level": 5,
+    "n": 6,
+    "visual_fidelity_mean": 0.7194,
+    "scene_intact_mean": 0.7833,
+    "text_coverage_mean": 0.9389
+  },
+  {
+    "condition": "plain",
+    "level": 6,
+    "n": 6,
+    "visual_fidelity_mean": 0.6056,
+    "scene_intact_mean": 0.7167,
+    "text_coverage_mean": 0.9722
+  },
+  {
+    "condition": "plain",
+    "level": 7,
+    "n": 6,
+    "visual_fidelity_mean": 0.8139,
+    "scene_intact_mean": 0.8833,
+    "text_coverage_mean": 0.9722
+  },
+  {
+    "condition": "plain",
+    "level": 8,
+    "n": 6,
+    "visual_fidelity_mean": 0.5694,
+    "scene_intact_mean": 0.6333,
+    "text_coverage_mean": 0.9389
+  }
+]

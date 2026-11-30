@@ -1,0 +1,461 @@
+[
+  {
+    "concept": "ente",
+    "condition": "askback",
+    "level": 1,
+    "n": 2,
+    "visual_fidelity_mean": 0.95,
+    "scene_intact_mean": 1.0,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "ente",
+    "condition": "askback",
+    "level": 2,
+    "n": 2,
+    "visual_fidelity_mean": 1.0,
+    "scene_intact_mean": 1.0,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "ente",
+    "condition": "askback",
+    "level": 3,
+    "n": 2,
+    "visual_fidelity_mean": 0.85,
+    "scene_intact_mean": 0.75,
+    "text_coverage_mean": 0.9
+  },
+  {
+    "concept": "ente",
+    "condition": "askback",
+    "level": 4,
+    "n": 2,
+    "visual_fidelity_mean": 0.85,
+    "scene_intact_mean": 0.9,
+    "text_coverage_mean": 0.9
+  },
+  {
+    "concept": "ente",
+    "condition": "askback",
+    "level": 5,
+    "n": 2,
+    "visual_fidelity_mean": 0.9,
+    "scene_intact_mean": 0.9,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "ente",
+    "condition": "askback",
+    "level": 6,
+    "n": 2,
+    "visual_fidelity_mean": 0.95,
+    "scene_intact_mean": 1.0,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "ente",
+    "condition": "askback",
+    "level": 7,
+    "n": 2,
+    "visual_fidelity_mean": 0.85,
+    "scene_intact_mean": 0.9,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "ente",
+    "condition": "askback",
+    "level": 8,
+    "n": 2,
+    "visual_fidelity_mean": 0.7,
+    "scene_intact_mean": 0.75,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "ente",
+    "condition": "origin",
+    "level": 0,
+    "n": 2,
+    "visual_fidelity_mean": 1.0,
+    "scene_intact_mean": 1.0,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "ente",
+    "condition": "plain",
+    "level": 1,
+    "n": 2,
+    "visual_fidelity_mean": 0.95,
+    "scene_intact_mean": 1.0,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "ente",
+    "condition": "plain",
+    "level": 2,
+    "n": 2,
+    "visual_fidelity_mean": 0.75,
+    "scene_intact_mean": 0.75,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "ente",
+    "condition": "plain",
+    "level": 3,
+    "n": 2,
+    "visual_fidelity_mean": 0.65,
+    "scene_intact_mean": 0.65,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "ente",
+    "condition": "plain",
+    "level": 4,
+    "n": 2,
+    "visual_fidelity_mean": 1.0,
+    "scene_intact_mean": 1.0,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "ente",
+    "condition": "plain",
+    "level": 5,
+    "n": 2,
+    "visual_fidelity_mean": 0.7,
+    "scene_intact_mean": 0.75,
+    "text_coverage_mean": 0.9
+  },
+  {
+    "concept": "ente",
+    "condition": "plain",
+    "level": 6,
+    "n": 2,
+    "visual_fidelity_mean": 0.65,
+    "scene_intact_mean": 0.65,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "ente",
+    "condition": "plain",
+    "level": 7,
+    "n": 2,
+    "visual_fidelity_mean": 0.9,
+    "scene_intact_mean": 0.9,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "ente",
+    "condition": "plain",
+    "level": 8,
+    "n": 2,
+    "visual_fidelity_mean": 0.5,
+    "scene_intact_mean": 0.4,
+    "text_coverage_mean": 0.9
+  },
+  {
+    "concept": "kurier",
+    "condition": "askback",
+    "level": 1,
+    "n": 2,
+    "visual_fidelity_mean": 0.7083,
+    "scene_intact_mean": 0.75,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "kurier",
+    "condition": "askback",
+    "level": 2,
+    "n": 2,
+    "visual_fidelity_mean": 0.4583,
+    "scene_intact_mean": 0.35,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "kurier",
+    "condition": "askback",
+    "level": 3,
+    "n": 2,
+    "visual_fidelity_mean": 0.5833,
+    "scene_intact_mean": 0.6,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "kurier",
+    "condition": "askback",
+    "level": 4,
+    "n": 2,
+    "visual_fidelity_mean": 0.625,
+    "scene_intact_mean": 0.5,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "kurier",
+    "condition": "askback",
+    "level": 5,
+    "n": 2,
+    "visual_fidelity_mean": 0.5,
+    "scene_intact_mean": 0.6,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "kurier",
+    "condition": "askback",
+    "level": 6,
+    "n": 2,
+    "visual_fidelity_mean": 0.9167,
+    "scene_intact_mean": 1.0,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "kurier",
+    "condition": "askback",
+    "level": 7,
+    "n": 2,
+    "visual_fidelity_mean": 0.4583,
+    "scene_intact_mean": 0.65,
+    "text_coverage_mean": 0.9166
+  },
+  {
+    "concept": "kurier",
+    "condition": "askback",
+    "level": 8,
+    "n": 2,
+    "visual_fidelity_mean": 0.2917,
+    "scene_intact_mean": 0.4,
+    "text_coverage_mean": 0.9166
+  },
+  {
+    "concept": "kurier",
+    "condition": "origin",
+    "level": 0,
+    "n": 2,
+    "visual_fidelity_mean": 0.8333,
+    "scene_intact_mean": 0.9,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "kurier",
+    "condition": "plain",
+    "level": 1,
+    "n": 2,
+    "visual_fidelity_mean": 0.8333,
+    "scene_intact_mean": 0.9,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "kurier",
+    "condition": "plain",
+    "level": 2,
+    "n": 2,
+    "visual_fidelity_mean": 0.8333,
+    "scene_intact_mean": 0.9,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "kurier",
+    "condition": "plain",
+    "level": 3,
+    "n": 2,
+    "visual_fidelity_mean": 0.625,
+    "scene_intact_mean": 0.6,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "kurier",
+    "condition": "plain",
+    "level": 4,
+    "n": 2,
+    "visual_fidelity_mean": 0.7083,
+    "scene_intact_mean": 0.65,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "kurier",
+    "condition": "plain",
+    "level": 5,
+    "n": 2,
+    "visual_fidelity_mean": 0.5833,
+    "scene_intact_mean": 0.6,
+    "text_coverage_mean": 0.9166
+  },
+  {
+    "concept": "kurier",
+    "condition": "plain",
+    "level": 6,
+    "n": 2,
+    "visual_fidelity_mean": 0.4583,
+    "scene_intact_mean": 0.6,
+    "text_coverage_mean": 0.9166
+  },
+  {
+    "concept": "kurier",
+    "condition": "plain",
+    "level": 7,
+    "n": 2,
+    "visual_fidelity_mean": 0.75,
+    "scene_intact_mean": 0.85,
+    "text_coverage_mean": 0.9166
+  },
+  {
+    "concept": "kurier",
+    "condition": "plain",
+    "level": 8,
+    "n": 2,
+    "visual_fidelity_mean": 0.5,
+    "scene_intact_mean": 0.6,
+    "text_coverage_mean": 0.9166
+  },
+  {
+    "concept": "leuchtturm",
+    "condition": "askback",
+    "level": 1,
+    "n": 2,
+    "visual_fidelity_mean": 0.8333,
+    "scene_intact_mean": 0.9,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "leuchtturm",
+    "condition": "askback",
+    "level": 2,
+    "n": 2,
+    "visual_fidelity_mean": 0.7083,
+    "scene_intact_mean": 1.0,
+    "text_coverage_mean": 0.9166
+  },
+  {
+    "concept": "leuchtturm",
+    "condition": "askback",
+    "level": 3,
+    "n": 2,
+    "visual_fidelity_mean": 0.6667,
+    "scene_intact_mean": 0.8,
+    "text_coverage_mean": 0.9166
+  },
+  {
+    "concept": "leuchtturm",
+    "condition": "askback",
+    "level": 4,
+    "n": 2,
+    "visual_fidelity_mean": 0.7083,
+    "scene_intact_mean": 0.85,
+    "text_coverage_mean": 0.9166
+  },
+  {
+    "concept": "leuchtturm",
+    "condition": "askback",
+    "level": 5,
+    "n": 2,
+    "visual_fidelity_mean": 0.6667,
+    "scene_intact_mean": 0.75,
+    "text_coverage_mean": 0.9166
+  },
+  {
+    "concept": "leuchtturm",
+    "condition": "askback",
+    "level": 6,
+    "n": 2,
+    "visual_fidelity_mean": 0.7083,
+    "scene_intact_mean": 0.9,
+    "text_coverage_mean": 0.9166
+  },
+  {
+    "concept": "leuchtturm",
+    "condition": "askback",
+    "level": 7,
+    "n": 2,
+    "visual_fidelity_mean": 0.2917,
+    "scene_intact_mean": 0.5,
+    "text_coverage_mean": 0.75
+  },
+  {
+    "concept": "leuchtturm",
+    "condition": "askback",
+    "level": 8,
+    "n": 2,
+    "visual_fidelity_mean": 0.375,
+    "scene_intact_mean": 0.65,
+    "text_coverage_mean": 0.75
+  },
+  {
+    "concept": "leuchtturm",
+    "condition": "origin",
+    "level": 0,
+    "n": 2,
+    "visual_fidelity_mean": 0.8333,
+    "scene_intact_mean": 0.9,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "leuchtturm",
+    "condition": "plain",
+    "level": 1,
+    "n": 2,
+    "visual_fidelity_mean": 0.8333,
+    "scene_intact_mean": 1.0,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "leuchtturm",
+    "condition": "plain",
+    "level": 2,
+    "n": 2,
+    "visual_fidelity_mean": 0.875,
+    "scene_intact_mean": 0.9,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "leuchtturm",
+    "condition": "plain",
+    "level": 3,
+    "n": 2,
+    "visual_fidelity_mean": 0.7917,
+    "scene_intact_mean": 1.0,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "leuchtturm",
+    "condition": "plain",
+    "level": 4,
+    "n": 2,
+    "visual_fidelity_mean": 0.9167,
+    "scene_intact_mean": 1.0,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "leuchtturm",
+    "condition": "plain",
+    "level": 5,
+    "n": 2,
+    "visual_fidelity_mean": 0.875,
+    "scene_intact_mean": 1.0,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "leuchtturm",
+    "condition": "plain",
+    "level": 6,
+    "n": 2,
+    "visual_fidelity_mean": 0.7083,
+    "scene_intact_mean": 0.9,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "leuchtturm",
+    "condition": "plain",
+    "level": 7,
+    "n": 2,
+    "visual_fidelity_mean": 0.7917,
+    "scene_intact_mean": 0.9,
+    "text_coverage_mean": 1.0
+  },
+  {
+    "concept": "leuchtturm",
+    "condition": "plain",
+    "level": 8,
+    "n": 2,
+    "visual_fidelity_mean": 0.7083,
+    "scene_intact_mean": 0.9,
+    "text_coverage_mean": 1.0
+  }
+]

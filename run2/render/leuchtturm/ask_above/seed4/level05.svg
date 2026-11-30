@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#cfcfcf"/>
+  <polygon points="0,520 90,470 170,530 260,450 360,520 470,440 560,510 640,460 640,640 0,640" fill="#5a5a5a"/>
+  <polygon points="40,580 150,510 240,570 340,500 450,560 560,500 640,540 640,640 0,640" fill="#737373"/>
+  <rect x="278" y="200" width="84" height="48" fill="#d32f2f"/>
+  <rect x="278" y="248" width="84" height="48" fill="#f7f7f7"/>
+  <rect x="278" y="296" width="84" height="48" fill="#d32f2f"/>
+  <rect x="278" y="344" width="84" height="48" fill="#f7f7f7"/>
+  <rect x="278" y="392" width="84" height="48" fill="#d32f2f"/>
+  <rect x="266" y="440" width="108" height="42" fill="#f7f7f7"/>
+  <rect x="258" y="196" width="124" height="14" fill="#d32f2f"/>
+  <rect x="298" y="150" width="44" height="50" fill="#f7f7f7"/>
+  <polygon points="286,150 320,104 354,150" fill="#d32f2f"/>
+  <polygon points="210,560 300,500 390,545 470,495 430,575 300,600" fill="#4a4a4a"/>
+</svg>

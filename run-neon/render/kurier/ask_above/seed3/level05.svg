@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="520" fill="#F2F4F7"/>
+  <rect y="520" width="640" height="120" fill="#D5DBE3"/>
+
+  <!-- Wheels -->
+  <circle cx="125" cy="458" r="56" fill="none" stroke="#22262E" stroke-width="12"/>
+  <circle cx="125" cy="458" r="10" fill="#22262E"/>
+  <circle cx="520" cy="472" r="42" fill="none" stroke="#22262E" stroke-width="12"/>
+  <circle cx="520" cy="472" r="9" fill="#22262E"/>
+
+  <!-- Cargo Bicycle Frame -->
+  <path d="M125 458 L220 466 L185 360 Z M220 466 L478 466 L496 426 L520 472 M220 466 L248 315 L264 310" fill="none" stroke="#2B303A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="272" y="444" width="218" height="12" rx="4" fill="#2B303A"/>
+  <rect x="162" y="352" width="44" height="11" rx="5" fill="#22262E"/>
+
+  <!-- Courier -->
+  <path d="M185 362 L202 414 L196 452" fill="none" stroke="#2D3748" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M185 362 L230 406 L220 464" fill="none" stroke="#3B475C" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M174 360 L194 268 C198 254 218 254 224 268 L208 360 Z" fill="#4A5568"/>
+  <path d="M210 274 L232 304 L260 312" fill="none" stroke="#5A667B" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="224" cy="232" r="22" fill="#F1C29B"/>
+
+  <!-- Orange Helmet -->
+  <path d="M198 232 C198 206 218 198 236 202 C250 205 256 216 254 225 L265 227 L252 232 C238 225 216 226 198 232 Z" fill="#FF6B00"/>
+  <path d="M214 229 L223 252" fill="none" stroke="#22262E" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Huge Blue Cube -->
+  <polygon points="280,276 445,276 445,444 280,444" fill="#2563EB"/>
+  <polygon points="280,276 335,228 500,228 445,276" fill="#60A5FA"/>
+  <polygon points="445,276 500,228 500,396 445,444" fill="#1D4ED8"/>
+
+  <!-- Black Cat on Top of the Cube -->
+  <path d="M372 250 C338 248 330 222 342 202 C348 192 358 197 352 207" fill="none" stroke="#111111" stroke-width="10" stroke-linecap="round"/>
+  <path d="M366 254 C362 216 374 186 395 186 C416 186 424 216 420 254 Z" fill="#111111"/>
+  <circle cx="395" cy="168" r="22" fill="#111111"/>
+  <polygon points="375,158 378,128 392,149" fill="#111111"/>
+  <polygon points="398,149 412,128 415,158" fill="#111111"/>
+  <ellipse cx="387" cy="166" rx="4.5" ry="3.5" fill="#FACC15"/>
+  <ellipse cx="404" cy="166" rx="4.5" ry="3.5" fill="#FACC15"/>
+  <circle cx="387" cy="166" r="1.8" fill="#111111"/>
+  <circle cx="404" cy="166" r="1.8" fill="#111111"/>
+</svg>

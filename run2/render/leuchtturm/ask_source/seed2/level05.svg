@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+<rect width="640" height="640" fill="#071433"/>
+<circle cx="40" cy="48" r="3" fill="#fff"/>
+<circle cx="120" cy="90" r="2" fill="#fff"/>
+<circle cx="200" cy="36" r="2.5" fill="#fff"/>
+<circle cx="280" cy="78" r="2" fill="#fff"/>
+<circle cx="360" cy="28" r="3" fill="#fff"/>
+<circle cx="440" cy="70" r="2" fill="#fff"/>
+<circle cx="520" cy="40" r="2.5" fill="#fff"/>
+<circle cx="590" cy="96" r="2" fill="#fff"/>
+<circle cx="80" cy="160" r="2" fill="#fff"/>
+<circle cx="160" cy="200" r="1.5" fill="#fff"/>
+<circle cx="480" cy="150" r="2" fill="#fff"/>
+<circle cx="560" cy="190" r="1.5" fill="#fff"/>
+<rect y="470" width="640" height="170" fill="#0c3d78"/>
+<polygon points="210,500 250,470 370,470 410,510 390,540 230,540" fill="#6b6258"/>
+<rect x="268" y="250" width="64" height="28" fill="#e10600"/>
+<rect x="268" y="278" width="64" height="28" fill="#fff"/>
+<rect x="268" y="306" width="64" height="28" fill="#e10600"/>
+<rect x="268" y="334" width="64" height="28" fill="#fff"/>
+<rect x="268" y="362" width="64" height="28" fill="#e10600"/>
+<rect x="268" y="390" width="64" height="28" fill="#fff"/>
+<rect x="268" y="418" width="64" height="28" fill="#e10600"/>
+<rect x="268" y="446" width="64" height="28" fill="#fff"/>
+<ellipse cx="300" cy="248" rx="48" ry="10" fill="#333"/>
+<rect x="286" y="210" width="28" height="38" fill="#fff"/>
+<polygon points="282,210 318,210 300,188" fill="#e10600"/>
+<path d="M258 248h84M266 248v-10M300 248v-12M334 248v-10" fill="none" stroke="#222" stroke-width="3"/>
+<rect x="292" y="222" width="12" height="18" fill="#1a3a6b"/>
+<circle cx="298" cy="218" r="6" fill="#f2c14e"/>
+<polygon points="286,214 298,206 310,214" fill="#1d4ed8"/>
+<path d="M304 228l22-16" fill="none" stroke="#1a3a6b" stroke-width="4" stroke-linecap="round"/>
+<polygon points="430,500 520,500 500,528 450,528" fill="#f5c400"/>
+<polygon points="476,500 476,430 520,500" fill="#ffe14a"/>
+<line x1="476" y1="430" x2="476" y2="528" stroke="#c9a000" stroke-width="3"/>
+</svg>

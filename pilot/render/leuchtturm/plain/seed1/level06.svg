@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect x="0" y="0" width="640" height="640" fill="#0A1931"/>
+  <circle cx="100" cy="80" r="5" fill="#FFF"/>
+  <circle cx="200" cy="50" r="4" fill="#FFF"/>
+  <circle cx="350" cy="90" r="6" fill="#FFF"/>
+  <circle cx="480" cy="60" r="3" fill="#FFF"/>
+  <circle cx="580" cy="110" r="5" fill="#FFF"/>
+  <circle cx="150" cy="130" r="3" fill="#FFF"/>
+  <circle cx="280" cy="10" r="4" fill="#FFF"/>
+  <circle cx="400" cy="140" r="6" fill="#FFF"/>
+  <circle cx="520" cy="20" r="3" fill="#FFF"/>
+
+  <path d="M0 640 L640 640 L640 450 Q320 500 0 450 Z" fill="#2A628F"/>
+
+  <path d="M320 640 L280 400 L360 400 Z" fill="#607D8B"/>
+  <path d="M360 640 L320 400 L400 400 Z" fill="#607D8B"/>
+  <path d="M300 600 L260 450 L340 450 Z" fill="#607D8B"/>
+  <path d="M340 600 L300 450 L380 450 Z" fill="#607D8B"/>
+  <path d="M280 550 L240 400 L320 400 Z" fill="#607D8B"/>
+  <path d="M240 500 L200 350 L280 350 Z" fill="#607D8B"/>
+  <path d="M380 550 L340 400 L420 400 Z" fill="#607D8B"/>
+  <path d="M420 500 L380 350 L460 350 Z" fill="#607D8B"/>
+
+  <rect x="300" y="200" width="40" height="250" fill="#F44336"/>
+  <rect x="300" y="250" width="40" height="50" fill="#FFF"/>
+  <rect x="300" y="350" width="40" height="50" fill="#FFF"/>
+  <rect x="300" y="200" width="40" height="50" fill="#FFF"/>
+  <rect x="300" y="300" width="40" height="50" fill="#F44336"/>
+  <rect x="300" y="400" width="40" height="50" fill="#F44336"/>
+
+  <circle cx="320" cy="190" r="30" fill="#FFEB3B"/>
+  <circle cx="320" cy="190" r="25" fill="#FFC107"/>
+
+  <rect x="290" y="170" width="60" height="20" fill="#424242"/>
+  <rect x="280" y="190" width="80" height="10" fill="#424242"/>
+
+  <circle cx="320" cy="160" r="10" fill="#424242"/> 
+  <rect x="315" y="160" width="10" height="10" fill="#424242"/>
+  <rect x="310" y="160" width="20" height="5" fill="#424242"/>
+
+  <path d="M310 160 L310 150 L320 150 L320 160 Z" fill="#2196F3"/>
+  <circle cx="315" cy="147" r="5" fill="#2196F3"/>
+  <rect x="310" y="160" width="10" height="10" fill="#FFEB3B"/> 
+  <rect x="305" y="165" width="5" height="5" fill="#FFEB3B"/> 
+  <rect x="320" y="160" width="5" height="10" fill="#FFEB3B"/> 
+  <rect x="325" y="165" width="5" height="5" fill="#FFEB3B"/> 
+
+  <path d="M100 450 L250 450 L200 350 Z" fill="#FFEB3B"/>
+  <path d="M250 450 L200 350 L250 300 Z" fill="#FFEB3B"/>
+  <path d="M100 450 L150 400 L250 450 Z" fill="#FDD835"/>
+  <rect x="150" y="450" width="100" height="30" fill="#FFEB3B"/>
+  <path d="M150 480 L140 500 L260 500 L250 480 Z" fill="#B0BEC5"/>
+  <rect x="195" y="420" width="10" height="30" fill="#6D4C41"/>
+</svg>

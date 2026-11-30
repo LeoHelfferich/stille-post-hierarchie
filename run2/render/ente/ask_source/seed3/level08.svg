@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#FF8A1A"/>
+  <circle cx="500" cy="120" r="72" fill="#FFC14A"/>
+  <ellipse cx="320" cy="548" rx="230" ry="46" fill="#2B78FF"/>
+  <ellipse cx="292" cy="292" rx="96" ry="50" fill="#FFD000"/>
+  <circle cx="392" cy="258" r="38" fill="#FFD000"/>
+  <polygon points="424,250 478,268 424,286" fill="#FF8A1A"/>
+  <circle cx="404" cy="246" r="5" fill="#222"/>
+  <ellipse cx="236" cy="278" rx="42" ry="16" fill="#F0C000"/>
+  <ellipse cx="250" cy="330" rx="28" ry="12" fill="#F0C000"/>
+  <rect x="198" y="236" width="30" height="78" rx="8" fill="#D0D0D0"/>
+  <rect x="234" y="236" width="30" height="78" rx="8" fill="#A8A8A8"/>
+  <rect x="192" y="258" width="78" height="12" fill="#8E8E8E"/>
+  <circle cx="213" cy="232" r="9" fill="#EEEEEE"/>
+  <circle cx="249" cy="232" r="9" fill="#EEEEEE"/>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D94E1F"/>
+      <stop offset="55%" stop-color="#F27D24"/>
+      <stop offset="100%" stop-color="#FFAE38"/>
+    </linearGradient>
+    <linearGradient id="silverGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EEF3F8"/>
+      <stop offset="45%" stop-color="#B8C4D0"/>
+      <stop offset="100%" stop-color="#6F7D8C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sunset Sky -->
+  <rect x="0" y="0" width="640" height="465" fill="url(#skyGrad)"/>
+
+  <!-- Low Setting Orange Sun -->
+  <circle cx="320" cy="445" r="185" fill="#FF9429" opacity="0.4"/>
+  <circle cx="320" cy="450" r="140" fill="#FF6600"/>
+  <circle cx="320" cy="450" r="112" fill="#FF7B14"/>
+
+  <!-- Sunset-Lit Ground -->
+  <rect x="0" y="460" width="640" height="180" fill="#8C3B19"/>
+  <ellipse cx="320" cy="462" rx="220" ry="14" fill="#FF8C26" opacity="0.55"/>
+
+  <!-- Blue Puddle Directly Under the Duck -->
+  <path d="M 190 545 C 190 518, 250 508, 315 512 C 378 516, 452 518, 456 544 C 460 572, 392 586, 322 584 C 248 582, 190 572, 190 545 Z" fill="#1E74D6"/>
+  <path d="M 212 544 C 212 526, 262 518, 318 521 C 374 524, 434 528, 436 544 C 438 562, 384 572, 322 570 C 260 568, 212 560, 212 544 Z" fill="#3B9BFF"/>
+  <ellipse cx="305" cy="534" rx="58" ry="8" fill="#9ED4FF" opacity="0.8"/>
+  <ellipse cx="388" cy="552" rx="26" ry="5" fill="#9ED4FF" opacity="0.65"/>
+
+  <!-- Duck Back Wing -->
+  <path d="M 300 265 C 315 215, 365 200, 382 225 C 368 250, 338 270, 305 278 Z" fill="#E6B800"/>
+
+  <!-- Duck Tucked Webbed Feet -->
+  <path d="M 272 325 L 236 346 L 222 338 L 228 352 L 218 358 L 240 356 L 278 334 Z" fill="#F26A00"/>
+  <path d="M 290 330 L 256 355 L 242 350 L 248 364 L 238 370 L 262 365 L 296 338 Z" fill="#FF7B00"/>
+
+  <!-- Bright Yellow Duck Body & Neck -->
+  <path d="M 224 278 C 238 268, 256 266, 276 262 C 316 254, 352 246, 368 228 C 384 210, 412 214, 418 238 C 424 264, 404 298, 378 318 C 344 342, 282 344, 246 322 C 228 310, 218 294, 212 280 C 217 278, 221 278, 224 278 Z" fill="#FFE01B"/>
+
+  <!-- Duck Head -->
+  <circle cx="395" cy="218" r="40" fill="#FFE01B"/>
+
+  <!-- Duck Bill -->
+  <path d="M 426 210 C 446 206, 472 212, 476 222 C 478 230, 464 236, 444 236 L 424 232 Z" fill="#FF7300"/>
+  <path d="M 425 224 C 444 226, 464 226, 472 222" fill="none" stroke="#CC5200" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Duck Eye -->
+  <circle cx="408" cy="208" r="6.5" fill="#1C1C1C"/>
+  <circle cx="410.5" cy="205.5" r="2.2" fill="#FFFFFF"/>
+
+  <!-- Jetpack Harness Straps -->
+  <path d="M 332 252 C 342 282, 336 312, 320 334" fill="none" stroke="#47525E" stroke-width="9" stroke-linecap="round"/>
+  <path d="M 278 262 C 282 290, 278 316, 266 330" fill="none" stroke="#47525E" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Duck Front Wing -->
+  <path d="M 294 282 C 322 278, 356 286, 368 308 C 350 322, 314 322, 282 308 C 276 302, 282 284, 294 282 Z" fill="#FFD000" stroke="#E0AF00" stroke-width="2"/>
+
+  <!-- Metallic-Silver Jetpack on Back -->
+  <g transform="translate(296, 234) rotate(-14)">
+    <!-- Thrust Flames -->
+    <path d="M -52 -15 L -112 -22 L -94 -12 L -120 -6 L -88 -2 L -52 -3 Z" fill="#FF5500"/>
+    <path d="M -52 -12 L -90 -14 L -78 -8 L -94 -5 L -52 -5 Z" fill="#FFF282"/>
+    <path d="M -46 3 L -118 2 L -96 10 L -126 18 L -88 18 L -46 17 Z" fill="#FF5500"/>
+    <path d="M -46 6 L -94 8 L -80 12 L -98 15 L -46 14 Z" fill="#FFF282"/>
+
+    <!-- Back Canister -->
+    <polygon points="-38,-18 -54,-22 -54,-2 -38,-6" fill="#54606D"/>
+    <rect x="-40" y="-26" width="78" height="24" rx="12" fill="#9AA7B4" stroke="#5A6673" stroke-width="2"/>
+
+    <!-- Front Canister -->
+    <polygon points="-34,0 -50,-4 -50,18 -34,14" fill="#46515D"/>
+    <rect x="-36" y="-8" width="82" height="28" rx="14" fill="url(#silverGrad)" stroke="#5A6673" stroke-width="2"/>
+
+    <!-- Metallic Highlights & Bands -->
+    <rect x="-24" y="-3" width="58" height="6" rx="3" fill="#FFFFFF" opacity="0.75"/>
+    <rect x="-18" y="-8" width="9" height="28" fill="#5E6B78"/>
+    <rect x="18" y="-8" width="9" height="28" fill="#5E6B78"/>
+    <circle cx="38" cy="6" r="4" fill="#DCE4EC"/>
+  </g>
+</svg>

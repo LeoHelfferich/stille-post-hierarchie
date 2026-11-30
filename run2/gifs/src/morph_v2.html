@@ -1,0 +1,121 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1200px;height:940px;overflow:hidden;background:#f7f5f0;font-family:'IBM Plex Sans',sans-serif;color:#1f1f1f}
+#cap{position:absolute;left:0;right:0;top:34px;text-align:center;font-size:36px;font-weight:600;letter-spacing:-.3px}
+#track{display:none;position:absolute;left:300px;width:600px;top:104px;height:40px}
+#track .line{position:absolute;left:0;right:0;top:15px;height:2px;background:#d8d3c8}
+#track .fill{position:absolute;left:0;top:15px;height:2px;background:#3f4a55}
+.dot{position:absolute;top:10px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#f7f5f0;border:2px solid #c9c3b6;box-sizing:border-box}
+.dot.d{border-color:#3f4a55}
+.dlab{position:absolute;top:26px;font-size:15px;color:#8a857b;transform:translateX(-50%)}
+#mk{position:absolute;top:6px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:#3f4a55;box-shadow:0 0 0 5px rgba(63,74,85,.15)}
+.panel{position:absolute;top:112px;width:500px}
+.head{font-size:24px;font-weight:600;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.sw{width:12px;height:12px;border-radius:3px}
+.frame{position:relative;width:500px;height:500px;border-radius:18px;overflow:hidden;background:#fff;
+  box-shadow:0 0 0 1px rgba(60,70,80,.12),0 24px 50px rgba(40,35,25,.14)}
+.frame img{position:absolute;inset:0;width:100%;height:100%}
+.score{margin-top:16px;display:flex;align-items:baseline;gap:14px}
+.num{font-size:44px;font-weight:600;font-variant-numeric:tabular-nums;width:130px}
+.bar{flex:1;height:8px;border-radius:4px;background:#e4dfd5;position:relative;overflow:hidden;align-self:center}
+.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:4px}
+#take{position:absolute;left:0;right:0;top:34px;text-align:center;font-size:36px;font-weight:600;opacity:0;letter-spacing:-.3px}
+.dia{margin-top:14px;position:relative}
+.dia svg{display:block;overflow:visible}
+.dcap{font-size:19px;color:#4a4740;margin-top:2px;text-align:center}
+#sub{position:absolute;left:0;right:0;bottom:22px;text-align:center;font-size:19px;color:#77736b}
+</style></head><body>
+<div id="cap"></div><div id="take">Frag die Quelle, nicht den Chef.</div>
+<div id="track"><div class="line"></div><div class="fill" id="fill"></div><div id="mk"></div></div>
+<div class="panel" id="pA" style="left:70px"><div class="head"><span class="sw" style="background:#8a5a3c"></span>Ohne Rückfrage</div>
+ <div class="frame" id="fA"></div><div class="score"><div class="num" id="nA"></div><div class="bar"><i id="bA"></i></div></div><div class="dia"><svg id="dA" width="500" height="112"></svg><div class="dcap" id="dcA"></div></div></div>
+<div class="panel" id="pB" style="left:630px"><div class="head"><span class="sw" style="background:#2f6b4f"></span>Rückfrage an die Quelle</div>
+ <div class="frame" id="fB"></div><div class="score"><div class="num" id="nB"></div><div class="bar"><i id="bB"></i></div></div><div class="dia"><svg id="dB" width="500" height="112"></svg><div class="dcap" id="dcB"></div></div></div>
+<div id="sub">Kurier und Würfel · Seed 4 · Anteil der Pflicht-Elemente, die im Bild noch zu sehen sind</div>
+<script>
+const R='../../render/kurier/';
+const LV=[0,1,3,5,8];
+const A=[R+'origin/seed4/level00.svg',R+'plain/seed4/level01.svg',R+'plain/seed4/level03.svg',R+'plain/seed4/level05.svg',R+'plain/seed4/level08.svg'];
+const B=[R+'origin/seed4/level00.svg',R+'plain/seed4/level01.svg',R+'ask_source/seed4/level03.svg',R+'ask_source/seed4/level05.svg',R+'ask_source/seed4/level08.svg'];
+const SA=[1,.9167,.3333,.3333,.25], SB=[1,.9167,.9167,1,1];
+let loaded=0,total=0;
+function mk(fr,arr){return arr.map(p=>{const im=document.createElement('img');im.src=p;total++;im.onload=()=>loaded++;im.style.opacity=0;document.getElementById(fr).appendChild(im);return im})}
+const IA=mk('fA',A), IB=mk('fB',B);
+const tr=document.getElementById('track');
+for(let k=0;k<=8;k++){const d=document.createElement('div');d.className='dot'+(LV.includes(k)?' d':'');d.style.left=(k*75)+'px';tr.insertBefore(d,document.getElementById('mk'));
+ const l=document.createElement('div');l.className='dlab';l.style.left=(k*75)+'px';l.textContent=k;tr.appendChild(l)}
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const ease=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const seg=(t,a,b)=>ease((t-a)/(b-a));
+const lerp=(a,b,u)=>a+(b-a)*u;
+const GREEN=[47,107,79],RED=[163,58,42];
+function col(v){const u=clamp((v-0.3)/0.6);return `rgb(${GREEN.map((g,k)=>Math.round(lerp(RED[k],g,u))).join(',')})`}
+
+// ---- arrow diagrams ----
+const NS='http://www.w3.org/2000/svg';
+const DX=k=>22+k*57, DY=86;
+function el(svg,tag,attrs){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);svg.appendChild(e);return e}
+function head(svg,color){return el(svg,'path',{d:'M0,0 L-9,-4.5 L-9,4.5 Z',fill:color,opacity:0})}
+const DIA={};
+[['A','#8a5a3c',false,'hört nur den Vorgänger'],['B','#2f6b4f',true,'hört den Vorgänger und fragt beim Original nach']].forEach(([s,c,arcs,cap])=>{
+  const svg=document.getElementById('d'+s); document.getElementById('dc'+s).textContent=cap;
+  const D={c,nodes:[],chain:[],arcs:[],nums:[]};
+  // chain arrows predecessor -> node
+  for(let k=1;k<=8;k++){const x0=DX(k-1)+10,x1=DX(k)-11;
+    const p=el(svg,'path',{d:`M${x0},${DY} L${x1},${DY}`,stroke:c,'stroke-width':2,fill:'none'});const L=x1-x0;
+    p.style.strokeDasharray=L+' '+L; const h=head(svg,c); h.setAttribute('transform',`translate(${x1+1},${DY})`);
+    D.chain.push({p,L,h});}
+  if(arcs) for(let k=1;k<=8;k++){
+    const xk=DX(k),x0=DX(0),y=DY-10,hh=14+k*7.2,cx=(xk+x0)/2+6,cy=y-hh*2;
+    const ex=x0+5, ey=y-2;
+    const p=el(svg,'path',{d:`M${xk},${y} Q${cx},${cy} ${ex},${ey}`,stroke:c,'stroke-width':1.6,fill:'none'});
+    const L=p.getTotalLength(); p.style.strokeDasharray=L+' '+L;
+    const ang=Math.atan2(ey-cy,ex-cx)*180/Math.PI; const h=head(svg,c); h.setAttribute('transform',`translate(${ex},${ey}) rotate(${ang}) scale(.85)`);
+    D.arcs.push({p,L,h});}
+  for(let k=0;k<=8;k++){
+    D.nodes.push(el(svg,'circle',{cx:DX(k),cy:DY,r:8,fill:'#f7f5f0',stroke:'#c9c3b6','stroke-width':2}));
+    const tx=el(svg,'text',{x:DX(k),y:DY+27,'text-anchor':'middle','font-size':14,fill:'#8a857b','font-family':'IBM Plex Sans'});tx.textContent=k===0?'Original':k;D.nums.push(tx);}
+  DIA[s]=D;
+});
+function renderDia(lvl,tk,cur){
+  ['A','B'].forEach(s=>{const D=DIA[s];
+    D.chain.forEach((o,i)=>{const k=i+1;const u=clamp(lvl-(k-1));o.p.style.strokeDashoffset=o.L*(1-u);
+      const foc=Math.abs(lvl-k)<0.5||(lvl>k-1&&lvl<k);o.p.style.opacity=foc?1:0.35;o.h.setAttribute('opacity',u>0.95?(foc?1:0.35):0)});
+    D.arcs.forEach((o,i)=>{const k=i+1;const u=clamp((lvl-(k-0.55))*1.8);o.p.style.strokeDashoffset=o.L*(1-u);
+      const foc=Math.abs(lvl-k)<0.5||(lvl>k-1&&lvl<k);o.p.style.opacity=foc?1:0.28;o.h.setAttribute('opacity',u>0.97?(foc?1:0.28):0)});
+    D.nodes.forEach((n,k)=>{const reached=lvl>=k-0.02;const isCur=k===cur;
+      n.setAttribute('r',isCur?10:7);n.setAttribute('fill',isCur?D.c:(reached?'#e9e4da':'#f7f5f0'));
+      n.setAttribute('stroke',reached?D.c:'#c9c3b6');n.setAttribute('stroke-opacity',isCur?1:(reached?0.55:1));});
+    D.nums.forEach((tx,k)=>{tx.setAttribute('fill',k===cur?'#1f1f1f':'#9a958b');tx.setAttribute('font-weight',k===cur?600:400)});
+  });
+}
+
+const STEP=1.35, X=0.55, T0=0.25; // level k fully shown from T0+k*STEP
+window.render=function(t){
+  // continuous level position p in [0,4], back to 0 at the end
+  let p=0;
+  for(let k=1;k<5;k++) p+=seg(t,T0+k*STEP-X,T0+k*STEP);
+  const endT=T0+4*STEP+0.6;            // 6.25: hold L8
+  const tk=seg(t,endT+0.2,endT+0.5)*(1-seg(t,endT+2.0,endT+2.3));
+  const back=seg(t,endT+2.3,endT+3.0); // fade back to original
+  p=p*(1-back);
+  const fl=Math.floor(Math.min(p,3.9999)), fr=p-fl;
+  [IA,IB].forEach(I=>I.forEach((im,k)=>{let o=0;if(k===fl)o=1-fr;if(k===fl+1)o=fr;if(p>=4&&k===4)o=1;im.style.opacity=o;
+     const bl=Math.sin(Math.PI*fr)*3*(k===fl||k===fl+1?1:0);im.style.filter=bl>0.05?`blur(${bl}px)`:'none'}));
+  const va=lerp(SA[fl],SA[Math.min(4,fl+1)],fr), vb=lerp(SB[fl],SB[Math.min(4,fl+1)],fr);
+  [['A',va],['B',vb]].forEach(([s,v])=>{const n=document.getElementById('n'+s);n.textContent=Math.round(v*100)+'\u202f%';n.style.color=col(v);
+     const b=document.getElementById('b'+s);b.style.width=(v*100)+'%';b.style.background=col(v)});
+  // level marker
+  const lvl=lerp(LV[fl],LV[Math.min(4,fl+1)],fr);
+  renderDia(lvl,tk,LV[Math.round(p)]);document.getElementById('mk').style.left=(lvl*75)+'px';document.getElementById('fill').style.width=(lvl*75)+'px';
+  // caption = current level name (snap at midpoint)
+  const near=Math.round(p);
+  document.getElementById('cap').textContent= near===0?'Original':`Ebene ${LV[near]}`;
+  document.getElementById('cap').style.opacity=1-tk;
+  document.getElementById('take').style.opacity=tk;
+  document.getElementById('pA').style.opacity=lerp(1,0.35,tk);
+  const sub=document.getElementById('sub');
+  sub.textContent= tk>0.5 ? 'Ebene 8, Ø aus 15 Läufen: 46 % ohne Rückfrage · 79 % mit Rückfrage an die Quelle' : 'Kurier und Würfel · Seed 4 · Anteil der Pflicht-Elemente, die im Bild noch zu sehen sind';
+  sub.style.opacity = tk>0.5 ? 1 : 1;
+};
+const iv=setInterval(()=>{if(loaded===total){clearInterval(iv);document.fonts.ready.then(()=>{window.render(0);window.ready=true})}},20);
+</script></body></html>

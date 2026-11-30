@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="420" fill="#0c1b3a"/>
+  <rect y="420" width="640" height="220" fill="#1a4f8c"/>
+  <circle cx="40" cy="36" r="2" fill="#fff"/>
+  <circle cx="110" cy="80" r="2" fill="#fff"/>
+  <circle cx="180" cy="28" r="2.5" fill="#fff"/>
+  <circle cx="250" cy="70" r="2" fill="#fff"/>
+  <circle cx="320" cy="24" r="2" fill="#fff"/>
+  <circle cx="390" cy="90" r="2.5" fill="#fff"/>
+  <circle cx="460" cy="40" r="2" fill="#fff"/>
+  <circle cx="530" cy="78" r="2" fill="#fff"/>
+  <circle cx="590" cy="30" r="2.5" fill="#fff"/>
+  <circle cx="70" cy="150" r="2" fill="#fff"/>
+  <circle cx="150" cy="190" r="2" fill="#fff"/>
+  <circle cx="360" cy="160" r="2" fill="#fff"/>
+  <circle cx="500" cy="170" r="2" fill="#fff"/>
+  <circle cx="600" cy="140" r="2" fill="#fff"/>
+  <circle cx="280" cy="130" r="1.5" fill="#fff"/>
+  <circle cx="430" cy="200" r="1.5" fill="#fff"/>
+  <polygon points="160,470 200,400 310,395 360,455 340,500 190,505" fill="#6e6256"/>
+  <rect x="232" y="168" width="56" height="28" fill="#c0392b"/>
+  <rect x="232" y="196" width="56" height="28" fill="#fff"/>
+  <rect x="232" y="224" width="56" height="28" fill="#c0392b"/>
+  <rect x="232" y="252" width="56" height="28" fill="#fff"/>
+  <rect x="232" y="280" width="56" height="28" fill="#c0392b"/>
+  <rect x="232" y="308" width="56" height="28" fill="#fff"/>
+  <rect x="232" y="336" width="56" height="28" fill="#c0392b"/>
+  <rect x="232" y="364" width="56" height="36" fill="#fff"/>
+  <rect x="214" y="148" width="92" height="10" fill="#888"/>
+  <rect x="244" y="108" width="32" height="40" fill="#f6e27a"/>
+  <polygon points="240,108 280,108 260,88" fill="#c0392b"/>
+  <circle cx="292" cy="132" r="8" fill="#f1c9a0"/>
+  <rect x="282" y="122" width="20" height="8" fill="#2244cc"/>
+  <rect x="286" y="140" width="12" height="16" fill="#333"/>
+  <line x1="298" y1="144" x2="322" y2="128" stroke="#333" stroke-width="3"/>
+  <polygon points="430,470 560,470 530,500 400,500" fill="#f1c40f"/>
+  <rect x="478" y="390" width="4" height="80" fill="#5a4030"/>
+  <polygon points="482,395 540,440 482,455" fill="#f4d03f"/>
+</svg>
